@@ -15,16 +15,31 @@ import {
   UnstyledButton,
 } from "@mantine/core";
 import { DocsContext } from "@storybook/addon-docs/blocks";
-import { type ReactNode, useContext } from "react";
+import { type MouseEvent, type ReactNode, useContext } from "react";
 import { NAVIGATE_URL } from "storybook/internal/core-events";
 import { catalog, categories, storyId } from "../catalog";
 
 const gradient = { from: "#ec5990", to: "#228be6", deg: 120 };
 
-const useNavigate = () => {
+const useStoryLink = () => {
   const context = useContext(DocsContext);
 
-  return (path: string) => context.channel.emit(NAVIGATE_URL, `?path=${path}`);
+  return (path: string) => ({
+    href: `./?path=${path}`,
+    target: "_parent",
+    onClick(event: MouseEvent<HTMLAnchorElement>) {
+      if (
+        event.button === 0 &&
+        !event.metaKey &&
+        !event.ctrlKey &&
+        !event.shiftKey &&
+        !event.altKey
+      ) {
+        event.preventDefault();
+        context.channel.emit(NAVIGATE_URL, `?path=${path}`);
+      }
+    },
+  });
 };
 
 type WelcomeTip = { title: string; body: ReactNode };
@@ -89,7 +104,7 @@ const tips: WelcomeTip[] = [
 ];
 
 function Hero() {
-  const navigate = useNavigate();
+  const storyLink = useStoryLink();
 
   return (
     <Box
@@ -129,14 +144,16 @@ function Hero() {
           variant="gradient"
           gradient={gradient}
           size="md"
-          onClick={() => navigate("/story/examples-full-form--full-form")}
+          component="a"
+          {...storyLink("/story/examples-full-form--full-form")}
         >
           See the full form
         </Button>
         <Button
           variant="default"
           size="md"
-          onClick={() => navigate("/docs/inputs-textinput--docs")}
+          component="a"
+          {...storyLink("/docs/inputs-textinput--docs")}
         >
           Start with TextInput
         </Button>
@@ -156,7 +173,7 @@ function Hero() {
 }
 
 function Catalog() {
-  const navigate = useNavigate();
+  const storyLink = useStoryLink();
 
   return (
     <Stack gap={40}>
@@ -176,17 +193,11 @@ function Catalog() {
               .map((entry) => (
                 <UnstyledButton
                   key={entry.name}
-                  onClick={() => navigate(`/docs/${storyId(entry)}--docs`)}
+                  component="a"
+                  {...storyLink(`/docs/${storyId(entry)}--docs`)}
                   aria-label={`${entry.name} docs`}
                 >
-                  <Card
-                    withBorder
-                    radius="md"
-                    padding="md"
-                    h="100%"
-                    className="rhfm-card"
-                    style={{ transition: "border-color 120ms, transform 120ms, box-shadow 120ms" }}
-                  >
+                  <Card withBorder radius="md" padding="md" h="100%" className="rhfm-card">
                     <Text fw={700} ff="monospace" fz="sm">
                       {`<${entry.name} />`}
                     </Text>
@@ -207,8 +218,10 @@ export function Welcome() {
   return (
     <MantineProvider forceColorScheme="light">
       <style>{`
-        .rhfm-card:hover { border-color: #ec5990; transform: translateY(-2px);
-          box-shadow: 0 6px 20px -8px rgba(236, 89, 144, .45); }
+        a:focus-visible .rhfm-card { border-color: var(--mantine-color-blue-8); }
+        @media (hover: hover) {
+          a:hover .rhfm-card { border-color: var(--mantine-color-pink-7); }
+        }
       `}</style>
       <Stack gap={56} pb={40}>
         <Hero />
