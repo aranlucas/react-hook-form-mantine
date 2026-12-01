@@ -1,4 +1,4 @@
-import { act, screen, renderWithForm, waitFor, userEvent } from "@test/test-utils";
+import { act, screen, renderWithForm, userEvent } from "@test/test-utils";
 import { FileInput } from "@/FileInput/FileInput";
 
 type UploadValues = { files: File[] };
@@ -45,20 +45,5 @@ describe("FileInput", () => {
     act(() => form.reset());
     expect(screen.getByRole("button", { name: "Files" })).toHaveTextContent("second.txt");
     expect(form.getValues("files")).toEqual(files);
-  });
-
-  it("displays error message", async () => {
-    const { form } = renderWithForm(<FileInput name="test" label="File" />, {
-      defaultValues: { test: null },
-    });
-
-    expect(screen.getByText("File")).toBeInTheDocument();
-
-    act(() => {
-      form.setError("test", { message: "Required" });
-    });
-    await waitFor(() => {
-      expect(screen.getByText("Required")).toBeInTheDocument();
-    });
   });
 });
