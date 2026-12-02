@@ -1,0 +1,1 @@
+import{t as e}from"./iframe-Cyncnz-m.js";e();
