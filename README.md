@@ -13,9 +13,9 @@ pnpm add react-hook-form-mantine react-hook-form @mantine/core @mantine/hooks @m
 ```
 
 The package is ESM and needs Mantine 9 and React 19. `@mantine/hooks` and `dayjs` are
-Mantine's own peers. The React Hook Form peer range starts at `^7.43`, but the wrappers pass
-`disabled` and `exact` to `useController`, which React Hook Form added in 7.46 and 7.67: use
-7.67 or later. Exact peer ranges are in [`package.json`](package.json).
+Mantine's own peers. The React Hook Form peer range starts at `^7.43`, but `useController`
+accepts `disabled` only from 7.46 and `exact` only from 7.67. Use 7.46 or later for the
+`disabled` behaviour described below. Exact peer ranges are in [`package.json`](package.json).
 
 Load Mantine's styles and wrap your app in `MantineProvider`, as shown in [`example/src/main.tsx`](example/src/main.tsx).
 
