@@ -46,7 +46,6 @@
     "semantic-release": "semantic-release",
     "storybook": "portless run storybook dev",
     "test": "vitest",
-    "watch": "vite build --watch",
     "typecheck": "tsc --noEmit && pnpm --dir example typecheck",
     "test:unit": "vitest --project=unit",
     "test:storybook": "vitest --project=storybook"
