@@ -49,8 +49,7 @@
     "watch": "vite build --watch",
     "typecheck": "tsc --noEmit && pnpm --dir example typecheck",
     "test:unit": "vitest --project=unit",
-    "test:storybook": "vitest --project=storybook",
-    "format:check": "oxfmt --check --config oxfmt.config.ts"
+    "test:storybook": "vitest --project=storybook"
   },
   "dependencies": {
     "merge-refs": "^2.0.0"
