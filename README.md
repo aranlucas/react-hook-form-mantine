@@ -9,10 +9,13 @@ React Hook Form Mantine connects Mantine inputs to React Hook Form. Add `name` a
 ## Install and use
 
 ```bash
-pnpm add react-hook-form-mantine react-hook-form @mantine/core @mantine/dates dayjs
+pnpm add react-hook-form-mantine react-hook-form @mantine/core @mantine/hooks @mantine/dates dayjs
 ```
 
-The package is ESM and supports Mantine 9, React 19, and React Hook Form `^7.43`. Exact peer ranges are in [`package.json`](package.json).
+The package is ESM and needs Mantine 9 and React 19. `@mantine/hooks` and `dayjs` are
+Mantine's own peers. The React Hook Form peer range starts at `^7.43`, but the wrappers pass
+`disabled` and `exact` to `useController`, which React Hook Form added in 7.46 and 7.67: use
+7.67 or later. Exact peer ranges are in [`package.json`](package.json).
 
 Load Mantine's styles and wrap your app in `MantineProvider`, as shown in [`example/src/main.tsx`](example/src/main.tsx).
 
@@ -67,7 +70,7 @@ pnpm build
 
 `pnpm format` checks formatting; `pnpm format:fix` writes it. The checks above match CI.
 
-`pnpm test` runs the `unit` (jsdom) and `storybook` (headless Chromium interactions and accessibility) Vitest projects. Install Chromium with `pnpm exec playwright install chromium` before running browser tests. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for both.
+`pnpm test` runs three Vitest projects: `unit` (jsdom), `example` (the example app's tests) and `storybook` (headless Chromium interactions and accessibility). Install Chromium with `pnpm exec playwright install chromium` before running browser tests. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for all three.
 
 ## Storybook
 

@@ -132,12 +132,13 @@ function Hero() {
         </Text>
       </Title>
       <Text size="lg" c="dimmed" mt="md" maw={620}>
-        Drop-in wrappers for every Mantine input. Add <Code>name</Code> and <Code>control</Code>,
-        keep the Mantine props you know, and get values, validation and errors without writing an
-        adapter for each field.
+        Drop-in wrappers for Mantine inputs. Add <Code>name</Code> and <Code>control</Code>, keep
+        the Mantine props you know, and get values, validation and errors without writing an adapter
+        for each field.
       </Text>
       <Code block mt="xl" fz="sm" style={{ maxWidth: 620, whiteSpace: "pre-wrap" }}>
-        pnpm add react-hook-form-mantine react-hook-form @mantine/core @mantine/dates dayjs
+        pnpm add react-hook-form-mantine react-hook-form @mantine/core @mantine/hooks @mantine/dates
+        dayjs
       </Code>
       <Group mt="xl" gap="sm">
         <Button
