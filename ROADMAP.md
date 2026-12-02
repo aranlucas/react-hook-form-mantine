@@ -1,33 +1,25 @@
-# React Hook Form Mantine roadmap
+# Roadmap
 
-Updated 2026-10-26. Proposed library improvements; package publication and
-consumer upgrades are separate from merging this plan.
+What a developer using the library can do once each item ships. Breaking changes are marked.
 
-## Ordered releases
+## Known bugs
 
-1. **Complete a dynamic form without custom glue.** Add a focused example for
-   nested fields, repeatable rows and conditional inputs, using the existing
-   controller contract. Acceptance: reset, validation, focus, touched/dirty
-   state and row removal behave as React Hook Form documents; disabled and
-   read-only values remain distinct. Turn demonstrated adapter gaps into fixes,
-   not a new schema-driven form engine.
-2. **Recover from asynchronous loading and submission.** Demonstrate loading
-   defaults, editing while data refreshes and displaying server errors.
-   Acceptance: a late response does not silently erase newer edits, errors
-   map to the intended fields, and a retry does not duplicate submission.
-   Keep application request ownership outside the input-wrapper library.
-3. **Make supported value shapes obvious.** Improve examples and type feedback
-   for nullable dates, numeric empty states, files and grouped controls.
-   Acceptance: valid supported values compile; incompatible field paths/types
-   fail in consumer fixtures; documentation agrees with rendered interactions.
-4. **Make framework upgrades predictable.** Publish a concise peer-compatibility
-   record and migration examples for changed control behavior.
-   Acceptance: exercise installed public exports and representative Storybook
-   flows against the claimed peer ranges. Do not claim all minor versions or
-   unsupported runtimes from one development installation.
+- Published types fail to resolve under `moduleResolution: "node16"` or `"nodenext"`: the `.d.ts` files import `./X/X` without a `.js` extension ([#105](https://github.com/aranlucas/react-hook-form-mantine/issues/105)).
+- A standalone `Radio` bound to a boolean renders unchecked for `true`, stores the string `"true"` when clicked, and stays checked after `reset()`.
+- `peerDependencies` allow React Hook Form `^7.43`, but `useController` only accepts `disabled` from 7.46, so on 7.43–7.45 the documented `disabled` handling is not available.
 
-## First slice and evidence
+## Now
 
-Build priority 1 as a copyable Storybook scenario and try it in two owned forms.
-Record adapter code removed, integration time, unexpected state transitions and
-accessibility failures. Package downloads alone do not measure usefulness.
+- Import the package from a project that uses `moduleResolution: "nodenext"` (fixes #105).
+- Bind a standalone `Radio` to a boolean field that checks, unchecks and resets correctly.
+- Install with a React Hook Form floor that matches what the wrappers call (raise the peer to `^7.46`; breaking for apps on 7.43–7.45).
+
+## Next
+
+- Wrap your own or a third-party input with the same controller logic, through an exported `useFieldController` and a documented recipe.
+- Bind `PhoneInput`, `Mentions` and `Cascader` from `@mantine/core` 9.
+- Bind `WeekPicker`, `WeekPickerInput`, `QuarterPicker`, `QuarterPickerInput` and `MaskedDateInput` from `@mantine/dates` 9.
+
+## Later
+
+- Skip `@mantine/dates` and `dayjs` when you use no date inputs: date wrappers move to a `react-hook-form-mantine/dates` entry and the peer becomes optional (breaking: date imports change).
