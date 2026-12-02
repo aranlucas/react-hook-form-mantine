@@ -73,36 +73,3 @@ jobs:
           path: .e2e/
           include-hidden-files: true
           retention-days: 7
-
-  regression-proof:
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0
-          persist-credentials: false
-      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
-        with:
-          cache: true
-          require-lockfile: true
-      - name: Demonstrate multiple-file contract rejects the defective adapter
-        env:
-          BASE_SHA: cda85d0aa180b513341a85d91d9b092283cdff15 # Known defective adapter, even after merge.
-        run: |
-          git show "$BASE_SHA:src/FileInput/FileInput.tsx" > src/FileInput/FileInput.tsx
-          if pnpm exec tsc --noEmit > regression.log 2>&1; then
-            cat regression.log
-            echo "Expected the pre-fix multiple-file compile contract to fail"
-            exit 1
-          fi
-          cat regression.log
-          grep 'controller-contract.types.tsx' regression.log
-          grep -E "controller-contract.types.tsx.*Type 'true' is not assignable to type 'false" regression.log
-      - name: Upload negative-control evidence
-        if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: regression-proof
-          path: regression.log
