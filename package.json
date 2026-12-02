@@ -58,7 +58,6 @@
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "@e2e-dev/web": "0.16.1",
-    "@hookform/resolvers": "^7.0.1",
     "@mantine/core": "^9.7.3",
     "@mantine/dates": "^9.7.3",
     "@storybook/addon-a11y": "10.6.8",
