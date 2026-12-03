@@ -1,0 +1,1 @@
+import{t as e}from"./iframe-SjavD-RN.js";e();
