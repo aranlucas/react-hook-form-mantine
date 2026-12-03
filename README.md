@@ -56,21 +56,24 @@ Use `readOnly` where supported if a non-editable value should still be submitted
 
 ## Development
 
-Use the Node version in [`.node-version`](.node-version) and the pnpm version in [`package.json`](package.json).
+Use the Node version in [`.node-version`](.node-version) and the pnpm version in [`package.json`](package.json). On a fresh Linux machine, run `pnpm exec playwright install-deps chromium` after installing dependencies to provision Chromium’s system libraries. GitHub’s Ubuntu runner already supplies the libraries used by the headless tests.
 
 ```bash
 corepack enable
 pnpm install --frozen-lockfile
+pnpm exec playwright install --only-shell chromium
 pnpm typecheck
 pnpm lint
 pnpm format
 pnpm test --run
 pnpm build
+pnpm exec e2e run
+pnpm build-storybook
 ```
 
 `pnpm format` checks formatting; `pnpm format:fix` writes it. The checks above match CI.
 
-`pnpm test` runs three Vitest projects: `unit` (jsdom), `example` (the example app's tests) and `storybook` (headless Chromium interactions and accessibility). Install Chromium with `pnpm exec playwright install chromium` before running browser tests. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for all three.
+`pnpm test` runs three Vitest projects: `unit` (jsdom), `example` (the example app's tests) and `storybook` (headless Chromium interactions and accessibility). The E2E web engine installs its pinned headless browser on first use. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for all three.
 
 ## Storybook
 

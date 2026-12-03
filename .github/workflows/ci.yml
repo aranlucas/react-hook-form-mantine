@@ -32,7 +32,7 @@ jobs:
           require-lockfile: true
 
       - name: Install Playwright
-        run: pnpm exec playwright install --with-deps chromium
+        run: pnpm exec playwright install --only-shell chromium
 
       - parallel:
           - name: Check formatting
@@ -63,7 +63,7 @@ jobs:
         with:
           cache: true
           require-lockfile: true
-      - run: pnpm exec e2e-web install chromium --with-deps
+      # The web engine installs its pinned Chromium headless shell during preparation.
       - run: pnpm exec e2e run
       - name: Upload failure evidence and reports
         if: always()
