@@ -36,7 +36,7 @@ jobs:
           require-lockfile: true
       - name: Install Playwright Chromium
         # The storybook test project runs every story in a real browser.
-        run: pnpm exec playwright install --with-deps chromium
+        run: pnpm exec playwright install --only-shell chromium
       - name: Verify
         run: |
           pnpm format
