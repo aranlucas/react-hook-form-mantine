@@ -1,0 +1,455 @@
+{
+  "v": 1,
+  "components": {
+    "color-alphaslider": {
+      "id": "color-alphaslider",
+      "name": "AlphaSlider",
+      "docgen": {
+        "$ref": "../services/core/docgen/color-alphaslider.json#/components/color-alphaslider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/color-alphaslider.json#/components/color-alphaslider"
+      }
+    },
+    "sliders-angleslider": {
+      "id": "sliders-angleslider",
+      "name": "AngleSlider",
+      "docgen": {
+        "$ref": "../services/core/docgen/sliders-angleslider.json#/components/sliders-angleslider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/sliders-angleslider.json#/components/sliders-angleslider"
+      }
+    },
+    "combobox-autocomplete": {
+      "id": "combobox-autocomplete",
+      "name": "Autocomplete",
+      "docgen": {
+        "$ref": "../services/core/docgen/combobox-autocomplete.json#/components/combobox-autocomplete"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/combobox-autocomplete.json#/components/combobox-autocomplete"
+      }
+    },
+    "toggles-checkboxgroup": {
+      "id": "toggles-checkboxgroup",
+      "name": "CheckboxGroup",
+      "description": "Checkbox group that manages selection state via react-hook-form. Children should use `Checkbox.Item` (raw Mantine Checkbox), not the wrapped `Checkbox` component.",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-checkboxgroup.json#/components/toggles-checkboxgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-checkboxgroup.json#/components/toggles-checkboxgroup"
+      }
+    },
+    "toggles-checkbox": {
+      "id": "toggles-checkbox",
+      "name": "Checkbox",
+      "description": "Standalone checkbox input with react-hook-form controller. For use inside `CheckboxGroup`, use `Checkbox.Item` to avoid double controller registration.",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-checkbox.json#/components/toggles-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-checkbox.json#/components/toggles-checkbox"
+      }
+    },
+    "toggles-chip": {
+      "id": "toggles-chip",
+      "name": "Chip",
+      "description": "Standalone chip input with react-hook-form controller. For use inside `ChipGroup`, use `Chip.Item` to avoid double controller registration.",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-chip.json#/components/toggles-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-chip.json#/components/toggles-chip"
+      }
+    },
+    "toggles-chipgroup": {
+      "id": "toggles-chipgroup",
+      "name": "ChipGroup",
+      "description": "Chip group that manages selection state via react-hook-form. Children should use `Chip.Item` (raw Mantine Chip), not the wrapped `Chip` component.",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-chipgroup.json#/components/toggles-chipgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-chipgroup.json#/components/toggles-chipgroup"
+      }
+    },
+    "color-colorinput": {
+      "id": "color-colorinput",
+      "name": "ColorInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/color-colorinput.json#/components/color-colorinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/color-colorinput.json#/components/color-colorinput"
+      }
+    },
+    "color-colorpicker": {
+      "id": "color-colorpicker",
+      "name": "ColorPicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/color-colorpicker.json#/components/color-colorpicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/color-colorpicker.json#/components/color-colorpicker"
+      }
+    },
+    "dates-dateinput": {
+      "id": "dates-dateinput",
+      "name": "DateInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-dateinput.json#/components/dates-dateinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-dateinput.json#/components/dates-dateinput"
+      }
+    },
+    "dates-datepicker": {
+      "id": "dates-datepicker",
+      "name": "DatePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-datepicker.json#/components/dates-datepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-datepicker.json#/components/dates-datepicker"
+      }
+    },
+    "dates-datepickerinput": {
+      "id": "dates-datepickerinput",
+      "name": "DatePickerInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-datepickerinput.json#/components/dates-datepickerinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-datepickerinput.json#/components/dates-datepickerinput"
+      }
+    },
+    "dates-datetimepicker": {
+      "id": "dates-datetimepicker",
+      "name": "DateTimePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-datetimepicker.json#/components/dates-datetimepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-datetimepicker.json#/components/dates-datetimepicker"
+      }
+    },
+    "inputs-fileinput": {
+      "id": "inputs-fileinput",
+      "name": "FileInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-fileinput.json#/components/inputs-fileinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-fileinput.json#/components/inputs-fileinput"
+      }
+    },
+    "color-hueslider": {
+      "id": "color-hueslider",
+      "name": "HueSlider",
+      "docgen": {
+        "$ref": "../services/core/docgen/color-hueslider.json#/components/color-hueslider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/color-hueslider.json#/components/color-hueslider"
+      }
+    },
+    "dates-inlinedatetimepicker": {
+      "id": "dates-inlinedatetimepicker",
+      "name": "InlineDateTimePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-inlinedatetimepicker.json#/components/dates-inlinedatetimepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-inlinedatetimepicker.json#/components/dates-inlinedatetimepicker"
+      }
+    },
+    "inputs-input": {
+      "id": "inputs-input",
+      "name": "Input",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-input.json#/components/inputs-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-input.json#/components/inputs-input"
+      }
+    },
+    "inputs-jsoninput": {
+      "id": "inputs-jsoninput",
+      "name": "JsonInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-jsoninput.json#/components/inputs-jsoninput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-jsoninput.json#/components/inputs-jsoninput"
+      }
+    },
+    "inputs-maskinput": {
+      "id": "inputs-maskinput",
+      "name": "MaskInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-maskinput.json#/components/inputs-maskinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-maskinput.json#/components/inputs-maskinput"
+      }
+    },
+    "dates-monthpicker": {
+      "id": "dates-monthpicker",
+      "name": "MonthPicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-monthpicker.json#/components/dates-monthpicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-monthpicker.json#/components/dates-monthpicker"
+      }
+    },
+    "dates-monthpickerinput": {
+      "id": "dates-monthpickerinput",
+      "name": "MonthPickerInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-monthpickerinput.json#/components/dates-monthpickerinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-monthpickerinput.json#/components/dates-monthpickerinput"
+      }
+    },
+    "combobox-multiselect": {
+      "id": "combobox-multiselect",
+      "name": "MultiSelect",
+      "docgen": {
+        "$ref": "../services/core/docgen/combobox-multiselect.json#/components/combobox-multiselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/combobox-multiselect.json#/components/combobox-multiselect"
+      }
+    },
+    "combobox-nativeselect": {
+      "id": "combobox-nativeselect",
+      "name": "NativeSelect",
+      "docgen": {
+        "$ref": "../services/core/docgen/combobox-nativeselect.json#/components/combobox-nativeselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/combobox-nativeselect.json#/components/combobox-nativeselect"
+      }
+    },
+    "inputs-numberinput": {
+      "id": "inputs-numberinput",
+      "name": "NumberInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-numberinput.json#/components/inputs-numberinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-numberinput.json#/components/inputs-numberinput"
+      }
+    },
+    "inputs-passwordinput": {
+      "id": "inputs-passwordinput",
+      "name": "PasswordInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-passwordinput.json#/components/inputs-passwordinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-passwordinput.json#/components/inputs-passwordinput"
+      }
+    },
+    "inputs-pininput": {
+      "id": "inputs-pininput",
+      "name": "PinInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-pininput.json#/components/inputs-pininput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-pininput.json#/components/inputs-pininput"
+      }
+    },
+    "toggles-radio": {
+      "id": "toggles-radio",
+      "name": "Radio",
+      "description": "Standalone radio input with react-hook-form controller. For use inside `RadioGroup`, use `Radio.Item` to avoid double controller registration.",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-radio.json#/components/toggles-radio"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-radio.json#/components/toggles-radio"
+      }
+    },
+    "toggles-radiogroup": {
+      "id": "toggles-radiogroup",
+      "name": "RadioGroup",
+      "description": "Radio group that manages selection state via react-hook-form. Children should use `Radio.Item` (raw Mantine Radio), not the wrapped `Radio` component.",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-radiogroup.json#/components/toggles-radiogroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-radiogroup.json#/components/toggles-radiogroup"
+      }
+    },
+    "sliders-rangeslider": {
+      "id": "sliders-rangeslider",
+      "name": "RangeSlider",
+      "docgen": {
+        "$ref": "../services/core/docgen/sliders-rangeslider.json#/components/sliders-rangeslider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/sliders-rangeslider.json#/components/sliders-rangeslider"
+      }
+    },
+    "toggles-rating": {
+      "id": "toggles-rating",
+      "name": "Rating",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-rating.json#/components/toggles-rating"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-rating.json#/components/toggles-rating"
+      }
+    },
+    "toggles-segmentedcontrol": {
+      "id": "toggles-segmentedcontrol",
+      "name": "SegmentedControl",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-segmentedcontrol.json#/components/toggles-segmentedcontrol"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-segmentedcontrol.json#/components/toggles-segmentedcontrol"
+      }
+    },
+    "combobox-select": {
+      "id": "combobox-select",
+      "name": "Select",
+      "docgen": {
+        "$ref": "../services/core/docgen/combobox-select.json#/components/combobox-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/combobox-select.json#/components/combobox-select"
+      }
+    },
+    "sliders-slider": {
+      "id": "sliders-slider",
+      "name": "Slider",
+      "docgen": {
+        "$ref": "../services/core/docgen/sliders-slider.json#/components/sliders-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/sliders-slider.json#/components/sliders-slider"
+      }
+    },
+    "toggles-switch": {
+      "id": "toggles-switch",
+      "name": "Switch",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-switch.json#/components/toggles-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-switch.json#/components/toggles-switch"
+      }
+    },
+    "toggles-switchgroup": {
+      "id": "toggles-switchgroup",
+      "name": "SwitchGroup",
+      "docgen": {
+        "$ref": "../services/core/docgen/toggles-switchgroup.json#/components/toggles-switchgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/toggles-switchgroup.json#/components/toggles-switchgroup"
+      }
+    },
+    "combobox-tagsinput": {
+      "id": "combobox-tagsinput",
+      "name": "TagsInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/combobox-tagsinput.json#/components/combobox-tagsinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/combobox-tagsinput.json#/components/combobox-tagsinput"
+      }
+    },
+    "inputs-textinput": {
+      "id": "inputs-textinput",
+      "name": "TextInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-textinput.json#/components/inputs-textinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-textinput.json#/components/inputs-textinput"
+      }
+    },
+    "inputs-textarea": {
+      "id": "inputs-textarea",
+      "name": "Textarea",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-textarea.json#/components/inputs-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-textarea.json#/components/inputs-textarea"
+      }
+    },
+    "dates-timeinput": {
+      "id": "dates-timeinput",
+      "name": "TimeInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-timeinput.json#/components/dates-timeinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-timeinput.json#/components/dates-timeinput"
+      }
+    },
+    "dates-timepicker": {
+      "id": "dates-timepicker",
+      "name": "TimePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-timepicker.json#/components/dates-timepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-timepicker.json#/components/dates-timepicker"
+      }
+    },
+    "combobox-treeselect": {
+      "id": "combobox-treeselect",
+      "name": "TreeSelect",
+      "docgen": {
+        "$ref": "../services/core/docgen/combobox-treeselect.json#/components/combobox-treeselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/combobox-treeselect.json#/components/combobox-treeselect"
+      }
+    },
+    "dates-yearpicker": {
+      "id": "dates-yearpicker",
+      "name": "YearPicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-yearpicker.json#/components/dates-yearpicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-yearpicker.json#/components/dates-yearpicker"
+      }
+    },
+    "dates-yearpickerinput": {
+      "id": "dates-yearpickerinput",
+      "name": "YearPickerInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/dates-yearpickerinput.json#/components/dates-yearpickerinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dates-yearpickerinput.json#/components/dates-yearpickerinput"
+      }
+    },
+    "examples-full-form": {
+      "id": "examples-full-form",
+      "name": "App",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-full-form.json#/components/examples-full-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-full-form.json#/components/examples-full-form"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

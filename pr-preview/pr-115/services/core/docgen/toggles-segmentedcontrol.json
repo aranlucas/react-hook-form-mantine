@@ -1,0 +1,1217 @@
+{
+  "components": {
+    "toggles-segmentedcontrol": {
+      "id": "toggles-segmentedcontrol",
+      "path": "./src/SegmentedControl/SegmentedControl.stories.tsx",
+      "name": "SegmentedControl",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SegmentedControl",
+        "exportName": "SegmentedControl",
+        "filePath": "src/SegmentedControl/SegmentedControl.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name attribute for the radio group. A random name is auto-generated if not provided",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              },
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "rules": {
+            "name": "rules",
+            "required": false,
+            "type": {
+              "name": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "shouldUnregister": {
+            "name": "shouldUnregister",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "Uncontrolled component default value",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              },
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "control": {
+            "name": "control",
+            "required": false,
+            "type": {
+              "name": "Control<FieldValues, any, FieldValues>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether the component is disabled",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              },
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "exact": {
+            "name": "exact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "SegmentedControlData<string>"
+            },
+            "description": "Data based on which controls are rendered",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Controlled component value",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called when value changes",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether the component should take 100% width of its parent",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "DefaultMantineColor | undefined"
+            },
+            "description": "Key of `theme.colors` or any valid CSS color, changes indicator background color. By default, uses white in light mode and dark.5 in dark mode",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "(string & {}) | MantineSize | undefined"
+            },
+            "description": "Controls `font-size`, `padding` and `height` properties",
+            "defaultValue": {
+              "value": "'sm'"
+            },
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "MantineRadius | undefined"
+            },
+            "description": "Key of `theme.radius` or any valid CSS value to set `border-radius`, numbers are converted to rem",
+            "defaultValue": {
+              "value": "theme.defaultRadius"
+            },
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "transitionDuration": {
+            "name": "transitionDuration",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Indicator `transition-duration` in ms, set `0` to turn off transitions",
+            "defaultValue": {
+              "value": "200"
+            },
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "transitionTimingFunction": {
+            "name": "transitionTimingFunction",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Indicator `transition-timing-function` property",
+            "defaultValue": {
+              "value": "ease"
+            },
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"vertical\" | \"horizontal\"",
+              "value": [
+                {
+                  "value": "\"vertical\""
+                },
+                {
+                  "value": "\"horizontal\""
+                }
+              ]
+            },
+            "description": "Component orientation",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If set, value cannot be changed",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "autoContrast": {
+            "name": "autoContrast",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If set, automatically adjusts label text color for optimal contrast against the indicator background color",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "withItemsBorders": {
+            "name": "withItemsBorders",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether there should be borders between items",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class added to the root element, if applicable",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "MantineStyleProp"
+            },
+            "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__vars": {
+            "name": "__vars",
+            "required": false,
+            "type": {
+              "name": "CssVarsProp | undefined"
+            },
+            "description": "CSS variables defined on root component element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__size": {
+            "name": "__size",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "`size` property passed down the HTML element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "hiddenFrom": {
+            "name": "hiddenFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint above which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "visibleFrom": {
+            "name": "visibleFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint below which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "lightHidden": {
+            "name": "lightHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "darkHidden": {
+            "name": "darkHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "mod": {
+            "name": "mod",
+            "required": false,
+            "type": {
+              "name": "BoxMod | undefined"
+            },
+            "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "unstyled": {
+            "name": "unstyled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "classNames": {
+            "name": "classNames",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<SegmentedControlStylesNames, string | undefined>> | ((theme: MantineTheme, props: SegmentedControlProps<string>, ctx: unknown) => Partial<...>) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "styles": {
+            "name": "styles",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<SegmentedControlStylesNames, CSSProperties>> | ((theme: MantineTheme, props: SegmentedControlProps<...>, ctx: unknown) => Partial<...>) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "vars": {
+            "name": "vars",
+            "required": false,
+            "type": {
+              "name": "PartialVarsResolver<{ props: SegmentedControlProps<string>; ref: HTMLDivElement; stylesNames: SegmentedControlStylesNames; vars: SegmentedControlCssVariables; signature: <Value extends Primitive = string>(props: SegmentedControlProps<...>) => Element | null; }>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "attributes": {
+            "name": "attributes",
+            "required": false,
+            "type": {
+              "name": "{ input?: Record<string, any> | undefined; label?: Record<string, any> | undefined; control?: Record<string, any> | undefined; root?: Record<string, any> | undefined; indicator?: Record<...> | undefined; innerLabel?: Record<...> | undefined; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "Name attribute for the radio group. A random name is auto-generated if not provided",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rules": {
+          "name": "rules",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            }
+          }
+        },
+        "shouldUnregister": {
+          "name": "shouldUnregister",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Uncontrolled component default value",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "control": {
+          "name": "control",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Control<FieldValues, any, FieldValues>"
+          },
+          "table": {
+            "type": {
+              "summary": "Control<FieldValues, any, FieldValues>"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Determines whether the component is disabled",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "exact": {
+          "name": "exact",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "Data based on which controls are rendered",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SegmentedControlData<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "SegmentedControlData<string>"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled component value",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when value changes",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "Determines whether the component should take 100% width of its parent",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "Key of `theme.colors` or any valid CSS color, changes indicator background color. By default, uses white in light mode and dark.5 in dark mode",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DefaultMantineColor | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "DefaultMantineColor | undefined"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Controls `font-size`, `padding` and `height` properties",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "(string & {}) | MantineSize | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(string & {}) | MantineSize | undefined"
+            },
+            "defaultValue": {
+              "summary": "'sm'"
+            }
+          }
+        },
+        "radius": {
+          "name": "radius",
+          "description": "Key of `theme.radius` or any valid CSS value to set `border-radius`, numbers are converted to rem",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineRadius | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineRadius | undefined"
+            },
+            "defaultValue": {
+              "summary": "theme.defaultRadius"
+            }
+          }
+        },
+        "transitionDuration": {
+          "name": "transitionDuration",
+          "description": "Indicator `transition-duration` in ms, set `0` to turn off transitions",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "200"
+            }
+          }
+        },
+        "transitionTimingFunction": {
+          "name": "transitionTimingFunction",
+          "description": "Indicator `transition-timing-function` property",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "ease"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "Component orientation",
+          "type": {
+            "required": false,
+            "raw": "\"vertical\" | \"horizontal\"",
+            "name": "enum",
+            "value": [
+              "vertical",
+              "horizontal"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"vertical\" | \"horizontal\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "If set, value cannot be changed",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "autoContrast": {
+          "name": "autoContrast",
+          "description": "If set, automatically adjusts label text color for optimal contrast against the indicator background color",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "withItemsBorders": {
+          "name": "withItemsBorders",
+          "description": "Determines whether there should be borders between items",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class added to the root element, if applicable",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineStyleProp"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineStyleProp"
+            }
+          }
+        },
+        "__vars": {
+          "name": "__vars",
+          "description": "CSS variables defined on root component element",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CssVarsProp | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CssVarsProp | undefined"
+            }
+          }
+        },
+        "__size": {
+          "name": "__size",
+          "description": "`size` property passed down the HTML element",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hiddenFrom": {
+          "name": "hiddenFrom",
+          "description": "Breakpoint above which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "visibleFrom": {
+          "name": "visibleFrom",
+          "description": "Breakpoint below which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "lightHidden": {
+          "name": "lightHidden",
+          "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "darkHidden": {
+          "name": "darkHidden",
+          "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "mod": {
+          "name": "mod",
+          "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "BoxMod | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "BoxMod | undefined"
+            }
+          }
+        },
+        "unstyled": {
+          "name": "unstyled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "classNames": {
+          "name": "classNames",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<SegmentedControlStylesNames, string | undefined>> | ((theme: MantineTheme, props: SegmentedControlProps<string>, ctx: unknown) => Partial<...>) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<SegmentedControlStylesNames, string | undefined>> | ((theme: MantineTheme, props: SegmentedControlProps<string>, ctx: unknown) => Partial<...>) | undefined"
+            }
+          }
+        },
+        "styles": {
+          "name": "styles",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<SegmentedControlStylesNames, CSSProperties>> | ((theme: MantineTheme, props: SegmentedControlProps<...>, ctx: unknown) => Partial<...>) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<SegmentedControlStylesNames, CSSProperties>> | ((theme: MantineTheme, props: SegmentedControlProps<...>, ctx: unknown) => Partial<...>) | undefined"
+            }
+          }
+        },
+        "vars": {
+          "name": "vars",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PartialVarsResolver<{ props: SegmentedControlProps<string>; ref: HTMLDivElement; stylesNames: SegmentedControlStylesNames; vars: SegmentedControlCssVariables; signature: <Value extends Primitive = string>(props: SegmentedControlProps<...>) => Element | null; }>"
+          },
+          "table": {
+            "type": {
+              "summary": "PartialVarsResolver<{ props: SegmentedControlProps<string>; ref: HTMLDivElement; stylesNames: SegmentedControlStylesNames; vars: SegmentedControlCssVariables; signature: <Value extends Primitive = string>(props: SegmentedControlProps<...>) => Element | null; }>"
+            }
+          }
+        },
+        "attributes": {
+          "name": "attributes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ input?: Record<string, any> | undefined; label?: Record<string, any> | undefined; control?: Record<string, any> | undefined; root?: Record<string, any> | undefined; indicator?: Record<...> | undefined; innerLabel?: Record<...> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ input?: Record<string, any> | undefined; label?: Record<string, any> | undefined; control?: Record<string, any> | undefined; root?: Record<string, any> | undefined; indicator?: Record<...> | undefined; innerLabel?: Record<...> | undefined; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

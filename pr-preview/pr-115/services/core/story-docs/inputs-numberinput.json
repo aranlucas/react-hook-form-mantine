@@ -1,0 +1,133 @@
+{
+  "components": {
+    "inputs-numberinput": {
+      "id": "inputs-numberinput",
+      "name": "NumberInput",
+      "path": "./src/NumberInput/NumberInput.stories.tsx",
+      "import": "import { NumberInput } from 'react-hook-form-mantine';",
+      "stories": {
+        "inputs-numberinput--primary": {
+          "id": "inputs-numberinput--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <NumberInput\n    name=\"test\"\n    placeholder=\"Your age\"\n    label=\"Your age\"\n    description=\"Must be 18 or older\"\n    min={0}\n    max={120}\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <NumberInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Your age\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Your age\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Must be 18 or older\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={120}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "placeholder",
+                "label",
+                "description",
+                "min",
+                "max"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "inputs-numberinput--with-validation": {
+          "id": "inputs-numberinput--with-validation",
+          "name": "With Validation",
+          "snippet": "const WithValidation = () => (\n  <NumberInput\n    name=\"test\"\n    placeholder=\"Quantity\"\n    label=\"Quantity\"\n    min={1}\n    max={10}\n    rules={{\n      required: {\n        value: true,\n        message: \"Quantity is required\",\n      },\n    }}\n  />\n);",
+          "template": [
+            "const WithValidation = () => (\n  <NumberInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Quantity\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Quantity\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rules",
+              "text": "\n    rules={{\n      required: {\n        value: true,\n        message: \"Quantity is required\",\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "placeholder",
+                "label",
+                "min",
+                "max",
+                "rules"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

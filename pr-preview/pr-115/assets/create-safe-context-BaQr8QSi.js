@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{En as t}from"./iframe-J85kBzRU.js";function n(e){let t=(0,r.createContext)(null);return[t,()=>{let n=(0,r.use)(t);if(n===null)throw Error(e);return n}]}var r;function i(){return(i=e((()=>{r=t()})))()}export{i as n,n as t};

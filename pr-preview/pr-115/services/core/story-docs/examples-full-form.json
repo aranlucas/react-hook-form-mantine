@@ -1,0 +1,64 @@
+{
+  "components": {
+    "examples-full-form": {
+      "id": "examples-full-form",
+      "name": "App",
+      "path": "./example/src/App.stories.tsx",
+      "import": "import App from './App';",
+      "stories": {
+        "examples-full-form--full-form": {
+          "id": "examples-full-form--full-form",
+          "name": "Full Form",
+          "snippet": "const FullForm = () => <App />;",
+          "template": [
+            "const FullForm = () => <App",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "examples-full-form--dark": {
+          "id": "examples-full-form--dark",
+          "name": "Dark",
+          "snippet": "const Dark = () => <App />;",
+          "template": [
+            "const Dark = () => <App",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "examples-full-form--mobile": {
+          "id": "examples-full-form--mobile",
+          "name": "Mobile",
+          "snippet": "const Mobile = () => <App />;",
+          "template": [
+            "const Mobile = () => <App",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,60 @@
+{
+  "components": {
+    "toggles-switchgroup": {
+      "id": "toggles-switchgroup",
+      "name": "SwitchGroup",
+      "path": "./src/Switch/SwitchGroup/SwitchGroup.stories.tsx",
+      "import": "import { Group } from '@mantine/core';\nimport { Switch, SwitchGroup } from 'react-hook-form-mantine';",
+      "stories": {
+        "toggles-switchgroup--primary": {
+          "id": "toggles-switchgroup--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <SwitchGroup\n    name=\"test\"\n    label=\"Select your favorite framework/library\"\n    description=\"This is anonymous\"\n  >\n    <Group mt=\"xs\">\n      <Switch.Item value=\"react\" label=\"React\" />\n      <Switch.Item value=\"svelte\" label=\"Svelte\" />\n      <Switch.Item value=\"ng\" label=\"Angular\" />\n      <Switch.Item value=\"vue\" label=\"Vue\" />\n    </Group>\n  </SwitchGroup>\n);",
+          "template": [
+            "const Primary = () => (\n  <SwitchGroup",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Select your favorite framework/library\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"This is anonymous\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "description",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Group mt=\"xs\">\n      <Switch.Item value=\"react\" label=\"React\" />\n      <Switch.Item value=\"svelte\" label=\"Svelte\" />\n      <Switch.Item value=\"ng\" label=\"Angular\" />\n      <Switch.Item value=\"vue\" label=\"Vue\" />\n    </Group>",
+              "space": "\n    "
+            },
+            "\n  </SwitchGroup>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
