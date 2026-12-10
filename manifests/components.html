@@ -626,7 +626,7 @@
 <main>
   <div class="wrap">
     <div class="note ok" style="margin-bottom: 16px;">
-              Using <code>react-component-meta</code>. Generation took <strong>3.6s</strong>.
+              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
             </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
@@ -698,7 +698,7 @@ __staticSelector?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { slider?: Record&lt;string, any&gt; | undefined; thumb?: Record&lt;string, any&gt; | undefined; sliderOverlay?: Record&lt;string, any&gt; | undefined; }
+attributes?: { slider?: Record&lt;string, any&gt; | undefined; sliderOverlay?: Record&lt;string, any&gt; | undefined; thumb?: Record&lt;string, any&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -771,7 +771,7 @@ shouldUnregister?: boolean
 /**
  * Slider size
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;md&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;md&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -814,18 +814,19 @@ import { ColorPicker, Stack } from '@mantine/core';</code></pre>
               
               
               <pre><code>const Primary = () =&gt; {
-    const [color, setColor] = useState(&quot;#228be6&quot;);
+  const [color, setColor] = useState(&quot;#228be6&quot;);
 
-    return (
-        &lt;Stack&gt;
-            &lt;ColorPicker
-                value={color}
-                onChange={setColor}
-                saturationLabel=&quot;Saturation&quot;
-                hueLabel=&quot;Hue&quot; /&gt;
-            &lt;AlphaSlider aria-label=&quot;Alpha&quot; name=&quot;test&quot; color={color} /&gt;
-        &lt;/Stack&gt;
-    );
+  return (
+    &lt;Stack&gt;
+      &lt;ColorPicker
+        value={color}
+        onChange={setColor}
+        saturationLabel=&quot;Saturation&quot;
+        hueLabel=&quot;Hue&quot;
+      /&gt;
+      &lt;AlphaSlider aria-label=&quot;Alpha&quot; name=&quot;test&quot; color={color} /&gt;
+    &lt;/Stack&gt;
+  );
 };</code></pre>
               
             </div>
@@ -1047,7 +1048,8 @@ withLabel?: boolean = true</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;AngleSlider
+              <pre><code>const Primary = () =&gt; (
+  &lt;AngleSlider
     aria-label=&quot;Angle&quot;
     name=&quot;test&quot;
     marks={[
@@ -1056,7 +1058,9 @@ withLabel?: boolean = true</code></pre>
       { value: 180, label: &quot;180&quot; },
       { value: 270, label: &quot;270&quot; },
     ]}
-    size={96} /&gt;;</code></pre>
+    size={96}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -1066,7 +1070,9 @@ withLabel?: boolean = true</code></pre>
               </div>
               
               
-              <pre><code>const WithoutMarks = () =&gt; &lt;AngleSlider aria-label=&quot;Angle&quot; name=&quot;test&quot; size={120} /&gt;;</code></pre>
+              <pre><code>const WithoutMarks = () =&gt; (
+  &lt;AngleSlider aria-label=&quot;Angle&quot; name=&quot;test&quot; size={120} /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -1130,7 +1136,7 @@ withLabel?: boolean = true</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { App } from 'example';</code></pre>
+                <pre><code>import App from './App';</code></pre>
               </div>
           
           
@@ -1247,7 +1253,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -1291,7 +1297,7 @@ clearButtonProps?: InputClearButtonProps
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Props passed down to `Combobox` component
@@ -1377,7 +1383,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -1397,7 +1403,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -1499,7 +1505,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -1533,7 +1539,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -1609,12 +1615,15 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;Autocomplete
+              <pre><code>const Primary = () =&gt; (
+  &lt;Autocomplete
     name=&quot;test&quot;
     label=&quot;Your favorite framework&quot;
     placeholder=&quot;Pick one&quot;
     description=&quot;Start typing to see suggestions&quot;
-    data={[&quot;React&quot;, &quot;Angular&quot;, &quot;Vue&quot;, &quot;Svelte&quot;]} /&gt;;</code></pre>
+    data={[&quot;React&quot;, &quot;Angular&quot;, &quot;Vue&quot;, &quot;Svelte&quot;]}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -1624,7 +1633,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;Autocomplete
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;Autocomplete
     name=&quot;test&quot;
     label=&quot;Required framework&quot;
     placeholder=&quot;Pick one&quot;
@@ -1634,7 +1644,9 @@ wrapperProps?: WrapperProps</code></pre>
         value: true,
         message: &quot;Please select a framework&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -1700,7 +1712,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { body?: Record&lt;string, any&gt; | undefined; input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 4 more ...; labelWrapper?: Record&lt;...&gt; | undefined; }
+attributes?: { body?: Record&lt;string, any&gt; | undefined; input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; icon?: Record&lt;string, any&gt; | undefined; ... 4 more ...; labelWrapper?: Record&lt;...&gt; | undefined; }
 
 /**
  * If set, adjusts icon color based on background color for `filled` variant
@@ -1806,7 +1818,7 @@ shouldUnregister?: boolean
 /**
  * Controls size of the component
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -1857,10 +1869,13 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;Checkbox
+              <pre><code>const Primary = () =&gt; (
+  &lt;Checkbox
     name=&quot;test&quot;
     label=&quot;I agree to sell my privacy&quot;
-    description=&quot;You can unsubscribe at any time&quot; /&gt;;</code></pre>
+    description=&quot;You can unsubscribe at any time&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -1870,7 +1885,8 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
               </div>
               
               
-              <pre><code>const Required = () =&gt; &lt;Checkbox
+              <pre><code>const Required = () =&gt; (
+  &lt;Checkbox
     name=&quot;test&quot;
     label=&quot;I accept the terms and conditions&quot;
     rules={{
@@ -1878,7 +1894,9 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
         value: true,
         message: &quot;You must accept the terms&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -1951,7 +1969,7 @@ __stylesApiProps?: Record&lt;string, any&gt;
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { label?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; success?: Record&lt;string, any&gt; | undefined; required?: Record&lt;...&gt; | undefined; root?: Record&lt;...&gt; | undefined; }
+attributes?: { label?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; required?: Record&lt;string, any&gt; | undefined; root?: Record&lt;string, any&gt; | undefined; description?: Record&lt;...&gt; | undefined; success?: Record&lt;...&gt; | undefined; }
 
 /**
  * `Checkbox` components and any other elements
@@ -2029,7 +2047,7 @@ inputContainer?: (children: ReactNode) =&gt; ReactNode = React.Fragment
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -2039,7 +2057,7 @@ label?: ReactNode
 /**
  * Root element for the label. Use `&#39;div&#39;` when wrapper contains multiple input elements and you need to handle `htmlFor` manually.
  */
-labelElement?: &quot;div&quot; | &quot;label&quot; = &#39;label&#39;
+labelElement?: &quot;label&quot; | &quot;div&quot; = &#39;label&#39;
 
 /**
  * Props passed down to the `Input.Label` component
@@ -2088,7 +2106,7 @@ shouldUnregister?: boolean
 /**
  * Controls size of the `Input.Wrapper`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -2144,8 +2162,7 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
                   <span class="ex-name">Imports</span>
                 </div>
                 <pre><code>import { Checkbox, CheckboxGroup } from 'react-hook-form-mantine';
-import { Group } from '@mantine/core';
-import { Checkbox } from '../Checkbox';</code></pre>
+import { Group } from '@mantine/core';</code></pre>
               </div>
           
           
@@ -2156,15 +2173,20 @@ import { Checkbox } from '../Checkbox';</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;CheckboxGroup
+              <pre><code>const Primary = () =&gt; (
+  &lt;CheckboxGroup
     name=&quot;test&quot;
     label=&quot;Select your favorite frameworks/libraries&quot;
-    description=&quot;Choose all that apply&quot;&gt;(&lt;Group mt=&quot;xs&quot;&gt;
+    description=&quot;Choose all that apply&quot;
+  &gt;
+    &lt;Group mt=&quot;xs&quot;&gt;
       &lt;Checkbox.Item value=&quot;react&quot; label=&quot;React&quot; /&gt;
       &lt;Checkbox.Item value=&quot;svelte&quot; label=&quot;Svelte&quot; /&gt;
       &lt;Checkbox.Item value=&quot;ng&quot; label=&quot;Angular&quot; /&gt;
       &lt;Checkbox.Item value=&quot;vue&quot; label=&quot;Vue&quot; /&gt;
-    &lt;/Group&gt;)&lt;/CheckboxGroup&gt;;</code></pre>
+    &lt;/Group&gt;
+  &lt;/CheckboxGroup&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -2174,7 +2196,8 @@ import { Checkbox } from '../Checkbox';</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;CheckboxGroup
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;CheckboxGroup
     name=&quot;test&quot;
     label=&quot;Required selection&quot;
     rules={{
@@ -2182,12 +2205,16 @@ import { Checkbox } from '../Checkbox';</code></pre>
         value: true,
         message: &quot;Please select at least one option&quot;,
       },
-    }}&gt;(&lt;Group mt=&quot;xs&quot;&gt;
+    }}
+  &gt;
+    &lt;Group mt=&quot;xs&quot;&gt;
       &lt;Checkbox.Item value=&quot;react&quot; label=&quot;React&quot; /&gt;
       &lt;Checkbox.Item value=&quot;svelte&quot; label=&quot;Svelte&quot; /&gt;
       &lt;Checkbox.Item value=&quot;ng&quot; label=&quot;Angular&quot; /&gt;
       &lt;Checkbox.Item value=&quot;vue&quot; label=&quot;Vue&quot; /&gt;
-    &lt;/Group&gt;)&lt;/CheckboxGroup&gt;;</code></pre>
+    &lt;/Group&gt;
+  &lt;/CheckboxGroup&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -2517,10 +2544,10 @@ shouldUnregister?: boolean</code></pre>
               
               
               <pre><code>const Single = () =&gt; &lt;ChipGroup name=&quot;test&quot; multiple={false}&gt;
-    &lt;Chip.Item value=&quot;react&quot;&gt;React&lt;/Chip.Item&gt;
-    &lt;Chip.Item value=&quot;ng&quot;&gt;Angular&lt;/Chip.Item&gt;
-    &lt;Chip.Item value=&quot;svelte&quot;&gt;Svelte&lt;/Chip.Item&gt;
-    &lt;Chip.Item value=&quot;vue&quot;&gt;Vue&lt;/Chip.Item&gt;
+  &lt;Chip.Item value=&quot;react&quot;&gt;React&lt;/Chip.Item&gt;
+  &lt;Chip.Item value=&quot;ng&quot;&gt;Angular&lt;/Chip.Item&gt;
+  &lt;Chip.Item value=&quot;svelte&quot;&gt;Svelte&lt;/Chip.Item&gt;
+  &lt;Chip.Item value=&quot;vue&quot;&gt;Vue&lt;/Chip.Item&gt;
 &lt;/ChipGroup&gt;;</code></pre>
               
             </div>
@@ -2532,10 +2559,10 @@ shouldUnregister?: boolean</code></pre>
               
               
               <pre><code>const Multiple = () =&gt; &lt;ChipGroup name=&quot;test&quot; multiple&gt;
-    &lt;Chip.Item value=&quot;react&quot;&gt;React&lt;/Chip.Item&gt;
-    &lt;Chip.Item value=&quot;ng&quot;&gt;Angular&lt;/Chip.Item&gt;
-    &lt;Chip.Item value=&quot;svelte&quot;&gt;Svelte&lt;/Chip.Item&gt;
-    &lt;Chip.Item value=&quot;vue&quot;&gt;Vue&lt;/Chip.Item&gt;
+  &lt;Chip.Item value=&quot;react&quot;&gt;React&lt;/Chip.Item&gt;
+  &lt;Chip.Item value=&quot;ng&quot;&gt;Angular&lt;/Chip.Item&gt;
+  &lt;Chip.Item value=&quot;svelte&quot;&gt;Svelte&lt;/Chip.Item&gt;
+  &lt;Chip.Item value=&quot;vue&quot;&gt;Vue&lt;/Chip.Item&gt;
 &lt;/ChipGroup&gt;;</code></pre>
               
             </div>
@@ -2622,7 +2649,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -2737,7 +2764,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -2757,7 +2784,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -2834,7 +2861,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -2853,7 +2880,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -2949,12 +2976,15 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;ColorInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;ColorInput
     eyeDropperButtonProps={{ &quot;aria-label&quot;: &quot;Pick a color from the screen&quot; }}
     name=&quot;test&quot;
     label=&quot;Pick a color&quot;
     placeholder=&quot;Pick color&quot;
-    description=&quot;Select or enter a color&quot; /&gt;;</code></pre>
+    description=&quot;Select or enter a color&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -2964,11 +2994,14 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Empty = () =&gt; &lt;ColorInput
+              <pre><code>const Empty = () =&gt; (
+  &lt;ColorInput
     eyeDropperButtonProps={{ &quot;aria-label&quot;: &quot;Pick a color from the screen&quot; }}
     name=&quot;test&quot;
     label=&quot;Color input&quot;
-    placeholder=&quot;Pick color&quot; /&gt;;</code></pre>
+    placeholder=&quot;Pick color&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -3048,7 +3081,7 @@ __vars?: CssVarsProp | undefined
  */
 alphaLabel?: string
 
-attributes?: { body?: Record&lt;string, any&gt; | undefined; wrapper?: Record&lt;string, any&gt; | undefined; slider?: Record&lt;string, any&gt; | undefined; thumb?: Record&lt;string, any&gt; | undefined; ... 6 more ...; swatch?: Record&lt;...&gt; | undefined; }
+attributes?: { body?: Record&lt;string, any&gt; | undefined; slider?: Record&lt;string, any&gt; | undefined; sliderOverlay?: Record&lt;string, any&gt; | undefined; thumb?: Record&lt;string, any&gt; | undefined; ... 6 more ...; swatch?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -3142,7 +3175,7 @@ shouldUnregister?: boolean
 /**
  * Component size
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;md&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;md&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -3198,12 +3231,15 @@ withPicker?: boolean = true</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;ColorPicker
+              <pre><code>const Primary = () =&gt; (
+  &lt;ColorPicker
     saturationLabel=&quot;Saturation&quot;
     hueLabel=&quot;Hue&quot;
     alphaLabel=&quot;Alpha&quot;
     name=&quot;test&quot;
-    format=&quot;rgba&quot; /&gt;;</code></pre>
+    format=&quot;rgba&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -3213,12 +3249,15 @@ withPicker?: boolean = true</code></pre>
               </div>
               
               
-              <pre><code>const HexFormat = () =&gt; &lt;ColorPicker
+              <pre><code>const HexFormat = () =&gt; (
+  &lt;ColorPicker
     saturationLabel=&quot;Saturation&quot;
     hueLabel=&quot;Hue&quot;
     alphaLabel=&quot;Alpha&quot;
     name=&quot;test&quot;
-    format=&quot;hex&quot; /&gt;;</code></pre>
+    format=&quot;hex&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -3304,7 +3343,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -3423,7 +3462,7 @@ allowDeselect?: boolean
  */
 ariaLabels?: CalendarAriaLabels
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 32 more ...; presetButton?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 32 more ...; presetButton?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -3445,7 +3484,7 @@ clearButtonProps?: DetailedHTMLProps&lt;ButtonHTMLAttributes&lt;HTMLButtonElemen
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Number of columns to scroll with next/prev buttons, same as `numberOfColumns` if not set explicitly
@@ -3561,7 +3600,7 @@ hasNextLevel?: boolean = true
 /**
  * Controls order
  */
-headerControlsOrder?: (&quot;next&quot; | &quot;previous&quot; | &quot;level&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
+headerControlsOrder?: (&quot;level&quot; | &quot;previous&quot; | &quot;next&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
 
 /**
  * Breakpoint above which the component is hidden with `display: none`
@@ -3596,7 +3635,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -3616,7 +3655,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -3823,7 +3862,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -3973,12 +4012,15 @@ yearsSelectRange?: [number, number]</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;DateInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;DateInput
     name=&quot;test&quot;
     label=&quot;Pick a date&quot;
     placeholder=&quot;Pick a date&quot;
     description=&quot;Select any date&quot;
-    valueFormat=&quot;YYYY-MM-DD&quot; /&gt;;</code></pre>
+    valueFormat=&quot;YYYY-MM-DD&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -3988,11 +4030,14 @@ yearsSelectRange?: [number, number]</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;DateInput
+              <pre><code>const WithValue = () =&gt; (
+  &lt;DateInput
     name=&quot;test&quot;
     label=&quot;Date input&quot;
     placeholder=&quot;Pick a date&quot;
-    valueFormat=&quot;MMMM DD, YYYY&quot; /&gt;;</code></pre>
+    valueFormat=&quot;MMMM DD, YYYY&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -4267,7 +4312,7 @@ getYearControlProps?: (date: string) =&gt; Partial&lt;PickerControlProps&gt; &am
 /**
  * Controls order
  */
-headerControlsOrder?: (&quot;next&quot; | &quot;previous&quot; | &quot;level&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
+headerControlsOrder?: (&quot;level&quot; | &quot;previous&quot; | &quot;next&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
 
 /**
  * Breakpoint above which the component is hidden with `display: none`
@@ -4452,7 +4497,7 @@ styles?: Partial&lt;Record&lt;DatePickerStylesNames, CSSProperties&gt;&gt; | ((t
 /**
  * Picker type: range, multiple or default
  */
-type?: &quot;multiple&quot; | &quot;default&quot; | &quot;range&quot;
+type?: &quot;default&quot; | &quot;multiple&quot; | &quot;range&quot;
 
 unstyled?: boolean
 
@@ -4527,7 +4572,9 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;DatePicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;;</code></pre>
+              <pre><code>const Primary = () =&gt; (
+  &lt;DatePicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -4537,7 +4584,13 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;DatePicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; defaultDate=&quot;2026-01-01&quot; /&gt;;</code></pre>
+              <pre><code>const WithValue = () =&gt; (
+  &lt;DatePicker
+    ariaLabels={calendarAriaLabels}
+    name=&quot;test&quot;
+    defaultDate=&quot;2026-01-01&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -4623,7 +4676,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -4752,7 +4805,7 @@ allowSingleDateInRange?: boolean
  */
 ariaLabels?: CalendarAriaLabels
 
-attributes?: { placeholder?: Record&lt;string, any&gt; | undefined; input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; ... 33 more ...; datePickerRoot?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 33 more ...; datePickerRoot?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -4774,7 +4827,7 @@ clearButtonProps?: DetailedHTMLProps&lt;ButtonHTMLAttributes&lt;HTMLButtonElemen
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Determines whether the dropdown is closed when date is selected, not applicable with `type=&quot;multiple&quot;`
@@ -4890,7 +4943,7 @@ getYearControlProps?: (date: string) =&gt; Partial&lt;PickerControlProps&gt; &am
 /**
  * Controls order
  */
-headerControlsOrder?: (&quot;next&quot; | &quot;previous&quot; | &quot;level&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
+headerControlsOrder?: (&quot;level&quot; | &quot;previous&quot; | &quot;next&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
 
 /**
  * Breakpoint above which the component is hidden with `display: none`
@@ -4925,7 +4978,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -4950,7 +5003,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -5169,7 +5222,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -5215,7 +5268,7 @@ successProps?: InputSuccessProps &amp; DataAttributes &amp; PlaceholderPolymorph
 /**
  * Picker type: range, multiple or default
  */
-type?: &quot;multiple&quot; | &quot;default&quot; | &quot;range&quot;
+type?: &quot;default&quot; | &quot;multiple&quot; | &quot;range&quot;
 
 unstyled?: boolean
 
@@ -5319,12 +5372,15 @@ yearsSelectRange?: [number, number]</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;DatePickerInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;DatePickerInput
     name=&quot;test&quot;
     label=&quot;Pick date&quot;
     placeholder=&quot;Pick date&quot;
     description=&quot;Select a date from the calendar&quot;
-    valueFormat=&quot;YYYY-MM-DD&quot; /&gt;;</code></pre>
+    valueFormat=&quot;YYYY-MM-DD&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -5334,11 +5390,14 @@ yearsSelectRange?: [number, number]</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;DatePickerInput
+              <pre><code>const WithValue = () =&gt; (
+  &lt;DatePickerInput
     name=&quot;test&quot;
     label=&quot;Date input&quot;
     placeholder=&quot;Pick date&quot;
-    valueFormat=&quot;MMMM DD, YYYY&quot; /&gt;;</code></pre>
+    valueFormat=&quot;MMMM DD, YYYY&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -5424,7 +5483,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -5543,7 +5602,7 @@ allowSingleDateInRange?: undefined
  */
 ariaLabels?: CalendarAriaLabels
 
-attributes?: { placeholder?: Record&lt;string, any&gt; | undefined; input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; ... 39 more ...; rangeInfo?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 39 more ...; rangeInfo?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -5565,7 +5624,7 @@ clearButtonProps?: DetailedHTMLProps&lt;ButtonHTMLAttributes&lt;HTMLButtonElemen
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Number of columns to scroll with next/prev buttons, same as `numberOfColumns` if not set explicitly
@@ -5681,7 +5740,7 @@ getYearControlProps?: (date: string) =&gt; Partial&lt;PickerControlProps&gt; &am
 /**
  * Controls order
  */
-headerControlsOrder?: (&quot;next&quot; | &quot;previous&quot; | &quot;level&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
+headerControlsOrder?: (&quot;level&quot; | &quot;previous&quot; | &quot;next&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
 
 /**
  * Breakpoint above which the component is hidden with `display: none`
@@ -5716,7 +5775,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -5741,7 +5800,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -5953,7 +6012,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -6113,12 +6172,15 @@ yearsSelectRange?: [number, number]</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;DateTimePicker
+              <pre><code>const Primary = () =&gt; (
+  &lt;DateTimePicker
     name=&quot;test&quot;
     label=&quot;Pick date and time&quot;
     placeholder=&quot;Pick date and time&quot;
     description=&quot;Select date and time&quot;
-    valueFormat=&quot;YYYY-MM-DD HH:mm&quot; /&gt;;</code></pre>
+    valueFormat=&quot;YYYY-MM-DD HH:mm&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -6128,11 +6190,14 @@ yearsSelectRange?: [number, number]</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;DateTimePicker
+              <pre><code>const WithValue = () =&gt; (
+  &lt;DateTimePicker
     name=&quot;test&quot;
     label=&quot;Date and time&quot;
     placeholder=&quot;Pick date and time&quot;
-    valueFormat=&quot;MMMM DD, YYYY hh:mm A&quot; /&gt;;</code></pre>
+    valueFormat=&quot;MMMM DD, YYYY hh:mm A&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -6218,7 +6283,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -6240,7 +6305,7 @@ __vars?: CssVarsProp | undefined
  */
 accept?: string
 
-attributes?: { placeholder?: Record&lt;string, any&gt; | undefined; input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; ... 6 more ...; root?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 6 more ...; bottomSection?: Record&lt;...&gt; | undefined; }
 
 /**
  * Specifies that, optionally, a new file should be captured, and which device should be used to capture that new media of a type defined by the accept attribute.
@@ -6267,7 +6332,7 @@ clearButtonProps?: DetailedHTMLProps&lt;ButtonHTMLAttributes&lt;HTMLButtonElemen
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 component?: any
 
@@ -6335,7 +6400,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -6355,7 +6420,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -6445,7 +6510,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -6464,7 +6529,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -6540,12 +6605,15 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;FileInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;FileInput
     name=&quot;test&quot;
     label=&quot;Your Resume&quot;
     placeholder=&quot;Pick file&quot;
     description=&quot;Upload your resume (PDF, DOC, DOCX)&quot;
-    accept=&quot;.pdf,.doc,.docx&quot; /&gt;;</code></pre>
+    accept=&quot;.pdf,.doc,.docx&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -6555,7 +6623,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;FileInput
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;FileInput
     name=&quot;test&quot;
     label=&quot;Upload file&quot;
     placeholder=&quot;Pick file&quot;
@@ -6565,7 +6634,9 @@ wrapperProps?: WrapperProps</code></pre>
         value: true,
         message: &quot;File is required&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -6640,7 +6711,7 @@ __staticSelector?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { slider?: Record&lt;string, any&gt; | undefined; thumb?: Record&lt;string, any&gt; | undefined; sliderOverlay?: Record&lt;string, any&gt; | undefined; }
+attributes?: { slider?: Record&lt;string, any&gt; | undefined; sliderOverlay?: Record&lt;string, any&gt; | undefined; thumb?: Record&lt;string, any&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -6711,7 +6782,7 @@ shouldUnregister?: boolean
 /**
  * Slider size
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;md&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;md&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -6754,7 +6825,7 @@ import { Stack } from '@mantine/core';</code></pre>
               
               
               <pre><code>const Primary = () =&gt; &lt;Stack&gt;
-    &lt;HueSlider aria-label=&quot;Hue&quot; name=&quot;test&quot; /&gt;
+  &lt;HueSlider aria-label=&quot;Hue&quot; name=&quot;test&quot; /&gt;
 &lt;/Stack&gt;;</code></pre>
               
             </div>
@@ -7042,7 +7113,7 @@ getYearControlProps?: (date: string) =&gt; Partial&lt;PickerControlProps&gt; &am
 /**
  * Controls order
  */
-headerControlsOrder?: (&quot;next&quot; | &quot;previous&quot; | &quot;level&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
+headerControlsOrder?: (&quot;level&quot; | &quot;previous&quot; | &quot;next&quot;)[] = [&#39;previous&#39;, &#39;level&#39;, &#39;next&#39;]
 
 /**
  * Breakpoint above which the component is hidden with `display: none`
@@ -7247,7 +7318,7 @@ timePickerProps?: Omit&lt;TimePickerProps, &quot;value&quot; | &quot;defaultValu
 /**
  * Picker type: range, multiple or default
  */
-type?: &quot;multiple&quot; | &quot;default&quot; | &quot;range&quot;
+type?: &quot;default&quot; | &quot;multiple&quot; | &quot;range&quot;
 
 unstyled?: boolean
 
@@ -7332,10 +7403,13 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;InlineDateTimePicker
+              <pre><code>const Primary = () =&gt; (
+  &lt;InlineDateTimePicker
     ariaLabels={calendarAriaLabels}
     submitButtonProps={{ &quot;aria-label&quot;: &quot;Confirm date and time&quot; }}
-    name=&quot;test&quot; /&gt;;</code></pre>
+    name=&quot;test&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -7345,10 +7419,13 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;InlineDateTimePicker
+              <pre><code>const WithValue = () =&gt; (
+  &lt;InlineDateTimePicker
     ariaLabels={calendarAriaLabels}
     submitButtonProps={{ &quot;aria-label&quot;: &quot;Confirm date and time&quot; }}
-    name=&quot;test&quot; /&gt;;</code></pre>
+    name=&quot;test&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -7517,14 +7594,15 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
               
               
               <pre><code>const WithError = () =&gt; &lt;Input
-    name=&quot;test&quot;
-    rules={{
-      required: {
-        value: true,
-        message: &quot;Required&quot;,
-      },
-    }}
-    {...{ &quot;aria-label&quot;: &quot;Answer&quot; }} /&gt;;</code></pre>
+  name=&quot;test&quot;
+  rules={{
+    required: {
+      value: true,
+      message: &quot;Required&quot;,
+    },
+  }}
+  {...{ &quot;aria-label&quot;: &quot;Answer&quot; }}
+/&gt;;</code></pre>
               
             </div>
         </div>
@@ -7610,7 +7688,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -7629,7 +7707,7 @@ __staticSelector?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 5 more ...; root?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 5 more ...; bottomSection?: Record&lt;...&gt; | undefined; }
 
 /**
  * If set, enables textarea height growing with its content
@@ -7722,7 +7800,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -7742,7 +7820,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -7814,7 +7892,7 @@ required?: boolean = false
 /**
  * Controls `resize` CSS property
  */
-resize?: &quot;both&quot; | &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;none&quot; | &quot;block&quot; | &quot;horizontal&quot; | &quot;inline&quot; | &quot;vertical&quot; = &#39;none&#39;
+resize?: &quot;-moz-initial&quot; | &quot;block&quot; | &quot;both&quot; | &quot;horizontal&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;inline&quot; | &quot;none&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;vertical&quot; = &#39;none&#39;
 
 /**
  * Content section displayed on the right side of the input
@@ -7824,7 +7902,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -7848,7 +7926,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -7924,14 +8002,17 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;JsonInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;JsonInput
     name=&quot;test&quot;
     label=&quot;Your package.json&quot;
     placeholder=&quot;Textarea will autosize to fit the content&quot;
     description=&quot;Paste a valid JSON document&quot;
     formatOnBlur
     autosize
-    minRows={4} /&gt;;</code></pre>
+    minRows={4}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -7941,12 +8022,15 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;JsonInput
+              <pre><code>const WithValue = () =&gt; (
+  &lt;JsonInput
     name=&quot;test&quot;
     label=&quot;JSON input&quot;
     placeholder=&quot;Enter JSON&quot;
     formatOnBlur
-    validationError=&quot;Invalid JSON&quot; /&gt;;</code></pre>
+    validationError=&quot;Invalid JSON&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -8032,7 +8116,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -8054,7 +8138,7 @@ __vars?: CssVarsProp | undefined
  */
 alwaysShowMask?: boolean
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 5 more ...; root?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 5 more ...; bottomSection?: Record&lt;...&gt; | undefined; }
 
 /**
  * Clear value on blur when mask is incomplete, `false` by default
@@ -8127,7 +8211,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -8147,7 +8231,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -8234,7 +8318,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -8263,7 +8347,7 @@ showMaskOnFocus?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Character displayed in unfilled slots, `&quot;_&quot;` by default
@@ -8349,12 +8433,15 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const PhoneNumber = () =&gt; &lt;MaskInput
+              <pre><code>const PhoneNumber = () =&gt; (
+  &lt;MaskInput
     name=&quot;test&quot;
     label=&quot;Phone number&quot;
     placeholder=&quot;(555) 123-4567&quot;
     description=&quot;Enter your phone number&quot;
-    mask=&quot;(000) 000-0000&quot; /&gt;;</code></pre>
+    mask=&quot;(000) 000-0000&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8364,12 +8451,15 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const CreditCard = () =&gt; &lt;MaskInput
+              <pre><code>const CreditCard = () =&gt; (
+  &lt;MaskInput
     name=&quot;test&quot;
     label=&quot;Credit card number&quot;
     placeholder=&quot;1234 5678 9012 3456&quot;
     description=&quot;Enter your credit card number&quot;
-    mask=&quot;0000 0000 0000 0000&quot; /&gt;;</code></pre>
+    mask=&quot;0000 0000 0000 0000&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -8702,7 +8792,7 @@ styles?: Partial&lt;Record&lt;MonthPickerStylesNames, CSSProperties&gt;&gt; | ((
 /**
  * Picker type: range, multiple or default
  */
-type?: &quot;multiple&quot; | &quot;default&quot; | &quot;range&quot;
+type?: &quot;default&quot; | &quot;multiple&quot; | &quot;range&quot;
 
 unstyled?: boolean
 
@@ -8757,7 +8847,9 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;MonthPicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;;</code></pre>
+              <pre><code>const Primary = () =&gt; (
+  &lt;MonthPicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8767,7 +8859,9 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;MonthPicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;;</code></pre>
+              <pre><code>const WithValue = () =&gt; (
+  &lt;MonthPicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -8853,7 +8947,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -8942,7 +9036,7 @@ allowSingleDateInRange?: boolean
  */
 ariaLabels?: CalendarAriaLabels
 
-attributes?: { placeholder?: Record&lt;string, any&gt; | undefined; input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; ... 23 more ...; monthPickerRoot?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 23 more ...; monthPickerRoot?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -8964,7 +9058,7 @@ clearButtonProps?: DetailedHTMLProps&lt;ButtonHTMLAttributes&lt;HTMLButtonElemen
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Determines whether the dropdown is closed when date is selected, not applicable with `type=&quot;multiple&quot;`
@@ -9070,7 +9164,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -9095,7 +9189,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -9267,7 +9361,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -9313,7 +9407,7 @@ successProps?: InputSuccessProps &amp; DataAttributes &amp; PlaceholderPolymorph
 /**
  * Picker type: range, multiple or default
  */
-type?: &quot;multiple&quot; | &quot;default&quot; | &quot;range&quot;
+type?: &quot;default&quot; | &quot;multiple&quot; | &quot;range&quot;
 
 unstyled?: boolean
 
@@ -9397,11 +9491,14 @@ yearsListFormat?: DateLabelFormat | undefined = &quot;YYYY&quot;</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;MonthPickerInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;MonthPickerInput
     name=&quot;test&quot;
     label=&quot;Pick a month&quot;
     placeholder=&quot;Pick a month&quot;
-    description=&quot;Select a month from the calendar&quot; /&gt;;</code></pre>
+    description=&quot;Select a month from the calendar&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -9411,7 +9508,13 @@ yearsListFormat?: DateLabelFormat | undefined = &quot;YYYY&quot;</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;MonthPickerInput name=&quot;test&quot; label=&quot;Month input&quot; placeholder=&quot;Pick a month&quot; /&gt;;</code></pre>
+              <pre><code>const WithValue = () =&gt; (
+  &lt;MonthPickerInput
+    name=&quot;test&quot;
+    label=&quot;Month input&quot;
+    placeholder=&quot;Pick a month&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -9497,7 +9600,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -9551,7 +9654,7 @@ clearSearchOnChange?: boolean = true
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Props passed down to `Combobox` component
@@ -9657,7 +9760,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -9677,7 +9780,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -9814,7 +9917,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -9858,7 +9961,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -9949,12 +10052,15 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;MultiSelect
+              <pre><code>const Primary = () =&gt; (
+  &lt;MultiSelect
     name=&quot;test&quot;
     label=&quot;Your favorite frameworks/libraries&quot;
     placeholder=&quot;Pick all that you like&quot;
     description=&quot;Choose all that apply&quot;
-    data={[&quot;React&quot;, &quot;Angular&quot;, &quot;Vue&quot;, &quot;Svelte&quot;]} /&gt;;</code></pre>
+    data={[&quot;React&quot;, &quot;Angular&quot;, &quot;Vue&quot;, &quot;Svelte&quot;]}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -9964,7 +10070,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;MultiSelect
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;MultiSelect
     name=&quot;test&quot;
     label=&quot;Required selection&quot;
     placeholder=&quot;Pick at least one&quot;
@@ -9974,7 +10081,9 @@ wrapperProps?: WrapperProps</code></pre>
         value: true,
         message: &quot;Please select at least one framework&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -10060,7 +10169,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -10077,7 +10186,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 5 more ...; root?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 5 more ...; bottomSection?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -10146,7 +10255,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -10166,7 +10275,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -10223,7 +10332,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -10242,7 +10351,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -10313,11 +10422,14 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;NativeSelect
+              <pre><code>const Primary = () =&gt; (
+  &lt;NativeSelect
     name=&quot;test&quot;
     label=&quot;Select your favorite framework/library&quot;
     description=&quot;This is anonymous&quot;
-    data={[&quot;React&quot;, &quot;Vue&quot;, &quot;Angular&quot;, &quot;Svelte&quot;]} /&gt;;</code></pre>
+    data={[&quot;React&quot;, &quot;Vue&quot;, &quot;Angular&quot;, &quot;Svelte&quot;]}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -10327,7 +10439,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;NativeSelect
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;NativeSelect
     name=&quot;test&quot;
     label=&quot;Required selection&quot;
     data={[&quot;React&quot;, &quot;Vue&quot;, &quot;Angular&quot;, &quot;Svelte&quot;]}
@@ -10336,7 +10449,9 @@ wrapperProps?: WrapperProps</code></pre>
         value: true,
         message: &quot;Please select a framework&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -10359,7 +10474,7 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> NumberInput</h2>
       <div class="badges">
-        <label for="c-24-inputs-numberinput-props" class="badge ok as-toggle">87 prop types</label>
+        <label for="c-24-inputs-numberinput-props" class="badge ok as-toggle">57 prop types</label>
         <label for="c-24-inputs-numberinput-info" class="badge info as-toggle">1 info</label>
         <label for="c-24-inputs-numberinput-stories" class="badge ok as-toggle">2 stories</label>
         
@@ -10395,7 +10510,7 @@ wrapperProps?: WrapperProps</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">87 prop types</span>
+              <span class="badge ok">57 prop types</span>
             </div>
             <pre><code>Component: src/NumberInput/NumberInput.tsx::NumberInput</code></pre>
             <pre><code>Props:</code></pre>
@@ -10422,7 +10537,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -10439,35 +10554,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-/**
- * If set, decimal values are allowed
- */
-allowDecimal?: boolean = true
-
-/**
- * Characters which when pressed result in a decimal separator. These characters will be replaced by the `decimalSeparator` in the input value.
- */
-allowedDecimalSeparators?: string[] = [&#39;.&#39;, &#39;,&#39;]
-
-/**
- * Determines whether leading zeros are allowed during input. If `false`, leading zeros are removed as you type (e.g., typing `007` results in `7`). Works in conjunction with `trimLeadingZeroesOnBlur`.
- */
-allowLeadingZeros?: boolean = true
-
-/**
- * Determines whether negative numbers are allowed. If `false`, the input will not accept negative values, and the decrement button will stop at `0` (when `min` is not set).
- */
-allowNegative?: boolean = true
-
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 7 more ...; control?: Record&lt;...&gt; | undefined; }
-
-/**
- * Controls how values are clamped to the `min`/`max` range:
- * - `&#39;blur&#39;` (default): User can type any value, but it&#39;s clamped when the input loses focus
- * - `&#39;strict&#39;`: User cannot type values outside the range
- * - `&#39;none&#39;`: No clamping; `min`/`max` only apply to increment/decrement controls and arrow keys
- */
-clampBehavior?: &quot;none&quot; | &quot;strict&quot; | &quot;blur&quot;
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; controls?: Record&lt;string, any&gt; | undefined; ... 7 more ...; bottomSection?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -10482,16 +10569,6 @@ control?: Control&lt;T, any, T&gt;
  * Determines whether component should be hidden in dark color scheme with `display: none`
  */
 darkHidden?: boolean
-
-/**
- * Limits the number of digits that can be entered after the decimal point
- */
-decimalScale?: number = Infinity
-
-/**
- * Character used as a decimal separator. Generally used with `allowedDecimalSeparators` prop.
- */
-decimalSeparator?: string = &#39;.&#39;
 
 defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
 
@@ -10523,24 +10600,9 @@ errorProps?: InputErrorProps &amp; DataAttributes &amp; PlaceholderPolymorphicPr
 exact?: boolean
 
 /**
- * If `true`, automatically pads the decimal part with zeros to match `decimalScale` (e.g., with `decimalScale={2}`, typing `5.1` displays as `5.10`). Requires `decimalScale` to be set.
- */
-fixedDecimalScale?: boolean = false
-
-/**
- * Increment/decrement handlers
- */
-handlersRef?: Ref&lt;NumberInputHandlers | undefined&gt; | undefined
-
-/**
  * Breakpoint above which the component is hidden with `display: none`
  */
 hiddenFrom?: MantineBreakpoint | undefined
-
-/**
- * If set, the up/down controls are hidden
- */
-hideControls?: boolean = false
 
 /**
  * Render function to wrap the input element. Useful for adding tooltips, popovers, or other wrappers around the input.
@@ -10555,12 +10617,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
-
-/**
- * A function to validate the input value. If this function returns `false`, the `onChange` will not be called and the input value will not change.
- */
-isAllowed?: (values: NumberFormatValues) =&gt; boolean
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -10580,7 +10637,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -10613,46 +10670,11 @@ loading?: boolean = false
 loadingPosition?: &quot;left&quot; | &quot;right&quot; = &#39;right&#39;
 
 /**
- * Maximum possible value
- */
-max?: number
-
-/**
- * Minimum possible value
- */
-min?: number
-
-/**
  * Element modifiers transformed into `data-` attributes, for example, `{ &#39;data-size&#39;: &#39;xl&#39; }`, falsy values are removed
  */
 mod?: BoxMod | undefined
 
 name: string
-
-/**
- * Called when value changes
- */
-onChange?: (value: NumberInputValue&lt;number&gt;) =&gt; void
-
-/**
- * Called when the decrement button or arrow down key is pressed and the value has reached the minimum
- */
-onMaxReached?: () =&gt; void
-
-/**
- * Called when the increment button or arrow up key is pressed and the value has reached the maximum
- */
-onMinReached?: () =&gt; void
-
-/**
- * Called when value changes with `react-number-format` payload
- */
-onValueChange?: OnValueChange
-
-/**
- * Prefix added before the input value
- */
-prefix?: string
 
 /**
  * Key of `theme.radius` or any valid CSS value to set `border-radius`, numbers are converted to rem
@@ -10672,7 +10694,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -10686,37 +10708,12 @@ rightSectionWidth?: Width&lt;string | number&gt; | undefined
 
 rules?: Omit&lt;RegisterOptions&lt;T, Path&lt;T&gt;&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
 
-/**
- * If set, all text is selected when the input receives focus
- */
-selectAllOnFocus?: boolean = false
-
 shouldUnregister?: boolean
 
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
-
-/**
- * Value used when incrementing/decrementing an empty input. If `min` is set and `startValue &lt; min`, `min` is used instead.
- */
-startValue?: number = 0
-
-/**
- * Number by which value will be incremented/decremented with up/down controls and keyboard arrows
- */
-step?: number = 1
-
-/**
- * Initial delay in milliseconds before stepping the value.
- */
-stepHoldDelay?: number
-
-/**
- * Interval in milliseconds between value steps when increment/decrement button is held down. Can be a number or a function `(stepCount) =&gt; number` for dynamic intervals. Requires `stepHoldDelay` to be set.
- */
-stepHoldInterval?: number | ((stepCount: number) =&gt; number) | undefined = undefined
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -10735,37 +10732,7 @@ success?: ReactNode
  */
 successProps?: InputSuccessProps &amp; DataAttributes &amp; PlaceholderPolymorphicProps
 
-/**
- * Suffix added after the input value
- */
-suffix?: string
-
-/**
- * A character used to separate thousands
- */
-thousandSeparator?: string | boolean | undefined
-
-/**
- * Defines the thousand grouping style. &#39;thousand&#39; (1,000), &#39;lakh&#39; (1,00,000), &#39;wan&#39; (1,0000), &#39;none&#39;.
- */
-thousandsGroupStyle?: &quot;none&quot; | &quot;thousand&quot; | &quot;lakh&quot; | &quot;wan&quot;
-
-/**
- * If set, leading zeros are removed on blur. For example, `00100` -&gt; `100`
- */
-trimLeadingZeroesOnBlur?: boolean = true
-
-/**
- * Controls input `type` attribute
- */
-type?: &quot;text&quot; | &quot;tel&quot; | &quot;password&quot; = &#39;text&#39;
-
 unstyled?: boolean
-
-/**
- * Advanced: Set to `true` if you&#39;re passing numeric strings (e.g., `&quot;12345&quot;`) and using formatting props like `prefix` or `suffix`. In most cases, you don&#39;t need this prop. See [react-number-format docs](https://www.npmjs.com/package/react-number-format) for details.
- */
-valueIsNumericString?: boolean = false
 
 variant?: (string &amp; {}) | InputVariant | undefined
 
@@ -10785,11 +10752,6 @@ withAsterisk?: boolean = false
  * Determines whether the input should have red border and red text color when the `error` prop is set
  */
 withErrorStyles?: boolean = true
-
-/**
- * If set, up/down keyboard events increment/decrement value
- */
-withKeyboardEvents?: boolean = true
 
 /**
  * Determines whether the input should have green border when the `success` prop is set
@@ -10822,13 +10784,16 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;NumberInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;NumberInput
     name=&quot;test&quot;
     placeholder=&quot;Your age&quot;
     label=&quot;Your age&quot;
     description=&quot;Must be 18 or older&quot;
     min={0}
-    max={120} /&gt;;</code></pre>
+    max={120}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -10838,7 +10803,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;NumberInput
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;NumberInput
     name=&quot;test&quot;
     placeholder=&quot;Quantity&quot;
     label=&quot;Quantity&quot;
@@ -10849,7 +10815,9 @@ wrapperProps?: WrapperProps</code></pre>
         value: true,
         message: &quot;Quantity is required&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -10935,7 +10903,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -10952,7 +10920,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 7 more ...; innerInput?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 7 more ...; innerInput?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -11020,7 +10988,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -11040,7 +11008,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -11102,7 +11070,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -11121,7 +11089,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -11212,12 +11180,15 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;PasswordInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;PasswordInput
     name=&quot;test&quot;
     placeholder=&quot;Password&quot;
     label=&quot;Password&quot;
     description=&quot;Password must include at least one letter, number and special character&quot;
-    visible={false} /&gt;;</code></pre>
+    visible={false}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -11227,7 +11198,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;PasswordInput
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;PasswordInput
     name=&quot;test&quot;
     placeholder=&quot;Password&quot;
     label=&quot;Password&quot;
@@ -11240,7 +11212,9 @@ wrapperProps?: WrapperProps</code></pre>
         value: 8,
         message: &quot;Password must be at least 8 characters&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -11386,7 +11360,7 @@ id?: string
 /**
  * `inputmode` attribute, inferred from the `type` prop if not specified
  */
-inputMode?: &quot;search&quot; | &quot;text&quot; | &quot;none&quot; | &quot;email&quot; | &quot;tel&quot; | &quot;url&quot; | &quot;numeric&quot; | &quot;decimal&quot;
+inputMode?: &quot;none&quot; | &quot;text&quot; | &quot;tel&quot; | &quot;url&quot; | &quot;email&quot; | &quot;numeric&quot; | &quot;decimal&quot; | &quot;search&quot;
 
 /**
  * Inputs `type` attribute, inferred from the `type` prop if not specified
@@ -11594,7 +11568,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { body?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 4 more ...; labelWrapper?: Record&lt;...&gt; | undefined; }
+attributes?: { body?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; icon?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 4 more ...; labelWrapper?: Record&lt;...&gt; | undefined; }
 
 /**
  * If set, adjusts text color based on background color for `filled` variant
@@ -11690,7 +11664,7 @@ shouldUnregister?: boolean
 /**
  * Controls size of the component
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -11741,7 +11715,13 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;Radio name=&quot;test&quot; label=&quot;Select this option&quot; description=&quot;Choose this option&quot; /&gt;;</code></pre>
+              <pre><code>const Primary = () =&gt; (
+  &lt;Radio
+    name=&quot;test&quot;
+    label=&quot;Select this option&quot;
+    description=&quot;Choose this option&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -11814,7 +11794,7 @@ __stylesApiProps?: Record&lt;string, any&gt;
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { label?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; success?: Record&lt;string, any&gt; | undefined; required?: Record&lt;...&gt; | undefined; root?: Record&lt;...&gt; | undefined; }
+attributes?: { label?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; required?: Record&lt;string, any&gt; | undefined; root?: Record&lt;string, any&gt; | undefined; description?: Record&lt;...&gt; | undefined; success?: Record&lt;...&gt; | undefined; }
 
 /**
  * `Radio` components and any other elements
@@ -11882,7 +11862,7 @@ inputContainer?: (children: ReactNode) =&gt; ReactNode = React.Fragment
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -11892,7 +11872,7 @@ label?: ReactNode
 /**
  * Root element for the label. Use `&#39;div&#39;` when wrapper contains multiple input elements and you need to handle `htmlFor` manually.
  */
-labelElement?: &quot;div&quot; | &quot;label&quot; = &#39;label&#39;
+labelElement?: &quot;label&quot; | &quot;div&quot; = &#39;label&#39;
 
 /**
  * Props passed down to the `Input.Label` component
@@ -11987,8 +11967,7 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
                   <span class="ex-name">Imports</span>
                 </div>
                 <pre><code>import { Group } from '@mantine/core';
-import { Radio, RadioGroup } from 'react-hook-form-mantine';
-import { Radio } from '../Radio';</code></pre>
+import { Radio, RadioGroup } from 'react-hook-form-mantine';</code></pre>
               </div>
           
           
@@ -11999,15 +11978,20 @@ import { Radio } from '../Radio';</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;RadioGroup
+              <pre><code>const Primary = () =&gt; (
+  &lt;RadioGroup
     name=&quot;test&quot;
     label=&quot;Select your favorite framework/library&quot;
-    description=&quot;This is anonymous&quot;&gt;(&lt;Group mt=&quot;xs&quot;&gt;
+    description=&quot;This is anonymous&quot;
+  &gt;
+    &lt;Group mt=&quot;xs&quot;&gt;
       &lt;Radio.Item value=&quot;react&quot; label=&quot;React&quot; /&gt;
       &lt;Radio.Item value=&quot;svelte&quot; label=&quot;Svelte&quot; /&gt;
       &lt;Radio.Item value=&quot;ng&quot; label=&quot;Angular&quot; /&gt;
       &lt;Radio.Item value=&quot;vue&quot; label=&quot;Vue&quot; /&gt;
-    &lt;/Group&gt;)&lt;/RadioGroup&gt;;</code></pre>
+    &lt;/Group&gt;
+  &lt;/RadioGroup&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -12017,7 +12001,8 @@ import { Radio } from '../Radio';</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;RadioGroup
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;RadioGroup
     name=&quot;test&quot;
     label=&quot;Pick a framework&quot;
     rules={{
@@ -12025,12 +12010,16 @@ import { Radio } from '../Radio';</code></pre>
         value: true,
         message: &quot;Please select a framework&quot;,
       },
-    }}&gt;(&lt;Group mt=&quot;xs&quot;&gt;
+    }}
+  &gt;
+    &lt;Group mt=&quot;xs&quot;&gt;
       &lt;Radio.Item value=&quot;react&quot; label=&quot;React&quot; /&gt;
       &lt;Radio.Item value=&quot;svelte&quot; label=&quot;Svelte&quot; /&gt;
       &lt;Radio.Item value=&quot;ng&quot; label=&quot;Angular&quot; /&gt;
       &lt;Radio.Item value=&quot;vue&quot; label=&quot;Vue&quot; /&gt;
-    &lt;/Group&gt;)&lt;/RadioGroup&gt;;</code></pre>
+    &lt;/Group&gt;
+  &lt;/RadioGroup&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -12053,7 +12042,7 @@ import { Radio } from '../Radio';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RangeSlider</h2>
       <div class="badges">
-        <label for="c-29-sliders-rangeslider-props" class="badge ok as-toggle">52 prop types</label>
+        <label for="c-29-sliders-rangeslider-props" class="badge ok as-toggle">22 prop types</label>
         <label for="c-29-sliders-rangeslider-info" class="badge info as-toggle">1 info</label>
         <label for="c-29-sliders-rangeslider-stories" class="badge ok as-toggle">2 stories</label>
         
@@ -12089,7 +12078,7 @@ import { Radio } from '../Radio';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">52 prop types</span>
+              <span class="badge ok">22 prop types</span>
             </div>
             <pre><code>Component: src/RangeSlider/RangeSlider.tsx::RangeSlider</code></pre>
             <pre><code>Props:</code></pre>
@@ -12112,11 +12101,6 @@ className?: string
 
 classNames?: Partial&lt;Record&lt;SliderStylesNames, string | undefined&gt;&gt; | ((theme: MantineTheme, props: RangeSliderProps, ctx: unknown) =&gt; Partial&lt;...&gt;) | undefined
 
-/**
- * Key of `theme.colors` or any valid CSS color, controls color of track and thumb
- */
-color?: DefaultMantineColor | undefined = theme.primaryColor
-
 control?: Control&lt;T, any, T&gt;
 
 /**
@@ -12131,11 +12115,6 @@ defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
  */
 disabled?: boolean
 
-/**
- * Domain of the slider, defines the selectable value range independently of min/max. Useful when you want to display a wider track range (min/max) but restrict actual selection to a subset (domain).
- */
-domain?: [number, number] = [min, max]
-
 exact?: boolean
 
 /**
@@ -12144,59 +12123,9 @@ exact?: boolean
 hiddenFrom?: MantineBreakpoint | undefined
 
 /**
- * Props passed down to the hidden input
- */
-hiddenInputProps?: DetailedHTMLProps&lt;InputHTMLAttributes&lt;HTMLInputElement&gt;, HTMLInputElement&gt;
-
-/**
- * Determines whether track values representation should be inverted
- */
-inverted?: boolean = false
-
-/**
- * Function to generate label or any react node to render instead, set to null to disable label
- */
-label?: ReactNode | ((value: number) =&gt; ReactNode)
-
-/**
- * Determines whether the label should be visible when the slider is not being dragged or hovered
- */
-labelAlwaysOn?: boolean = false
-
-/**
- * Props passed down to the `Transition` component
- */
-labelTransitionProps?: Partial&lt;Omit&lt;TransitionProps, &quot;mounted&quot;&gt;&gt; = { transition: &#39;fade&#39;, duration: 0 }
-
-/**
  * Determines whether component should be hidden in light color scheme with `display: none`
  */
 lightHidden?: boolean
-
-/**
- * Marks displayed on the track
- */
-marks?: SliderMark[]
-
-/**
- * Maximum possible value
- */
-max?: number = 100
-
-/**
- * Maximum range interval
- */
-maxRange?: number = Infinity
-
-/**
- * Minimal possible value
- */
-min?: number = 0
-
-/**
- * Minimal range interval between the two thumbs. Consider this value relative to the total range (max - min).
- */
-minRange?: number = 10
 
 /**
  * Element modifiers transformed into `data-` attributes, for example, `{ &#39;data-size&#39;: &#39;xl&#39; }`, falsy values are removed
@@ -12208,64 +12137,9 @@ mod?: BoxMod | undefined
  */
 name: string
 
-/**
- * Called when value changes
- */
-onChange?: (value: RangeSliderValue) =&gt; void
-
-/**
- * Called when user stops dragging slider or changes value with arrows
- */
-onChangeEnd?: (value: RangeSliderValue) =&gt; void
-
-/**
- * Slider orientation
- */
-orientation?: &quot;horizontal&quot; | &quot;vertical&quot; = &#39;horizontal&#39;
-
-/**
- * Number of significant digits after the decimal point
- */
-precision?: number
-
-/**
- * Determines whether the other thumb should be pushed by the current thumb dragging when `minRange`/`maxRange` is reached
- */
-pushOnOverlap?: boolean = true
-
-/**
- * Key of `theme.radius` or any valid CSS value to set `border-radius`, numbers are converted to rem
- */
-radius?: MantineRadius | undefined = &#39;xl&#39;
-
-/**
- * Determines whether the selection should be only allowed from the given marks array
- */
-restrictToMarks?: boolean = false
-
 rules?: Omit&lt;RegisterOptions&lt;T, Path&lt;T&gt;&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
 
-/**
- * A transformation function to change the scale of the slider
- */
-scale?: (value: number) =&gt; number
-
 shouldUnregister?: boolean
-
-/**
- * Determines whether the label should be displayed when the slider is hovered
- */
-showLabelOnHover?: boolean = true
-
-/**
- * Controls size of the track
- */
-size?: number | MantineSize | (string &amp; {}) | undefined = &#39;md&#39;
-
-/**
- * Number by which value will be incremented/decremented with thumb drag and arrows
- */
-step?: number = 1
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -12273,41 +12147,6 @@ step?: number = 1
 style?: MantineStyleProp
 
 styles?: Partial&lt;Record&lt;SliderStylesNames, CSSProperties&gt;&gt; | ((theme: MantineTheme, props: RangeSliderProps, ctx: unknown) =&gt; Partial&lt;...&gt;) | undefined
-
-/**
- * Content rendered inside thumb
- */
-thumbChildren?: ReactNode
-
-/**
- * First thumb `aria-label`
- */
-thumbFromLabel?: string
-
-/**
- * `aria-label` for both thumbs (overridden by thumbFromLabel/thumbToLabel if provided)
- */
-thumbLabel?: string
-
-/**
- * Props passed down to thumb element based on the thumb index
- */
-thumbProps?: (index: 0 | 1) =&gt; DetailedHTMLProps&lt;HTMLAttributes&lt;HTMLDivElement&gt;, HTMLDivElement&gt;
-
-/**
- * Thumb `width` and `height`, by default value is computed based on `size` prop
- */
-thumbSize?: string | number | undefined
-
-/**
- * Second thumb `aria-label`
- */
-thumbToLabel?: string
-
-/**
- * `aria-valuetext` for both thumbs. When a function is provided, it receives the scaled value.
- */
-thumbValueText?: string | ((value: number) =&gt; string) | undefined
 
 unstyled?: boolean
 
@@ -12341,7 +12180,8 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;RangeSlider
+              <pre><code>const Primary = () =&gt; (
+  &lt;RangeSlider
     thumbFromLabel=&quot;Minimum price&quot;
     thumbToLabel=&quot;Maximum price&quot;
     name=&quot;test&quot;
@@ -12352,7 +12192,9 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
       { value: 0, label: &quot;$0&quot; },
       { value: 50, label: &quot;$50&quot; },
       { value: 100, label: &quot;$100&quot; },
-    ]} /&gt;;</code></pre>
+    ]}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -12362,14 +12204,17 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
               </div>
               
               
-              <pre><code>const WithStep = () =&gt; &lt;RangeSlider
+              <pre><code>const WithStep = () =&gt; (
+  &lt;RangeSlider
     thumbFromLabel=&quot;Minimum price&quot;
     thumbToLabel=&quot;Maximum price&quot;
     name=&quot;test&quot;
     min={0}
     max={100}
     step={10}
-    minRange={20} /&gt;;</code></pre>
+    minRange={20}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -12546,7 +12391,7 @@ shouldUnregister?: boolean
 /**
  * Controls component size
  */
-size?: number | MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: number | (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -12670,7 +12515,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; root?: Record&lt;string, any&gt; | undefined; control?: Record&lt;string, any&gt; | undefined; indicator?: Record&lt;...&gt; | undefined; innerLabel?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; control?: Record&lt;string, any&gt; | undefined; root?: Record&lt;string, any&gt; | undefined; indicator?: Record&lt;...&gt; | undefined; innerLabel?: Record&lt;...&gt; | undefined; }
 
 /**
  * If set, automatically adjusts label text color for optimal contrast against the indicator background color
@@ -12746,7 +12591,7 @@ onChange?: (value: string) =&gt; void
 /**
  * Component orientation
  */
-orientation?: &quot;horizontal&quot; | &quot;vertical&quot; = &#39;horizontal&#39;
+orientation?: &quot;vertical&quot; | &quot;horizontal&quot; = &#39;horizontal&#39;
 
 /**
  * Key of `theme.radius` or any valid CSS value to set `border-radius`, numbers are converted to rem
@@ -12765,7 +12610,7 @@ shouldUnregister?: boolean
 /**
  * Controls `font-size`, `padding` and `height` properties
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -12827,14 +12672,17 @@ import { SegmentedControl } from 'react-hook-form-mantine';</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;SegmentedControl
+              <pre><code>const Primary = () =&gt; (
+  &lt;SegmentedControl
     name=&quot;test&quot;
     data={[
       { label: &quot;React&quot;, value: &quot;react&quot; },
       { label: &quot;Angular&quot;, value: &quot;ng&quot; },
       { label: &quot;Vue&quot;, value: &quot;vue&quot; },
       { label: &quot;Svelte&quot;, value: &quot;svelte&quot; },
-    ]} /&gt;;</code></pre>
+    ]}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -12844,28 +12692,29 @@ import { SegmentedControl } from 'react-hook-form-mantine';</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = args =&gt; {
-    const { formState, getFieldState } = useFormContext();
-    const { error } = getFieldState(args.name, formState);
+              <pre><code>const WithValidation = (args) =&gt; {
+  const { formState, getFieldState } = useFormContext();
+  const { error } = getFieldState(args.name, formState);
 
-    return (
-        &lt;&gt;
-            &lt;SegmentedControl
-                name=&quot;test&quot;
-                data={[
-                  { label: &quot;React&quot;, value: &quot;react&quot; },
-                  { label: &quot;Angular&quot;, value: &quot;ng&quot; },
-                  { label: &quot;Vue&quot;, value: &quot;vue&quot; },
-                ]}
-                rules={{
-                  required: {
-                    value: true,
-                    message: &quot;Please select an option&quot;,
-                  },
-                }} /&gt;
-            {error &amp;&amp; &lt;Input.Error mt={5}&gt;{error.message}&lt;/Input.Error&gt;}
-        &lt;/&gt;
-    );
+  return (
+    &lt;&gt;
+      &lt;SegmentedControl
+        name=&quot;test&quot;
+        data={[
+          { label: &quot;React&quot;, value: &quot;react&quot; },
+          { label: &quot;Angular&quot;, value: &quot;ng&quot; },
+          { label: &quot;Vue&quot;, value: &quot;vue&quot; },
+        ]}
+        rules={{
+          required: {
+            value: true,
+            message: &quot;Please select an option&quot;,
+          },
+        }}
+      /&gt;
+      {error &amp;&amp; &lt;Input.Error mt={5}&gt;{error.message}&lt;/Input.Error&gt;}
+    &lt;/&gt;
+  );
 };</code></pre>
               
             </div>
@@ -12952,7 +12801,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -13011,7 +12860,7 @@ clearButtonProps?: InputClearButtonProps
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Props passed down to `Combobox` component
@@ -13107,7 +12956,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -13127,7 +12976,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -13244,7 +13093,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -13288,7 +13137,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -13374,7 +13223,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;Select
+              <pre><code>const Primary = () =&gt; (
+  &lt;Select
     name=&quot;test&quot;
     label=&quot;Your favorite framework/library&quot;
     placeholder=&quot;Pick one&quot;
@@ -13384,7 +13234,9 @@ wrapperProps?: WrapperProps</code></pre>
       { label: &quot;Angular&quot;, value: &quot;ng&quot; },
       { label: &quot;Vue&quot;, value: &quot;vue&quot; },
       { label: &quot;Svelte&quot;, value: &quot;svelte&quot; },
-    ]} /&gt;;</code></pre>
+    ]}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -13394,7 +13246,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;Select
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;Select
     name=&quot;test&quot;
     label=&quot;Required selection&quot;
     placeholder=&quot;Pick one&quot;
@@ -13409,7 +13262,9 @@ wrapperProps?: WrapperProps</code></pre>
         value: true,
         message: &quot;Please select a framework&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -13419,7 +13274,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Searchable = () =&gt; &lt;Select
+              <pre><code>const Searchable = () =&gt; (
+  &lt;Select
     name=&quot;test&quot;
     label=&quot;Searchable select&quot;
     placeholder=&quot;Search...&quot;
@@ -13430,7 +13286,9 @@ wrapperProps?: WrapperProps</code></pre>
       { label: &quot;Angular&quot;, value: &quot;ng&quot; },
       { label: &quot;Vue&quot;, value: &quot;vue&quot; },
       { label: &quot;Svelte&quot;, value: &quot;svelte&quot; },
-    ]} /&gt;;</code></pre>
+    ]}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -13453,7 +13311,7 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Slider</h2>
       <div class="badges">
-        <label for="c-33-sliders-slider-props" class="badge ok as-toggle">48 prop types</label>
+        <label for="c-33-sliders-slider-props" class="badge ok as-toggle">49 prop types</label>
         <label for="c-33-sliders-slider-info" class="badge info as-toggle">1 info</label>
         <label for="c-33-sliders-slider-stories" class="badge ok as-toggle">2 stories</label>
         
@@ -13489,7 +13347,7 @@ wrapperProps?: WrapperProps</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">48 prop types</span>
+              <span class="badge ok">49 prop types</span>
             </div>
             <pre><code>Component: src/Slider/Slider.tsx::Slider</code></pre>
             <pre><code>Props:</code></pre>
@@ -13569,6 +13427,11 @@ labelAlwaysOn?: boolean = false
 labelTransitionProps?: Partial&lt;Omit&lt;TransitionProps, &quot;mounted&quot;&gt;&gt; = { transition: &#39;fade&#39;, duration: 0 }
 
 /**
+ * Number by which value is incremented/decremented on `Shift + Arrow` and `PageUp`/`PageDown` keys. Ignored when `restrictToMarks` is set
+ */
+largeStep?: number = 10 × step
+
+/**
  * Determines whether component should be hidden in light color scheme with `display: none`
  */
 lightHidden?: boolean
@@ -13645,7 +13508,7 @@ showLabelOnHover?: boolean = true
 /**
  * Controls size of the track
  */
-size?: number | MantineSize | (string &amp; {}) | undefined = &#39;md&#39;
+size?: number | (string &amp; {}) | MantineSize | undefined = &#39;md&#39;
 
 /**
  * Value at which the filled bar starts. When set, the bar extends from this point toward the current value. Ignored when `inverted` is set.
@@ -13721,14 +13584,17 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;Slider
+              <pre><code>const Primary = () =&gt; (
+  &lt;Slider
     thumbLabel=&quot;Volume&quot;
     name=&quot;test&quot;
     marks={[
       { value: 20, label: &quot;20%&quot; },
       { value: 50, label: &quot;50%&quot; },
       { value: 80, label: &quot;80%&quot; },
-    ]} /&gt;;</code></pre>
+    ]}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -13738,7 +13604,8 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
               </div>
               
               
-              <pre><code>const WithMarks = () =&gt; &lt;Slider
+              <pre><code>const WithMarks = () =&gt; (
+  &lt;Slider
     thumbLabel=&quot;Volume&quot;
     name=&quot;test&quot;
     marks={[
@@ -13747,7 +13614,9 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
       { value: 50, label: &quot;50&quot; },
       { value: 75, label: &quot;75&quot; },
       { value: 100, label: &quot;100&quot; },
-    ]} /&gt;;</code></pre>
+    ]}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -13820,7 +13689,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { body?: Record&lt;string, any&gt; | undefined; input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; track?: Record&lt;string, any&gt; | undefined; ... 5 more ...; thumb?: Record&lt;...&gt; | undefined; }
+attributes?: { body?: Record&lt;string, any&gt; | undefined; input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; track?: Record&lt;string, any&gt; | undefined; ... 5 more ...; trackLabel?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -13916,7 +13785,7 @@ shouldUnregister?: boolean
 /**
  * Controls size of all elements
  */
-size?: MantineSize | (string &amp; {}) | undefined
+size?: (string &amp; {}) | MantineSize | undefined
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -13972,10 +13841,13 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;Switch
+              <pre><code>const Primary = () =&gt; (
+  &lt;Switch
     name=&quot;test&quot;
     label=&quot;Enable notifications&quot;
-    description=&quot;Receive email notifications&quot; /&gt;;</code></pre>
+    description=&quot;Receive email notifications&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -13985,7 +13857,14 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
               </div>
               
               
-              <pre><code>const WithLabel = () =&gt; &lt;Switch name=&quot;test&quot; label=&quot;Dark mode&quot; description=&quot;Use dark theme&quot; thumbIcon=&quot;🌙&quot; /&gt;;</code></pre>
+              <pre><code>const WithLabel = () =&gt; (
+  &lt;Switch
+    name=&quot;test&quot;
+    label=&quot;Dark mode&quot;
+    description=&quot;Use dark theme&quot;
+    thumbIcon=&quot;🌙&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -14065,7 +13944,7 @@ __stylesApiProps?: Record&lt;string, any&gt;
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { label?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; success?: Record&lt;string, any&gt; | undefined; required?: Record&lt;...&gt; | undefined; root?: Record&lt;...&gt; | undefined; }
+attributes?: { label?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; required?: Record&lt;string, any&gt; | undefined; root?: Record&lt;string, any&gt; | undefined; description?: Record&lt;...&gt; | undefined; success?: Record&lt;...&gt; | undefined; }
 
 /**
  * `Switch` components
@@ -14143,7 +14022,7 @@ inputContainer?: (children: ReactNode) =&gt; ReactNode = React.Fragment
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -14153,7 +14032,7 @@ label?: ReactNode
 /**
  * Root element for the label. Use `&#39;div&#39;` when wrapper contains multiple input elements and you need to handle `htmlFor` manually.
  */
-labelElement?: &quot;div&quot; | &quot;label&quot; = &#39;label&#39;
+labelElement?: &quot;label&quot; | &quot;div&quot; = &#39;label&#39;
 
 /**
  * Props passed down to the `Input.Label` component
@@ -14202,7 +14081,7 @@ shouldUnregister?: boolean
 /**
  * Controls size of the `Input.Wrapper`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -14253,8 +14132,7 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
                   <span class="ex-name">Imports</span>
                 </div>
                 <pre><code>import { Group } from '@mantine/core';
-import { Switch, SwitchGroup } from 'react-hook-form-mantine';
-import { Switch } from '../Switch';</code></pre>
+import { Switch, SwitchGroup } from 'react-hook-form-mantine';</code></pre>
               </div>
           
           
@@ -14265,15 +14143,20 @@ import { Switch } from '../Switch';</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;SwitchGroup
+              <pre><code>const Primary = () =&gt; (
+  &lt;SwitchGroup
     name=&quot;test&quot;
     label=&quot;Select your favorite framework/library&quot;
-    description=&quot;This is anonymous&quot;&gt;(&lt;Group mt=&quot;xs&quot;&gt;
+    description=&quot;This is anonymous&quot;
+  &gt;
+    &lt;Group mt=&quot;xs&quot;&gt;
       &lt;Switch.Item value=&quot;react&quot; label=&quot;React&quot; /&gt;
       &lt;Switch.Item value=&quot;svelte&quot; label=&quot;Svelte&quot; /&gt;
       &lt;Switch.Item value=&quot;ng&quot; label=&quot;Angular&quot; /&gt;
       &lt;Switch.Item value=&quot;vue&quot; label=&quot;Vue&quot; /&gt;
-    &lt;/Group&gt;)&lt;/SwitchGroup&gt;;</code></pre>
+    &lt;/Group&gt;
+  &lt;/SwitchGroup&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -14359,7 +14242,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -14408,7 +14291,7 @@ clearButtonProps?: InputClearButtonProps
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Props passed down to `Combobox` component
@@ -14509,7 +14392,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Custom function to determine if a tag is duplicate. Accepts tag value and array of current values. By default, checks if the tag exists case-insensitively.
@@ -14534,7 +14417,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -14671,7 +14554,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -14710,7 +14593,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Characters that should trigger tags split, `[&#39;,&#39;]` by default
@@ -14796,12 +14679,15 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;TagsInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;TagsInput
     name=&quot;test&quot;
     label=&quot;Tags&quot;
     placeholder=&quot;Enter tags&quot;
     description=&quot;Press Enter to add a tag&quot;
-    data={[&quot;React&quot;, &quot;Angular&quot;, &quot;Vue&quot;, &quot;Svelte&quot;]} /&gt;;</code></pre>
+    data={[&quot;React&quot;, &quot;Angular&quot;, &quot;Vue&quot;, &quot;Svelte&quot;]}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -14811,11 +14697,14 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Empty = () =&gt; &lt;TagsInput
+              <pre><code>const Empty = () =&gt; (
+  &lt;TagsInput
     name=&quot;test&quot;
     label=&quot;Tags input&quot;
     placeholder=&quot;Type and press Enter&quot;
-    data={[&quot;React&quot;, &quot;Angular&quot;, &quot;Vue&quot;, &quot;Svelte&quot;]} /&gt;;</code></pre>
+    data={[&quot;React&quot;, &quot;Angular&quot;, &quot;Vue&quot;, &quot;Svelte&quot;]}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -14901,7 +14790,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -14920,7 +14809,7 @@ __staticSelector?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 5 more ...; root?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 5 more ...; bottomSection?: Record&lt;...&gt; | undefined; }
 
 /**
  * If set, enables textarea height growing with its content
@@ -14998,7 +14887,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -15018,7 +14907,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -15085,7 +14974,7 @@ required?: boolean = false
 /**
  * Controls `resize` CSS property
  */
-resize?: &quot;both&quot; | &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;none&quot; | &quot;block&quot; | &quot;horizontal&quot; | &quot;inline&quot; | &quot;vertical&quot; = &#39;none&#39;
+resize?: &quot;-moz-initial&quot; | &quot;block&quot; | &quot;both&quot; | &quot;horizontal&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;inline&quot; | &quot;none&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;vertical&quot; = &#39;none&#39;
 
 /**
  * Content section displayed on the right side of the input
@@ -15095,7 +14984,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -15114,7 +15003,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -15185,14 +15074,17 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;Textarea
+              <pre><code>const Primary = () =&gt; (
+  &lt;Textarea
     name=&quot;test&quot;
     placeholder=&quot;Your comment&quot;
     label=&quot;Your comment&quot;
     description=&quot;Share your thoughts&quot;
     autosize
     minRows={3}
-    maxRows={6} /&gt;;</code></pre>
+    maxRows={6}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -15202,7 +15094,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;Textarea
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;Textarea
     name=&quot;test&quot;
     placeholder=&quot;Your comment&quot;
     label=&quot;Required comment&quot;
@@ -15215,7 +15108,9 @@ wrapperProps?: WrapperProps</code></pre>
         value: 10,
         message: &quot;Comment must be at least 10 characters&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -15301,7 +15196,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -15318,7 +15213,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 5 more ...; root?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 5 more ...; bottomSection?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -15381,7 +15276,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -15401,7 +15296,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -15463,7 +15358,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -15482,7 +15377,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -15553,11 +15448,14 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;TextInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;TextInput
     name=&quot;test&quot;
     placeholder=&quot;Your name&quot;
     label=&quot;Full name&quot;
-    description=&quot;First and last name&quot; /&gt;;</code></pre>
+    description=&quot;First and last name&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -15567,7 +15465,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValidation = () =&gt; &lt;TextInput
+              <pre><code>const WithValidation = () =&gt; (
+  &lt;TextInput
     name=&quot;test&quot;
     placeholder=&quot;Your email&quot;
     label=&quot;Email&quot;
@@ -15580,7 +15479,9 @@ wrapperProps?: WrapperProps</code></pre>
         value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
         message: &quot;Invalid email address&quot;,
       },
-    }} /&gt;;</code></pre>
+    }}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -15676,7 +15577,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -15693,7 +15594,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 5 more ...; root?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 5 more ...; bottomSection?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -15756,7 +15657,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -15776,7 +15677,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -15848,7 +15749,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -15867,7 +15768,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -15943,11 +15844,14 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;TimeInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;TimeInput
     name=&quot;test&quot;
     label=&quot;Pick a time&quot;
     placeholder=&quot;Pick a time&quot;
-    description=&quot;Select a time&quot; /&gt;;</code></pre>
+    description=&quot;Select a time&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -15957,7 +15861,9 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;TimeInput name=&quot;test&quot; label=&quot;Time input&quot; placeholder=&quot;Pick a time&quot; /&gt;;</code></pre>
+              <pre><code>const WithValue = () =&gt; (
+  &lt;TimeInput name=&quot;test&quot; label=&quot;Time input&quot; placeholder=&quot;Pick a time&quot; /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -16043,7 +15949,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -16060,7 +15966,7 @@ __size?: string
  */
 __vars?: CssVarsProp | undefined
 
-attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; description?: Record&lt;string, any&gt; | undefined; ... 17 more ...; scrollarea?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; control?: Record&lt;string, any&gt; | undefined; ... 17 more ...; scrollarea?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -16123,7 +16029,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -16143,7 +16049,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -16208,7 +16114,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -16227,7 +16133,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -16298,7 +16204,9 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;TimePicker name=&quot;test&quot; label=&quot;Pick a time&quot; description=&quot;Select a time&quot; /&gt;;</code></pre>
+              <pre><code>const Primary = () =&gt; (
+  &lt;TimePicker name=&quot;test&quot; label=&quot;Pick a time&quot; description=&quot;Select a time&quot; /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -16394,7 +16302,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -16474,7 +16382,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -16494,7 +16402,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -16556,7 +16464,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -16575,7 +16483,7 @@ shouldUnregister?: boolean
 /**
  * Controls input `height`, horizontal `padding`, and `font-size`
  */
-size?: MantineSize | (string &amp; {}) | undefined = &#39;sm&#39;
+size?: (string &amp; {}) | MantineSize | undefined = &#39;sm&#39;
 
 /**
  * Inline style added to root component element, can subscribe to theme defined on MantineProvider
@@ -16646,7 +16554,8 @@ wrapperProps?: WrapperProps</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;TreeSelect
+              <pre><code>const Primary = () =&gt; (
+  &lt;TreeSelect
     name=&quot;test&quot;
     label=&quot;Pick a folder&quot;
     placeholder=&quot;Pick a folder&quot;
@@ -16668,7 +16577,9 @@ wrapperProps?: WrapperProps</code></pre>
           { value: &quot;videos&quot;, label: &quot;Videos&quot; },
         ],
       },
-    ]} /&gt;;</code></pre>
+    ]}
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -16961,7 +16872,7 @@ styles?: Partial&lt;Record&lt;YearPickerStylesNames, CSSProperties&gt;&gt; | ((t
 /**
  * Picker type: range, multiple or default
  */
-type?: &quot;multiple&quot; | &quot;default&quot; | &quot;range&quot;
+type?: &quot;default&quot; | &quot;multiple&quot; | &quot;range&quot;
 
 unstyled?: boolean
 
@@ -17011,7 +16922,9 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;YearPicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;;</code></pre>
+              <pre><code>const Primary = () =&gt; (
+  &lt;YearPicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -17021,7 +16934,9 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;YearPicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;;</code></pre>
+              <pre><code>const WithValue = () =&gt; (
+  &lt;YearPicker ariaLabels={calendarAriaLabels} name=&quot;test&quot; /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -17107,7 +17022,7 @@ __clearSection?: ReactNode
 /**
  * Determines how the clear button and rightSection are rendered
  */
-__clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+__clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Right section displayed when both `__clearSection` and `rightSection` are not defined
@@ -17196,7 +17111,7 @@ allowSingleDateInRange?: boolean
  */
 ariaLabels?: CalendarAriaLabels
 
-attributes?: { placeholder?: Record&lt;string, any&gt; | undefined; input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; ... 19 more ...; yearPickerRoot?: Record&lt;...&gt; | undefined; }
+attributes?: { input?: Record&lt;string, any&gt; | undefined; label?: Record&lt;string, any&gt; | undefined; section?: Record&lt;string, any&gt; | undefined; error?: Record&lt;string, any&gt; | undefined; ... 19 more ...; yearPickerRoot?: Record&lt;...&gt; | undefined; }
 
 /**
  * Class added to the root element, if applicable
@@ -17218,7 +17133,7 @@ clearButtonProps?: DetailedHTMLProps&lt;ButtonHTMLAttributes&lt;HTMLButtonElemen
 /**
  * Determines how the clear button and rightSection are rendered
  */
-clearSectionMode?: &quot;rightSection&quot; | &quot;both&quot; | &quot;clear&quot; = &#39;both&#39;
+clearSectionMode?: &quot;both&quot; | &quot;rightSection&quot; | &quot;clear&quot; = &#39;both&#39;
 
 /**
  * Determines whether the dropdown is closed when date is selected, not applicable with `type=&quot;multiple&quot;`
@@ -17314,7 +17229,7 @@ inputSize?: string
 /**
  * Controls order and visibility of wrapper elements. Only elements included in this array will be rendered.
  */
-inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;description&quot; | &quot;error&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
+inputWrapperOrder?: (&quot;input&quot; | &quot;label&quot; | &quot;error&quot; | &quot;description&quot;)[] = [&#39;label&#39;, &#39;description&#39;, &#39;input&#39;, &#39;error&#39;]
 
 /**
  * Contents of `Input.Label` component. If not set, label is not displayed.
@@ -17339,7 +17254,7 @@ leftSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `leftSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+leftSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `leftSection` element
@@ -17481,7 +17396,7 @@ rightSection?: ReactNode
 /**
  * Sets `pointer-events` styles on the `rightSection` element. Use `&#39;all&#39;` when section contains interactive elements (buttons, links).
  */
-rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;unset&quot; | &quot;auto&quot; | &quot;all&quot; | &quot;fill&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;stroke&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
+rightSectionPointerEvents?: &quot;-moz-initial&quot; | &quot;all&quot; | &quot;auto&quot; | &quot;fill&quot; | &quot;inherit&quot; | &quot;initial&quot; | &quot;none&quot; | &quot;painted&quot; | &quot;revert&quot; | &quot;revert-layer&quot; | &quot;stroke&quot; | &quot;unset&quot; | &quot;visible&quot; | &quot;visibleFill&quot; | &quot;visiblePainted&quot; | &quot;visibleStroke&quot; = &#39;none&#39;
 
 /**
  * Props passed down to the `rightSection` element
@@ -17527,7 +17442,7 @@ successProps?: InputSuccessProps &amp; DataAttributes &amp; PlaceholderPolymorph
 /**
  * Picker type: range, multiple or default
  */
-type?: &quot;multiple&quot; | &quot;default&quot; | &quot;range&quot;
+type?: &quot;default&quot; | &quot;multiple&quot; | &quot;range&quot;
 
 unstyled?: boolean
 
@@ -17606,11 +17521,14 @@ yearsListFormat?: DateLabelFormat | undefined = &quot;YYYY&quot;</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;YearPickerInput
+              <pre><code>const Primary = () =&gt; (
+  &lt;YearPickerInput
     name=&quot;test&quot;
     label=&quot;Pick a year&quot;
     placeholder=&quot;Pick a year&quot;
-    description=&quot;Select a year&quot; /&gt;;</code></pre>
+    description=&quot;Select a year&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -17620,7 +17538,9 @@ yearsListFormat?: DateLabelFormat | undefined = &quot;YYYY&quot;</code></pre>
               </div>
               
               
-              <pre><code>const WithValue = () =&gt; &lt;YearPickerInput name=&quot;test&quot; label=&quot;Year input&quot; placeholder=&quot;Pick a year&quot; /&gt;;</code></pre>
+              <pre><code>const WithValue = () =&gt; (
+  &lt;YearPickerInput name=&quot;test&quot; label=&quot;Year input&quot; placeholder=&quot;Pick a year&quot; /&gt;
+);</code></pre>
               
             </div>
         </div>

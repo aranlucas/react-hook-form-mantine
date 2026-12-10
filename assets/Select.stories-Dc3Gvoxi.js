@@ -1,0 +1,68 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t,r as n}from"./iframe-J85kBzRU.js";import{n as r,t as i}from"./Select-CxT__d3u.js";import{n as a,t as o}from"./play-mtEQtKNv.js";var s,c,l,u,d;function f(){return(f=e((()=>{t(),r(),o(),s=n.meta({title:`Combobox/Select`,component:i}),c=s.story({args:{name:`test`,label:`Your favorite framework/library`,placeholder:`Pick one`,description:`Select one option`,data:[{label:`React`,value:`react`},{label:`Angular`,value:`ng`},{label:`Vue`,value:`vue`},{label:`Svelte`,value:`svelte`}]},parameters:{form:{defaultValues:{test:`react`}}}}),l=s.story({tags:[`validation`],args:{name:`test`,label:`Required selection`,placeholder:`Pick one`,data:[{label:`React`,value:`react`},{label:`Angular`,value:`ng`},{label:`Vue`,value:`vue`},{label:`Svelte`,value:`svelte`}],rules:{required:{value:!0,message:`Please select a framework`}}},parameters:{form:{defaultValues:{test:null}}}}),l.test(`shows the error on submit`,a(`Please select a framework`)),u=s.story({args:{name:`test`,label:`Searchable select`,placeholder:`Search...`,searchable:!0,nothingFoundMessage:`No options found`,data:[{label:`React`,value:`react`},{label:`Angular`,value:`ng`},{label:`Vue`,value:`vue`},{label:`Svelte`,value:`svelte`}]},parameters:{form:{defaultValues:{test:null}}}}),d=[`Primary`,`WithValidation`,`Searchable`],c.input.parameters={...c.input.parameters,docs:{...c.input.parameters?.docs,source:{originalSource:`meta.story({
+  args: {
+    name: "test",
+    label: "Your favorite framework/library",
+    placeholder: "Pick one",
+    description: "Select one option",
+    data: [
+      { label: "React", value: "react" },
+      { label: "Angular", value: "ng" },
+      { label: "Vue", value: "vue" },
+      { label: "Svelte", value: "svelte" },
+    ],
+  },
+  parameters: {
+    form: {
+      defaultValues: {
+        test: "react",
+      },
+    },
+  },
+})`,...c.input.parameters?.docs?.source}}},l.input.parameters={...l.input.parameters,docs:{...l.input.parameters?.docs,source:{originalSource:`meta.story({
+  tags: ["validation"],
+  args: {
+    name: "test",
+    label: "Required selection",
+    placeholder: "Pick one",
+    data: [
+      { label: "React", value: "react" },
+      { label: "Angular", value: "ng" },
+      { label: "Vue", value: "vue" },
+      { label: "Svelte", value: "svelte" },
+    ],
+    rules: {
+      required: {
+        value: true,
+        message: "Please select a framework",
+      },
+    },
+  },
+  parameters: {
+    form: {
+      defaultValues: {
+        test: null,
+      },
+    },
+  },
+})`,...l.input.parameters?.docs?.source}}},u.input.parameters={...u.input.parameters,docs:{...u.input.parameters?.docs,source:{originalSource:`meta.story({
+  args: {
+    name: "test",
+    label: "Searchable select",
+    placeholder: "Search...",
+    searchable: true,
+    nothingFoundMessage: "No options found",
+    data: [
+      { label: "React", value: "react" },
+      { label: "Angular", value: "ng" },
+      { label: "Vue", value: "vue" },
+      { label: "Svelte", value: "svelte" },
+    ],
+  },
+  parameters: {
+    form: {
+      defaultValues: {
+        test: null,
+      },
+    },
+  },
+})`,...u.input.parameters?.docs?.source}}}})))()}f();export{c as Primary,u as Searchable,l as WithValidation,d as __namedExportsOrder};

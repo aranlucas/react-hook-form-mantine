@@ -1,0 +1,52 @@
+{
+  "components": {
+    "toggles-radio": {
+      "id": "toggles-radio",
+      "name": "Radio",
+      "path": "./src/Radio/Radio.stories.tsx",
+      "import": "import { Radio } from 'react-hook-form-mantine';",
+      "stories": {
+        "toggles-radio--primary": {
+          "id": "toggles-radio--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Radio\n    name=\"test\"\n    label=\"Select this option\"\n    description=\"Choose this option\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Radio",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Select this option\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Choose this option\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "description"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

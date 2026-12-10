@@ -1,0 +1,119 @@
+{
+  "components": {
+    "combobox-multiselect": {
+      "id": "combobox-multiselect",
+      "name": "MultiSelect",
+      "path": "./src/MultiSelect/MultiSelect.stories.tsx",
+      "import": "import { MultiSelect } from 'react-hook-form-mantine';",
+      "stories": {
+        "combobox-multiselect--primary": {
+          "id": "combobox-multiselect--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <MultiSelect\n    name=\"test\"\n    label=\"Your favorite frameworks/libraries\"\n    placeholder=\"Pick all that you like\"\n    description=\"Choose all that apply\"\n    data={[\"React\", \"Angular\", \"Vue\", \"Svelte\"]}\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <MultiSelect",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Your favorite frameworks/libraries\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Pick all that you like\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Choose all that apply\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\"React\", \"Angular\", \"Vue\", \"Svelte\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "description",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "combobox-multiselect--with-validation": {
+          "id": "combobox-multiselect--with-validation",
+          "name": "With Validation",
+          "snippet": "const WithValidation = () => (\n  <MultiSelect\n    name=\"test\"\n    label=\"Required selection\"\n    placeholder=\"Pick at least one\"\n    data={[\"React\", \"Angular\", \"Vue\", \"Svelte\"]}\n    rules={{\n      required: {\n        value: true,\n        message: \"Please select at least one framework\",\n      },\n    }}\n  />\n);",
+          "template": [
+            "const WithValidation = () => (\n  <MultiSelect",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Required selection\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Pick at least one\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\"React\", \"Angular\", \"Vue\", \"Svelte\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rules",
+              "text": "\n    rules={{\n      required: {\n        value: true,\n        message: \"Please select at least one framework\",\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "data",
+                "rules"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
