@@ -9,7 +9,7 @@ import {
 } from "storybook/internal/components";
 import { STORY_CHANGED } from "storybook/internal/core-events";
 import { addons, types, useChannel, useStorybookState } from "storybook/manager-api";
-import { styled } from "storybook/theming";
+import { styled } from "storybook/theming/emotion";
 import { ADDON_ID, EVENTS, type FormSnapshot, PANEL_ID } from "./constants";
 
 const Bar = styled.div(({ theme }) => ({
