@@ -9,7 +9,25 @@ export type ColorPickerProps<T extends FieldValues> = UseControllerProps<T> &
   Omit<$ColorPickerProps, "value" | "defaultValue">;
 
 export function ColorPicker<T extends FieldValues>(props: ColorPickerProps<T>) {
-  const { field, props: inputProps } = useFieldController(props);
+  const {
+    field: { disabled, ...field },
+    props: { disabled: fallbackDisabled, ...inputProps },
+  } = useFieldController(props);
 
-  return <$ColorPicker {...field} {...inputProps} />;
+  const isDisabled = disabled ?? fallbackDisabled;
+
+  // Mantine renders sliders and swatches inside a div, plus a separate hidden form input.
+  return (
+    <$ColorPicker
+      {...field}
+      {...inputProps}
+      inert={isDisabled ? true : inputProps.inert}
+      focusable={isDisabled ? false : inputProps.focusable}
+      hiddenInputProps={
+        isDisabled
+          ? { ...inputProps.hiddenInputProps, disabled: true }
+          : inputProps.hiddenInputProps
+      }
+    />
+  );
 }
