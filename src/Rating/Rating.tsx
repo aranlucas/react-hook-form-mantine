@@ -6,7 +6,17 @@ export type RatingProps<T extends FieldValues> = UseControllerProps<T> &
   Omit<$RatingProps, "value" | "defaultValue">;
 
 export function Rating<T extends FieldValues>(props: RatingProps<T>) {
-  const { field, props: inputProps } = useFieldController(props);
+  const {
+    field: { disabled, ...field },
+    props: { disabled: fallbackDisabled, ...inputProps },
+  } = useFieldController(props);
 
-  return <$Rating {...field} {...inputProps} />;
+  // Mantine Rating uses readOnly to disable its interactive radio inputs.
+  return (
+    <$Rating
+      {...field}
+      {...inputProps}
+      readOnly={(disabled ?? fallbackDisabled) ? true : inputProps.readOnly}
+    />
+  );
 }
