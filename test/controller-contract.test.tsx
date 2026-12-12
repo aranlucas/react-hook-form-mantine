@@ -123,7 +123,21 @@ describe("controller lifecycle contracts", () => {
     expect(screen.getByRole("checkbox", { name: "B" })).not.toBeChecked();
   });
 
-  it("inherits form-level disabled state when the input does not override it", async () => {
+  it("form-level disabled takes precedence over disabled={false} on individual fields", () => {
+    renderWithForm(
+      <>
+        <CheckboxGroup name="options" disabled={false}>
+          <Checkbox.Item value="a" label="A" />
+        </CheckboxGroup>
+        <DateInput name="date" disabled={false} />
+      </>,
+      { defaultValues: { options: ["a"], date: "2026-01-15" }, disabled: true },
+    );
+    expect(screen.getByRole("checkbox")).toBeDisabled();
+    expect(screen.getByRole("textbox")).toBeDisabled();
+  });
+
+  it("inherits form-level disabled state when the input omits disabled", async () => {
     const onSubmit = vi.fn<(data: TestValues) => void>();
 
     const { form } = renderWithForm(<TextInput name="test" />, {
