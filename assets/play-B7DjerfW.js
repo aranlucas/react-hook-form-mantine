@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{Fn as t,Pn as n}from"./iframe-BlIDSTAq.js";var r,i;function a(){return(a=e((()=>{n(),t(),{expect:r}=__STORYBOOK_MODULE_TEST__,i=e=>async({canvas:t,userEvent:n})=>{await n.click(t.getByRole(`button`,{name:`Submit`})),await r(await t.findByText(e)).toBeVisible()}})))()}export{i as n,a as t};

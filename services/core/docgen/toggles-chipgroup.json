@@ -4,7 +4,7 @@
       "id": "toggles-chipgroup",
       "path": "./src/Chip/ChipGroup/ChipGroup.stories.tsx",
       "name": "ChipGroup",
-      "description": "Chip group that manages selection state via react-hook-form. Children should use `Chip.Item` (raw Mantine Chip), not the wrapped `Chip` component.",
+      "description": "Chip group that manages selection state via react-hook-form. Children should use `Chip.Item`, not the wrapped `Chip` component.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "ChipGroup",
