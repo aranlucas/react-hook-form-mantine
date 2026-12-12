@@ -61,7 +61,8 @@ export function useFieldController<T extends FieldValues, P extends FieldHandler
   // SAFETY: fieldRef is always defined, so mergeRefs returns fieldRef itself or a merged callback.
   const mergedRef = useMemo(() => mergeRefs(fieldRef, ref) as RefCallBack, [fieldRef, ref]);
 
-  if (rest.disabled === undefined) {
+  // Prefer RHF's combined form and field state. Older RHF versions omit disabled.
+  if (controller.field.disabled !== undefined || rest.disabled === undefined) {
     delete rest.disabled;
   }
 
