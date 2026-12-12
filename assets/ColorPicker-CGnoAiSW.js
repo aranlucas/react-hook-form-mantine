@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{gn as t}from"./iframe-BlIDSTAq.js";import{n,t as r}from"./ColorPicker-BsPu0ake.js";import{n as i,t as a}from"./useFieldController-CnjpJ8kp.js";function o(e){let{field:t,props:n}=i(e);return(0,s.jsx)(r,{...t,...n})}var s;function c(){return(c=e((()=>{a(),n(),s=t()})))()}export{c as n,o as t};
