@@ -1,0 +1,77 @@
+{
+  "components": {
+    "toggles-chip": {
+      "id": "toggles-chip",
+      "name": "Chip",
+      "path": "./src/Chip/Chip.stories.tsx",
+      "import": "import { Chip } from 'react-hook-form-mantine';",
+      "stories": {
+        "toggles-chip--primary": {
+          "id": "toggles-chip--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Chip name=\"test\">React</Chip>;",
+          "template": [
+            "const Primary = () => <Chip",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "React"
+            },
+            "</Chip>;"
+          ]
+        },
+        "toggles-chip--unchecked": {
+          "id": "toggles-chip--unchecked",
+          "name": "Unchecked",
+          "snippet": "const Unchecked = () => <Chip name=\"test\">Vue</Chip>;",
+          "template": [
+            "const Unchecked = () => <Chip",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Vue"
+            },
+            "</Chip>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

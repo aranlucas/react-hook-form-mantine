@@ -1,0 +1,98 @@
+{
+  "components": {
+    "dates-yearpickerinput": {
+      "id": "dates-yearpickerinput",
+      "name": "YearPickerInput",
+      "path": "./src/YearPickerInput/YearPickerInput.stories.tsx",
+      "import": "import { YearPickerInput } from 'react-hook-form-mantine';",
+      "stories": {
+        "dates-yearpickerinput--primary": {
+          "id": "dates-yearpickerinput--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <YearPickerInput\n    name=\"test\"\n    label=\"Pick a year\"\n    placeholder=\"Pick a year\"\n    description=\"Select a year\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <YearPickerInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Pick a year\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Pick a year\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Select a year\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "description"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "dates-yearpickerinput--with-value": {
+          "id": "dates-yearpickerinput--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => (\n  <YearPickerInput name=\"test\" label=\"Year input\" placeholder=\"Pick a year\" />\n);",
+          "template": [
+            "const WithValue = () => (\n  <YearPickerInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Year input\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Pick a year\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
