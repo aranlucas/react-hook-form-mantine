@@ -37,9 +37,12 @@ jobs:
           retention-days: 7
 
   deploy-preview:
-    # Fork pull requests get a read-only token, so they can't push a preview.
+    # Fork pull requests get a read-only token, so they can't push a preview. Dependabot pull
+    # requests are skipped too: the auto-merge workflow merges them with GITHUB_TOKEN, events from
+    # GITHUB_TOKEN start no workflows, so the closed run that removes the preview never happens.
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]' &&
       !cancelled() && (needs.build.result == 'success' || github.event.action == 'closed') && github.event.pull_request.draft != true
     needs: build
     runs-on: ubuntu-latest
