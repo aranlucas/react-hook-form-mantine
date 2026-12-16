@@ -1,0 +1,1635 @@
+{
+  "components": {
+    "inputs-pininput": {
+      "id": "inputs-pininput",
+      "path": "./src/PinInput/PinInput.stories.tsx",
+      "name": "PinInput",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PinInput",
+        "exportName": "PinInput",
+        "filePath": "src/PinInput/PinInput.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Hidden input `name` attribute",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              },
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "rules": {
+            "name": "rules",
+            "required": false,
+            "type": {
+              "name": "Omit<RegisterOptions<T, Path<T>>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "shouldUnregister": {
+            "name": "shouldUnregister",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "PathValueImpl<T, Path<T>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "control": {
+            "name": "control",
+            "required": false,
+            "type": {
+              "name": "Control<T, any, T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Adds disabled attribute to all inputs",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              },
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "exact": {
+            "name": "exact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class added to the root element, if applicable",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "MantineStyleProp"
+            },
+            "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__vars": {
+            "name": "__vars",
+            "required": false,
+            "type": {
+              "name": "CssVarsProp | undefined"
+            },
+            "description": "CSS variables defined on root component element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__size": {
+            "name": "__size",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "`size` property passed down the HTML element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "hiddenFrom": {
+            "name": "hiddenFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint above which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "visibleFrom": {
+            "name": "visibleFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint below which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "lightHidden": {
+            "name": "lightHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "darkHidden": {
+            "name": "darkHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "mod": {
+            "name": "mod",
+            "required": false,
+            "type": {
+              "name": "BoxMod | undefined"
+            },
+            "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Hidden input `form` attribute",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "MantineSpacing | undefined"
+            },
+            "description": "Key of `theme.spacing` or any valid CSS value to set `gap` between inputs, numbers are converted to rem",
+            "defaultValue": {
+              "value": "'sm'"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "MantineRadius | undefined"
+            },
+            "description": "Key of `theme.radius` or any valid CSS value to set `border-radius`, numbers are converted to rem",
+            "defaultValue": {
+              "value": "theme.defaultRadius"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\"",
+              "value": [
+                {
+                  "value": "\"xs\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"xl\""
+                }
+              ]
+            },
+            "description": "Controls inputs `width` and `height`",
+            "defaultValue": {
+              "value": "'sm'"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If set, the first input is focused when component is mounted",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called when value changes",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "onComplete": {
+            "name": "onComplete",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called when all inputs have value",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Inputs placeholder",
+            "defaultValue": {
+              "value": "'○'"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "manageFocus": {
+            "name": "manageFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether focus should be moved automatically to the next input once filled",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "oneTimeCode": {
+            "name": "oneTimeCode",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether `autocomplete=\"one-time-code\"` attribute should be set on all inputs",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Base id used to generate unique ids for inputs",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Sets `aria-invalid` attribute and applies error styles to all inputs",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "success": {
+            "name": "success",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Applies success styles to all inputs",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "\"number\" | RegExp | \"alphanumeric\" | undefined"
+            },
+            "description": "Determines which values can be entered",
+            "defaultValue": {
+              "value": "'alphanumeric'"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "mask": {
+            "name": "mask",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Changes input type to `\"password\"`",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "length": {
+            "name": "length",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Number of inputs",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If set, the user cannot edit the value",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "inputType": {
+            "name": "inputType",
+            "required": false,
+            "type": {
+              "name": "HTMLInputTypeAttribute | undefined"
+            },
+            "description": "Inputs `type` attribute, inferred from the `type` prop if not specified",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "inputMode": {
+            "name": "inputMode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"text\" | \"tel\" | \"url\" | \"email\" | \"numeric\" | \"decimal\" | \"search\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"text\""
+                },
+                {
+                  "value": "\"tel\""
+                },
+                {
+                  "value": "\"url\""
+                },
+                {
+                  "value": "\"email\""
+                },
+                {
+                  "value": "\"numeric\""
+                },
+                {
+                  "value": "\"decimal\""
+                },
+                {
+                  "value": "\"search\""
+                }
+              ]
+            },
+            "description": "`inputmode` attribute, inferred from the `type` prop if not specified",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "`aria-label` attribute",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "hiddenInputProps": {
+            "name": "hiddenInputProps",
+            "required": false,
+            "type": {
+              "name": "DetailedHTMLProps<InputHTMLAttributes<HTMLInputElement>, HTMLInputElement>"
+            },
+            "description": "Props passed down to the hidden input",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "rootRef": {
+            "name": "rootRef",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Assigns ref of the root element",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "getInputProps": {
+            "name": "getInputProps",
+            "required": false,
+            "type": {
+              "name": "(index: number) => InputProps & ElementProps<\"input\", \"size\"> & DataAttributes"
+            },
+            "description": "Props added to the input element depending on its index",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinInputProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PinInputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/PinInput/PinInput.d.ts"
+              }
+            ]
+          },
+          "unstyled": {
+            "name": "unstyled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "classNames": {
+            "name": "classNames",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<PinInputStylesNames, string | undefined>> | ((theme: MantineTheme, props: PinInputProps, ctx: unknown) => Partial<...>) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "styles": {
+            "name": "styles",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<PinInputStylesNames, CSSProperties>> | ((theme: MantineTheme, props: PinInputProps, ctx: unknown) => Partial<...>) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "vars": {
+            "name": "vars",
+            "required": false,
+            "type": {
+              "name": "PartialVarsResolver<{ props: PinInputProps; ref: HTMLDivElement; stylesNames: PinInputStylesNames; vars: PinInputCssVariables; }>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "attributes": {
+            "name": "attributes",
+            "required": false,
+            "type": {
+              "name": "{ input?: Record<string, any> | undefined; root?: Record<string, any> | undefined; pinInput?: Record<string, any> | undefined; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "Hidden input `name` attribute",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rules": {
+          "name": "rules",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<RegisterOptions<T, Path<T>>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<RegisterOptions<T, Path<T>>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            }
+          }
+        },
+        "shouldUnregister": {
+          "name": "shouldUnregister",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PathValueImpl<T, Path<T>>"
+          },
+          "table": {
+            "type": {
+              "summary": "PathValueImpl<T, Path<T>>"
+            }
+          }
+        },
+        "control": {
+          "name": "control",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Control<T, any, T>"
+          },
+          "table": {
+            "type": {
+              "summary": "Control<T, any, T>"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Adds disabled attribute to all inputs",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "exact": {
+          "name": "exact",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class added to the root element, if applicable",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineStyleProp"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineStyleProp"
+            }
+          }
+        },
+        "__vars": {
+          "name": "__vars",
+          "description": "CSS variables defined on root component element",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CssVarsProp | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CssVarsProp | undefined"
+            }
+          }
+        },
+        "__size": {
+          "name": "__size",
+          "description": "`size` property passed down the HTML element",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hiddenFrom": {
+          "name": "hiddenFrom",
+          "description": "Breakpoint above which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "visibleFrom": {
+          "name": "visibleFrom",
+          "description": "Breakpoint below which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "lightHidden": {
+          "name": "lightHidden",
+          "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "darkHidden": {
+          "name": "darkHidden",
+          "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "mod": {
+          "name": "mod",
+          "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "BoxMod | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "BoxMod | undefined"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "Hidden input `form` attribute",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "Key of `theme.spacing` or any valid CSS value to set `gap` between inputs, numbers are converted to rem",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineSpacing | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineSpacing | undefined"
+            },
+            "defaultValue": {
+              "summary": "'sm'"
+            }
+          }
+        },
+        "radius": {
+          "name": "radius",
+          "description": "Key of `theme.radius` or any valid CSS value to set `border-radius`, numbers are converted to rem",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineRadius | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineRadius | undefined"
+            },
+            "defaultValue": {
+              "summary": "theme.defaultRadius"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Controls inputs `width` and `height`",
+          "type": {
+            "required": false,
+            "raw": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\"",
+            "name": "enum",
+            "value": [
+              "xs",
+              "sm",
+              "md",
+              "lg",
+              "xl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\""
+            },
+            "defaultValue": {
+              "summary": "'sm'"
+            }
+          }
+        },
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "If set, the first input is focused when component is mounted",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when value changes",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "onComplete": {
+          "name": "onComplete",
+          "description": "Called when all inputs have value",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "Inputs placeholder",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'○'"
+            }
+          }
+        },
+        "manageFocus": {
+          "name": "manageFocus",
+          "description": "Determines whether focus should be moved automatically to the next input once filled",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "oneTimeCode": {
+          "name": "oneTimeCode",
+          "description": "Determines whether `autocomplete=\"one-time-code\"` attribute should be set on all inputs",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Base id used to generate unique ids for inputs",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "Sets `aria-invalid` attribute and applies error styles to all inputs",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "success": {
+          "name": "success",
+          "description": "Applies success styles to all inputs",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "Determines which values can be entered",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"number\" | RegExp | \"alphanumeric\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"number\" | RegExp | \"alphanumeric\" | undefined"
+            },
+            "defaultValue": {
+              "summary": "'alphanumeric'"
+            }
+          }
+        },
+        "mask": {
+          "name": "mask",
+          "description": "Changes input type to `\"password\"`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "length": {
+          "name": "length",
+          "description": "Number of inputs",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "If set, the user cannot edit the value",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "inputType": {
+          "name": "inputType",
+          "description": "Inputs `type` attribute, inferred from the `type` prop if not specified",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLInputTypeAttribute | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLInputTypeAttribute | undefined"
+            }
+          }
+        },
+        "inputMode": {
+          "name": "inputMode",
+          "description": "`inputmode` attribute, inferred from the `type` prop if not specified",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"text\" | \"tel\" | \"url\" | \"email\" | \"numeric\" | \"decimal\" | \"search\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "text",
+              "tel",
+              "url",
+              "email",
+              "numeric",
+              "decimal",
+              "search"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"text\" | \"tel\" | \"url\" | \"email\" | \"numeric\" | \"decimal\" | \"search\""
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "`aria-label` attribute",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hiddenInputProps": {
+          "name": "hiddenInputProps",
+          "description": "Props passed down to the hidden input",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DetailedHTMLProps<InputHTMLAttributes<HTMLInputElement>, HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "DetailedHTMLProps<InputHTMLAttributes<HTMLInputElement>, HTMLInputElement>"
+            }
+          }
+        },
+        "rootRef": {
+          "name": "rootRef",
+          "description": "Assigns ref of the root element",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        },
+        "getInputProps": {
+          "name": "getInputProps",
+          "description": "Props added to the input element depending on its index",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(index: number) => InputProps & ElementProps<\"input\", \"size\"> & DataAttributes"
+          },
+          "table": {
+            "type": {
+              "summary": "(index: number) => InputProps & ElementProps<\"input\", \"size\"> & DataAttributes"
+            }
+          }
+        },
+        "unstyled": {
+          "name": "unstyled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "classNames": {
+          "name": "classNames",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<PinInputStylesNames, string | undefined>> | ((theme: MantineTheme, props: PinInputProps, ctx: unknown) => Partial<...>) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<PinInputStylesNames, string | undefined>> | ((theme: MantineTheme, props: PinInputProps, ctx: unknown) => Partial<...>) | undefined"
+            }
+          }
+        },
+        "styles": {
+          "name": "styles",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<PinInputStylesNames, CSSProperties>> | ((theme: MantineTheme, props: PinInputProps, ctx: unknown) => Partial<...>) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<PinInputStylesNames, CSSProperties>> | ((theme: MantineTheme, props: PinInputProps, ctx: unknown) => Partial<...>) | undefined"
+            }
+          }
+        },
+        "vars": {
+          "name": "vars",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PartialVarsResolver<{ props: PinInputProps; ref: HTMLDivElement; stylesNames: PinInputStylesNames; vars: PinInputCssVariables; }>"
+          },
+          "table": {
+            "type": {
+              "summary": "PartialVarsResolver<{ props: PinInputProps; ref: HTMLDivElement; stylesNames: PinInputStylesNames; vars: PinInputCssVariables; }>"
+            }
+          }
+        },
+        "attributes": {
+          "name": "attributes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ input?: Record<string, any> | undefined; root?: Record<string, any> | undefined; pinInput?: Record<string, any> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ input?: Record<string, any> | undefined; root?: Record<string, any> | undefined; pinInput?: Record<string, any> | undefined; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

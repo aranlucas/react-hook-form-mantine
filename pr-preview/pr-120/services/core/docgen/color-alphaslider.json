@@ -1,0 +1,1006 @@
+{
+  "components": {
+    "color-alphaslider": {
+      "id": "color-alphaslider",
+      "path": "./src/AlphaSlider/AlphaSlider.stories.tsx",
+      "name": "AlphaSlider",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AlphaSlider",
+        "exportName": "AlphaSlider",
+        "filePath": "src/AlphaSlider/AlphaSlider.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "rules": {
+            "name": "rules",
+            "required": false,
+            "type": {
+              "name": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "shouldUnregister": {
+            "name": "shouldUnregister",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "control": {
+            "name": "control",
+            "required": false,
+            "type": {
+              "name": "Control<FieldValues, any, FieldValues>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "exact": {
+            "name": "exact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class added to the root element, if applicable",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "MantineStyleProp"
+            },
+            "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__vars": {
+            "name": "__vars",
+            "required": false,
+            "type": {
+              "name": "CssVarsProp | undefined"
+            },
+            "description": "CSS variables defined on root component element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__size": {
+            "name": "__size",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "`size` property passed down the HTML element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "hiddenFrom": {
+            "name": "hiddenFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint above which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "visibleFrom": {
+            "name": "visibleFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint below which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "lightHidden": {
+            "name": "lightHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "darkHidden": {
+            "name": "darkHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "mod": {
+            "name": "mod",
+            "required": false,
+            "type": {
+              "name": "BoxMod | undefined"
+            },
+            "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: number) => void"
+            },
+            "description": "Called when value changes",
+            "defaultValue": null,
+            "parent": {
+              "name": "__ColorSliderProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "__ColorSliderProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+              }
+            ]
+          },
+          "onChangeEnd": {
+            "name": "onChangeEnd",
+            "required": false,
+            "type": {
+              "name": "(value: number) => void"
+            },
+            "description": "Called when user stops dragging the slider or uses keyboard to change value",
+            "defaultValue": null,
+            "parent": {
+              "name": "__ColorSliderProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "__ColorSliderProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+              }
+            ]
+          },
+          "onScrubStart": {
+            "name": "onScrubStart",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when user starts dragging the slider",
+            "defaultValue": null,
+            "parent": {
+              "name": "__ColorSliderProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "__ColorSliderProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+              }
+            ]
+          },
+          "onScrubEnd": {
+            "name": "onScrubEnd",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when user stops dragging the slider",
+            "defaultValue": null,
+            "parent": {
+              "name": "__ColorSliderProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "__ColorSliderProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "(string & {}) | MantineSize | undefined"
+            },
+            "description": "Slider size",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "__ColorSliderProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "__ColorSliderProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+              }
+            ]
+          },
+          "focusable": {
+            "name": "focusable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If set, slider thumb can be focused",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "__ColorSliderProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "__ColorSliderProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlphaSliderProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/AlphaSlider/AlphaSlider.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "AlphaSliderProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/AlphaSlider/AlphaSlider.d.ts"
+              }
+            ]
+          },
+          "__staticSelector": {
+            "name": "__staticSelector",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ColorSliderProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ColorSliderProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/ColorPicker/ColorSlider/ColorSlider.d.ts"
+              }
+            ]
+          },
+          "unstyled": {
+            "name": "unstyled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "classNames": {
+            "name": "classNames",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<ColorSliderStylesNames, string | undefined>> | ((theme: MantineTheme, props: ColorSliderProps, ctx: unknown) => Partial<...>) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "styles": {
+            "name": "styles",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<ColorSliderStylesNames, CSSProperties>> | ((theme: MantineTheme, props: ColorSliderProps, ctx: unknown) => Partial<...>) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "vars": {
+            "name": "vars",
+            "required": false,
+            "type": {
+              "name": "PartialVarsResolver<{ props: ColorSliderProps; ref: HTMLDivElement; stylesNames: ColorSliderStylesNames; }>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "attributes": {
+            "name": "attributes",
+            "required": false,
+            "type": {
+              "name": "{ slider?: Record<string, any> | undefined; sliderOverlay?: Record<string, any> | undefined; thumb?: Record<string, any> | undefined; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rules": {
+          "name": "rules",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            }
+          }
+        },
+        "shouldUnregister": {
+          "name": "shouldUnregister",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "control": {
+          "name": "control",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Control<FieldValues, any, FieldValues>"
+          },
+          "table": {
+            "type": {
+              "summary": "Control<FieldValues, any, FieldValues>"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "exact": {
+          "name": "exact",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class added to the root element, if applicable",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineStyleProp"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineStyleProp"
+            }
+          }
+        },
+        "__vars": {
+          "name": "__vars",
+          "description": "CSS variables defined on root component element",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CssVarsProp | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CssVarsProp | undefined"
+            }
+          }
+        },
+        "__size": {
+          "name": "__size",
+          "description": "`size` property passed down the HTML element",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hiddenFrom": {
+          "name": "hiddenFrom",
+          "description": "Breakpoint above which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "visibleFrom": {
+          "name": "visibleFrom",
+          "description": "Breakpoint below which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "lightHidden": {
+          "name": "lightHidden",
+          "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "darkHidden": {
+          "name": "darkHidden",
+          "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "mod": {
+          "name": "mod",
+          "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "BoxMod | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "BoxMod | undefined"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when value changes",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            }
+          }
+        },
+        "onChangeEnd": {
+          "name": "onChangeEnd",
+          "description": "Called when user stops dragging the slider or uses keyboard to change value",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            }
+          }
+        },
+        "onScrubStart": {
+          "name": "onScrubStart",
+          "description": "Called when user starts dragging the slider",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onScrubEnd": {
+          "name": "onScrubEnd",
+          "description": "Called when user stops dragging the slider",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Slider size",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "(string & {}) | MantineSize | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(string & {}) | MantineSize | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "focusable": {
+          "name": "focusable",
+          "description": "If set, slider thumb can be focused",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "__staticSelector": {
+          "name": "__staticSelector",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "unstyled": {
+          "name": "unstyled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "classNames": {
+          "name": "classNames",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<ColorSliderStylesNames, string | undefined>> | ((theme: MantineTheme, props: ColorSliderProps, ctx: unknown) => Partial<...>) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<ColorSliderStylesNames, string | undefined>> | ((theme: MantineTheme, props: ColorSliderProps, ctx: unknown) => Partial<...>) | undefined"
+            }
+          }
+        },
+        "styles": {
+          "name": "styles",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<ColorSliderStylesNames, CSSProperties>> | ((theme: MantineTheme, props: ColorSliderProps, ctx: unknown) => Partial<...>) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<ColorSliderStylesNames, CSSProperties>> | ((theme: MantineTheme, props: ColorSliderProps, ctx: unknown) => Partial<...>) | undefined"
+            }
+          }
+        },
+        "vars": {
+          "name": "vars",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PartialVarsResolver<{ props: ColorSliderProps; ref: HTMLDivElement; stylesNames: ColorSliderStylesNames; }>"
+          },
+          "table": {
+            "type": {
+              "summary": "PartialVarsResolver<{ props: ColorSliderProps; ref: HTMLDivElement; stylesNames: ColorSliderStylesNames; }>"
+            }
+          }
+        },
+        "attributes": {
+          "name": "attributes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ slider?: Record<string, any> | undefined; sliderOverlay?: Record<string, any> | undefined; thumb?: Record<string, any> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ slider?: Record<string, any> | undefined; sliderOverlay?: Record<string, any> | undefined; thumb?: Record<string, any> | undefined; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,740 @@
+{
+  "components": {
+    "inputs-input": {
+      "id": "inputs-input",
+      "path": "./src/Input/Input.stories.tsx",
+      "name": "Input",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Input",
+        "exportName": "Input",
+        "filePath": "src/Input/Input.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "rules": {
+            "name": "rules",
+            "required": false,
+            "type": {
+              "name": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "shouldUnregister": {
+            "name": "shouldUnregister",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "control": {
+            "name": "control",
+            "required": false,
+            "type": {
+              "name": "Control<FieldValues, any, FieldValues>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Sets `disabled` attribute on the `input` element",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              },
+              {
+                "name": "__InputProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/Input/Input.d.ts"
+              }
+            ]
+          },
+          "exact": {
+            "name": "exact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class added to the root element, if applicable",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "MantineStyleProp"
+            },
+            "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__vars": {
+            "name": "__vars",
+            "required": false,
+            "type": {
+              "name": "CssVarsProp | undefined"
+            },
+            "description": "CSS variables defined on root component element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__size": {
+            "name": "__size",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "`size` property passed down the HTML element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "hiddenFrom": {
+            "name": "hiddenFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint above which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "visibleFrom": {
+            "name": "visibleFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint below which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "lightHidden": {
+            "name": "lightHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "darkHidden": {
+            "name": "darkHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "mod": {
+            "name": "mod",
+            "required": false,
+            "type": {
+              "name": "BoxMod | undefined"
+            },
+            "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "unstyled": {
+            "name": "unstyled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "(string & {}) | InputVariant | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "classNames": {
+            "name": "classNames",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<InputStylesNames, string | undefined>> | ((theme: MantineTheme, props: InputProps, ctx: InputStylesCtx) => Partial<...>) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "styles": {
+            "name": "styles",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<InputStylesNames, CSSProperties>> | ((theme: MantineTheme, props: InputProps, ctx: InputStylesCtx) => Partial<...>) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "vars": {
+            "name": "vars",
+            "required": false,
+            "type": {
+              "name": "PartialVarsResolver<{ props: InputProps; defaultRef: HTMLInputElement; defaultComponent: \"input\"; stylesNames: InputStylesNames; variant: InputVariant; vars: InputCssVariables; ctx: InputStylesCtx; staticComponents: { ...; }; }>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          },
+          "attributes": {
+            "name": "attributes",
+            "required": false,
+            "type": {
+              "name": "{ input?: Record<string, any> | undefined; section?: Record<string, any> | undefined; wrapper?: Record<string, any> | undefined; bottomSection?: Record<string, any> | undefined; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StylesApiProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StylesApiProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rules": {
+          "name": "rules",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            }
+          }
+        },
+        "shouldUnregister": {
+          "name": "shouldUnregister",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "control": {
+          "name": "control",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Control<FieldValues, any, FieldValues>"
+          },
+          "table": {
+            "type": {
+              "summary": "Control<FieldValues, any, FieldValues>"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Sets `disabled` attribute on the `input` element",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "exact": {
+          "name": "exact",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class added to the root element, if applicable",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineStyleProp"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineStyleProp"
+            }
+          }
+        },
+        "__vars": {
+          "name": "__vars",
+          "description": "CSS variables defined on root component element",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CssVarsProp | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CssVarsProp | undefined"
+            }
+          }
+        },
+        "__size": {
+          "name": "__size",
+          "description": "`size` property passed down the HTML element",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hiddenFrom": {
+          "name": "hiddenFrom",
+          "description": "Breakpoint above which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "visibleFrom": {
+          "name": "visibleFrom",
+          "description": "Breakpoint below which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "lightHidden": {
+          "name": "lightHidden",
+          "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "darkHidden": {
+          "name": "darkHidden",
+          "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "mod": {
+          "name": "mod",
+          "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "BoxMod | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "BoxMod | undefined"
+            }
+          }
+        },
+        "unstyled": {
+          "name": "unstyled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "(string & {}) | InputVariant | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(string & {}) | InputVariant | undefined"
+            }
+          }
+        },
+        "classNames": {
+          "name": "classNames",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<InputStylesNames, string | undefined>> | ((theme: MantineTheme, props: InputProps, ctx: InputStylesCtx) => Partial<...>) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<InputStylesNames, string | undefined>> | ((theme: MantineTheme, props: InputProps, ctx: InputStylesCtx) => Partial<...>) | undefined"
+            }
+          }
+        },
+        "styles": {
+          "name": "styles",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<InputStylesNames, CSSProperties>> | ((theme: MantineTheme, props: InputProps, ctx: InputStylesCtx) => Partial<...>) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<InputStylesNames, CSSProperties>> | ((theme: MantineTheme, props: InputProps, ctx: InputStylesCtx) => Partial<...>) | undefined"
+            }
+          }
+        },
+        "vars": {
+          "name": "vars",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PartialVarsResolver<{ props: InputProps; defaultRef: HTMLInputElement; defaultComponent: \"input\"; stylesNames: InputStylesNames; variant: InputVariant; vars: InputCssVariables; ctx: InputStylesCtx; staticComponents: { ...; }; }>"
+          },
+          "table": {
+            "type": {
+              "summary": "PartialVarsResolver<{ props: InputProps; defaultRef: HTMLInputElement; defaultComponent: \"input\"; stylesNames: InputStylesNames; variant: InputVariant; vars: InputCssVariables; ctx: InputStylesCtx; staticComponents: { ...; }; }>"
+            }
+          }
+        },
+        "attributes": {
+          "name": "attributes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ input?: Record<string, any> | undefined; section?: Record<string, any> | undefined; wrapper?: Record<string, any> | undefined; bottomSection?: Record<string, any> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ input?: Record<string, any> | undefined; section?: Record<string, any> | undefined; wrapper?: Record<string, any> | undefined; bottomSection?: Record<string, any> | undefined; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

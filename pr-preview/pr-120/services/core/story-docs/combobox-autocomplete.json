@@ -1,0 +1,119 @@
+{
+  "components": {
+    "combobox-autocomplete": {
+      "id": "combobox-autocomplete",
+      "name": "Autocomplete",
+      "path": "./src/Autocomplete/Autocomplete.stories.tsx",
+      "import": "import { Autocomplete } from 'react-hook-form-mantine';",
+      "stories": {
+        "combobox-autocomplete--primary": {
+          "id": "combobox-autocomplete--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Autocomplete\n    name=\"test\"\n    label=\"Your favorite framework\"\n    placeholder=\"Pick one\"\n    description=\"Start typing to see suggestions\"\n    data={[\"React\", \"Angular\", \"Vue\", \"Svelte\"]}\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Autocomplete",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Your favorite framework\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Pick one\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Start typing to see suggestions\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\"React\", \"Angular\", \"Vue\", \"Svelte\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "description",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "combobox-autocomplete--with-validation": {
+          "id": "combobox-autocomplete--with-validation",
+          "name": "With Validation",
+          "snippet": "const WithValidation = () => (\n  <Autocomplete\n    name=\"test\"\n    label=\"Required framework\"\n    placeholder=\"Pick one\"\n    data={[\"React\", \"Angular\", \"Vue\", \"Svelte\"]}\n    rules={{\n      required: {\n        value: true,\n        message: \"Please select a framework\",\n      },\n    }}\n  />\n);",
+          "template": [
+            "const WithValidation = () => (\n  <Autocomplete",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Required framework\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Pick one\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\"React\", \"Angular\", \"Vue\", \"Svelte\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rules",
+              "text": "\n    rules={{\n      required: {\n        value: true,\n        message: \"Please select a framework\",\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "data",
+                "rules"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
