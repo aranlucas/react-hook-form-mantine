@@ -7,10 +7,25 @@ export type RadioProps<T extends FieldValues> = UseControllerProps<T> &
   Omit<$RadioProps, "value" | "defaultValue">;
 
 /** Standalone radio input with react-hook-form controller. For use inside `RadioGroup`, use `Radio.Item` to avoid double controller registration. */
-export function Radio<T extends FieldValues>(props: RadioProps<T>) {
-  const { field, props: inputProps } = useFieldController(props);
+export function Radio<T extends FieldValues>({ onChange, ...props }: RadioProps<T>) {
+  const {
+    field: { value, ...field },
+    props: inputProps,
+  } = useFieldController(props);
 
-  return <$Radio {...field} {...inputProps} />;
+  return (
+    <$Radio
+      checked={!!value}
+      {...field}
+      // React Hook Form reads a radio's change event as its value attribute ("on" by default),
+      // so store the checked state and hand the event to the caller's handler unchanged.
+      onChange={(event) => {
+        field.onChange(event.currentTarget.checked);
+        onChange?.(event);
+      }}
+      {...inputProps}
+    />
+  );
 }
 
 Radio.Group = RadioGroup;

@@ -50,6 +50,40 @@ jobs:
           - name: Build
             run: pnpm build
 
+  peer-floor:
+    # The ci job runs against the lockfile's Mantine. This job installs the lowest versions the
+    # peer ranges allow, so a floor older than a component this package wraps fails here.
+    if: ${{ github.event.pull_request.draft != true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up pnpm, Node.js, and dependencies
+        uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
+        with:
+          cache: true
+          require-lockfile: true
+
+      - name: Install the lowest Mantine versions the peer ranges allow
+        # @mantine/core pins @mantine/hooks to its own version.
+        run: |
+          core=$(jq -r '.peerDependencies["@mantine/core"] | ltrimstr("^")' package.json)
+          dates=$(jq -r '.peerDependencies["@mantine/dates"] | ltrimstr("^")' package.json)
+          pnpm add --save-dev --workspace-root "@mantine/core@$core" "@mantine/dates@$dates" "@mantine/hooks@$core"
+
+      - name: Typecheck
+        run: pnpm exec tsc --noEmit
+
+      - name: Test
+        run: pnpm test:unit --run
+
+      - name: Build
+        run: pnpm build
+
   e2e:
     runs-on: ubuntu-latest
     timeout-minutes: 15

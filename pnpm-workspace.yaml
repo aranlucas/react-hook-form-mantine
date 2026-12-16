@@ -1,7 +1,8 @@
 packages:
   - "."
   - "example"
-minimumReleaseAge: 0
+# Don't resolve versions published less than a day (1440 minutes) ago.
+minimumReleaseAge: 1440
 trustPolicy: off
 blockExoticSubdeps: true
 allowBuilds:
@@ -26,4 +27,7 @@ minimumReleaseAgeExclude:
 overrides:
   esbuild: ^0.28.1
   fast-uri: ^3.1.8
+  # Vulnerable cross-spawn (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f) came
+  # in through semantic-release's execa.
+  cross-spawn@<7.1.1: ^7.1.2
 pmOnFail: ignore
