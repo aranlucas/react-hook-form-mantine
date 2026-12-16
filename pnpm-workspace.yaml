@@ -1,7 +1,8 @@
 packages:
   - "."
   - "example"
-minimumReleaseAge: 0
+# Don't resolve versions published less than a day (1440 minutes) ago.
+minimumReleaseAge: 1440
 trustPolicy: off
 blockExoticSubdeps: true
 allowBuilds:

@@ -19,6 +19,9 @@ updates:
       day: thursday
       time: "06:00"
       timezone: America/Los_Angeles
+    # Let new releases age before proposing them. GitHub Actions supports only default-days.
+    cooldown:
+      default-days: 3
   - package-ecosystem: npm
     directory: /
     patterns: ["*"]
@@ -28,3 +31,8 @@ updates:
       day: thursday
       time: "06:00"
       timezone: America/Los_Angeles
+    # Let new releases age before proposing them; pnpm's minimumReleaseAge rejects anything
+    # published less than a day ago.
+    cooldown:
+      default-days: 3
+      semver-major-days: 7
