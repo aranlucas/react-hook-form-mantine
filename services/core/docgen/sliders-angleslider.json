@@ -29,7 +29,7 @@
               },
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -128,7 +128,7 @@
               },
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -161,12 +161,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -180,12 +180,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -199,12 +199,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -218,12 +218,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -237,12 +237,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -256,12 +256,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -275,12 +275,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -294,12 +294,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -313,12 +313,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -334,12 +334,12 @@
             },
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -353,12 +353,12 @@
             "defaultValue": null,
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -372,12 +372,12 @@
             "defaultValue": null,
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -391,12 +391,12 @@
             "defaultValue": null,
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -410,12 +410,12 @@
             "defaultValue": null,
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -431,12 +431,12 @@
             },
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -453,12 +453,12 @@
             "defaultValue": null,
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -474,12 +474,12 @@
             },
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -493,12 +493,12 @@
             "defaultValue": null,
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -512,12 +512,12 @@
             "defaultValue": null,
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -533,12 +533,12 @@
             },
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -552,12 +552,12 @@
             "defaultValue": null,
             "parent": {
               "name": "AngleSliderProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
             },
             "declarations": [
               {
                 "name": "AngleSliderProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/AngleSlider/AngleSlider.d.ts"
               }
             ]
           },
@@ -571,12 +571,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -590,12 +590,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -609,12 +609,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -628,12 +628,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -647,12 +647,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -666,12 +666,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.0_@mantine+hooks@9.9.0_react@19.3.1__@types+react@19.3.3_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           }
