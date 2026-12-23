@@ -46,6 +46,32 @@ export function ProfileForm() {
 
 Browse the [component demo](https://aranlucas.github.io/react-hook-form-mantine) for props and interactions, or copy the [full form with Zod validation](example/src/App.tsx). The complete export list is [`src/index.ts`](src/index.ts).
 
+## Bind your own input
+
+`useFieldController` is the hook every wrapper here uses. Call it with `name`, `control` and your props, spread `field` on the input, and read errors from `fieldState`. Your own `onChange`, `onBlur` and `ref` run alongside React Hook Form's, so the form still tracks the field.
+
+```tsx
+import { type FieldValues, type UseControllerProps } from "react-hook-form";
+import { useFieldController } from "react-hook-form-mantine";
+
+type NicknameInputProps<T extends FieldValues> = UseControllerProps<T> & { label: string };
+
+function NicknameInput<T extends FieldValues>(props: NicknameInputProps<T>) {
+  const { field, fieldState, props: inputProps } = useFieldController(props);
+  const { label, ...rest } = inputProps;
+
+  return (
+    <label>
+      {label}
+      <input {...field} value={field.value ?? ""} {...rest} />
+      {fieldState.error ? <span role="alert">{fieldState.error.message}</span> : null}
+    </label>
+  );
+}
+```
+
+The Storybook story "Recipes/useFieldController" runs this pattern.
+
 ## Controller lifecycle
 
 Custom `onChange` and `onBlur` callbacks run alongside React Hook Form's handlers,
@@ -62,18 +88,14 @@ Use the Node version in [`.node-version`](.node-version) and the pnpm version in
 corepack enable
 pnpm install --frozen-lockfile
 pnpm exec playwright install --only-shell chromium
-pnpm typecheck
-pnpm lint
-pnpm format
-pnpm test --run
-pnpm build
-pnpm exec e2e run
-pnpm build-storybook
+pnpm check
 ```
 
-`pnpm format` checks formatting; `pnpm format:fix` writes it. The checks above match CI.
+`pnpm check` runs format check, lint, typecheck, all Vitest projects (once, not watch), build, a `nodenext` typecheck of `dist/index.d.ts`, and the E2E run. It takes about 15 seconds on a warm machine. It does not cover the CI `peer-floor` job (lowest Mantine versions) or the Storybook static build (`pnpm build-storybook`). Use `pnpm test:watch` for watch mode.
 
-`pnpm test` runs three Vitest projects: `unit` (jsdom), `example` (the example app's tests) and `storybook` (headless Chromium interactions and accessibility). The E2E web engine installs its pinned headless browser on first use. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for all three.
+`pnpm format` checks formatting; `pnpm format:fix` writes it.
+
+`pnpm test` runs four Vitest projects: `package` (builds and packs the tarball, then type-checks it under `nodenext` and server-renders an input from a temporary consumer project), `unit` (jsdom), `example` (the example app's tests) and `storybook` (headless Chromium interactions and accessibility). The E2E web engine installs its pinned headless browser on first use. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for all projects.
 
 ## Storybook
 

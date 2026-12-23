@@ -83,3 +83,5 @@ export * from "./TreeSelect/TreeSelect.js";
 export * from "./YearPickerInput/YearPickerInput.js";
 
 export * from "./YearPicker/YearPicker.js";
+
+export * from "./internal/useFieldController.js";
