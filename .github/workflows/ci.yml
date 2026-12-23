@@ -48,7 +48,9 @@ jobs:
             run: pnpm test --run
 
           - name: Build
-            run: pnpm build
+            run: |
+              pnpm build
+              pnpm exec tsc --ignoreConfig --module nodenext --noEmit --types react,vite/client dist/index.d.ts
 
   peer-floor:
     # The ci job runs against the lockfile's Mantine. This job installs the lowest versions the

@@ -1,7 +1,7 @@
 import { useFieldController } from "../internal/useFieldController";
 import { type UseControllerProps, type FieldValues } from "react-hook-form";
 import { Switch as $Switch, type SwitchProps as $SwitchProps } from "@mantine/core";
-import { SwitchGroup } from "./SwitchGroup/SwitchGroup";
+import { SwitchGroup } from "./SwitchGroup/SwitchGroup.js";
 
 export type SwitchProps<T extends FieldValues> = UseControllerProps<T> &
   Omit<$SwitchProps, "value" | "checked" | "defaultValue">;
