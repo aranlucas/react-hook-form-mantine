@@ -41,7 +41,7 @@ jobs:
           pnpm format
           pnpm lint
           pnpm typecheck
-          pnpm test --run
+          pnpm test
           pnpm build
       - name: Build Storybook
         run: pnpm build-storybook

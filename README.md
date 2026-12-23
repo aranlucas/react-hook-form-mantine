@@ -62,16 +62,12 @@ Use the Node version in [`.node-version`](.node-version) and the pnpm version in
 corepack enable
 pnpm install --frozen-lockfile
 pnpm exec playwright install --only-shell chromium
-pnpm typecheck
-pnpm lint
-pnpm format
-pnpm test --run
-pnpm build
-pnpm exec e2e run
-pnpm build-storybook
+pnpm check
 ```
 
-`pnpm format` checks formatting; `pnpm format:fix` writes it. The checks above match CI.
+`pnpm check` runs format check, lint, typecheck, all Vitest projects (once, not watch), build, a `nodenext` typecheck of `dist/index.d.ts`, and the E2E run. It takes about 15 seconds on a warm machine. It does not cover the CI `peer-floor` job (lowest Mantine versions) or the Storybook static build (`pnpm build-storybook`). Use `pnpm test:watch` for watch mode.
+
+`pnpm format` checks formatting; `pnpm format:fix` writes it.
 
 `pnpm test` runs three Vitest projects: `unit` (jsdom), `example` (the example app's tests) and `storybook` (headless Chromium interactions and accessibility). The E2E web engine installs its pinned headless browser on first use. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for all three.
 

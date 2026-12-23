@@ -36,7 +36,9 @@
   "scripts": {
     "build": "vite build",
     "build-storybook": "storybook build",
+    "check": "pnpm format && pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm typecheck:dist && pnpm e2e",
     "coverage": "vitest run --coverage",
+    "e2e": "e2e run",
     "format": "oxfmt --check --config oxfmt.config.ts",
     "format:fix": "oxfmt --write --config oxfmt.config.ts",
     "lint": "oxlint --deny-warnings",
@@ -45,8 +47,10 @@
     "prepublishOnly": "pnpm build",
     "semantic-release": "semantic-release",
     "storybook": "portless run storybook dev",
-    "test": "vitest",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "typecheck": "tsc --noEmit && pnpm --dir example typecheck",
+    "typecheck:dist": "tsc --ignoreConfig --module nodenext --noEmit --types react,vite/client dist/index.d.ts",
     "test:unit": "vitest --project=unit",
     "test:storybook": "vitest --project=storybook"
   },

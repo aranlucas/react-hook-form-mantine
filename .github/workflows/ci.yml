@@ -45,12 +45,12 @@ jobs:
             run: pnpm typecheck
 
           - name: Test
-            run: pnpm test --run
+            run: pnpm test
 
           - name: Build
             run: |
               pnpm build
-              pnpm exec tsc --ignoreConfig --module nodenext --noEmit --types react,vite/client dist/index.d.ts
+              pnpm typecheck:dist
 
   peer-floor:
     # The ci job runs against the lockfile's Mantine. This job installs the lowest versions the
@@ -100,7 +100,7 @@ jobs:
           cache: true
           require-lockfile: true
       # The web engine installs its pinned Chromium headless shell during preparation.
-      - run: pnpm exec e2e run
+      - run: pnpm e2e
       - name: Upload failure evidence and reports
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
