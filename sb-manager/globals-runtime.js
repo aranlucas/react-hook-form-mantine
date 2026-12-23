@@ -1,16 +1,16 @@
 import { a as __toESM, n as __esmMin, r as __exportAll } from "./sb-manager-chunks/globals-runtime-XrdeG17s.js";
-import { C as require_major, S as require_minor, T as require_diff, b as require_prerelease, ft as parse, ht as init_esm, mt as dedent, pt as stringify, ut as init_dist, w as require_gt, x as require_patch, y as require_store2 } from "./sb-manager-chunks/globals-runtime-DoxwHGei.js";
-import { A as Tag, B as countStatusesByValue, E as isReviewManagerRoute, G as emotion_exports, H as init_status_store, J as create, M as init_tags$1, S as buildArgsParam, T as init_routes, U as statusValueShortName, V as createStatusStore, W as toStatusValue, X as init_create, Y as create_exports, _ as init_mock, a as registerService, at as StorybookError, b as init_router, ct as init_universal_store, d as createChecklistStore, f as init_checklist_store, g as MockUniversalStore, h as init_test_provider_store, i as init_manager, j as USER_TAG_FILTER, k as BUILT_IN_FILTERS, l as useServiceCommand, m as createTestProviderStore, ot as init_storybook_error, p as UNIVERSAL_TEST_PROVIDER_STORE_OPTIONS, q as init_emotion, r as getService, s as useServiceQuery, st as UniversalStore, u as UNIVERSAL_CHECKLIST_STORE_OPTIONS, v as init_use_universal_store_manager, w as queryFromLocation, x as router_exports, y as useUniversalStore, z as UNIVERSAL_STATUS_STORE_OPTIONS } from "./sb-manager-chunks/globals-runtime-ChBIqY90.js";
-import { $ as logger, A as SET_WHATS_NEW_CACHE, B as STORY_INDEX_INVALIDATED, C as SELECT_STORY, D as SET_GLOBALS, E as SET_FILTER, F as STORIES_COLLAPSE_ALL, G as TOGGLE_WHATS_NEW_NOTIFICATIONS, H as STORY_PREPARED, I as STORIES_EXPAND_ALL, J as UPDATE_STORY_ARGS, K as UPDATE_GLOBALS, L as STORY_ARGS_UPDATED, M as SHARED_STATE_SET, N as SIDEBAR_FILTER_CHANGED, O as SET_INDEX, P as SIDEBAR_OPEN_CONTEXT_MENU, Q as init_client_logger, R as STORY_CHANGED, S as RESULT_WHATS_NEW_DATA, T as SET_CURRENT_STORY, U as STORY_SPECIFIED, V as STORY_MISSING, W as TELEMETRY_ERROR, X as init_core_events, Y as core_events_exports, Z as client_logger_exports, _ as OPEN_IN_EDITOR_RESPONSE, a as channels_exports, b as REQUEST_WHATS_NEW_DATA, c as init_channel_slot, d as CURRENT_STORY_WAS_SET, f as DOCS_PREPARED, g as OPEN_IN_EDITOR_REQUEST, h as NAVIGATE_URL, i as mockChannel, j as SHARED_STATE_CHANGED, k as SET_STORIES, l as setChannel, m as GLOBALS_UPDATED, n as init_components, o as init_channels, p as FORCE_REMOUNT, q as UPDATE_QUERY_PARAMS, r as init_mock_channel, s as getChannel, t as components_exports, u as CONFIG_ERROR, v as PRELOAD_ENTRIES, w as SET_CONFIG, x as RESET_STORY_ARGS, y as PREVIEW_KEYDOWN, z as STORY_FINISHED } from "./sb-manager-chunks/globals-runtime-DhbsPx66.js";
-import { ct as require_react, it as require_jsx_runtime } from "./sb-manager-chunks/globals-runtime--1lRd7R7.js";
-import { B as FocusScope_exports, V as init_FocusScope } from "./sb-manager-chunks/globals-runtime-YkLM2L2x.js";
-import { n as require_react_dom } from "./sb-manager-chunks/globals-runtime-3HLJiqst.js";
-import { t as require_client } from "./sb-manager-chunks/globals-runtime-BhTl_Zb7.js";
-import { M as require_copy_to_clipboard, Z as FailedIcon, et as dist_exports, s as require_browser_dtector_umd_min, tt as init_dist$1 } from "./sb-manager-chunks/globals-runtime-CWueO1ab.js";
-import { C as init_predicate, O as require_memoizerific, S as mergeWith, T as isEqual, a as init_array, b as omit, c as countBy, f as dequal, g as toMerged, i as throttle, m as init_object, n as init_function, p as init_dist$2, s as partition, v as pick } from "./sb-manager-chunks/globals-runtime-CaikDnYN.js";
-import { r as stringify$1, t as init_main } from "./sb-manager-chunks/globals-runtime-DLvvCpa3.js";
-import { n as types_exports, r as Addon_TypesEnum, t as init_types } from "./sb-manager-chunks/globals-runtime-Bvgyt5cO.js";
-import { a as toId, i as titleToPath, r as sanitize, t as init_csf } from "./sb-manager-chunks/globals-runtime-DCc9_fZ8.js";
+import { $ as require_store2, Qt as init_dist, Wt as require_jsx_runtime, Yt as require_react, en as parse, nn as dedent, rn as init_esm, tn as stringify } from "./sb-manager-chunks/globals-runtime-W3uGV07Z.js";
+import { A as Tag, B as countStatusesByValue, E as isReviewManagerRoute, G as emotion_exports, H as init_status_store, J as create, M as init_tags$1, S as buildArgsParam, T as init_routes, U as statusValueShortName, V as createStatusStore, W as toStatusValue, X as init_create, Y as create_exports, _ as init_mock, a as registerService, at as StorybookError, b as init_router, ct as init_universal_store, d as createChecklistStore, f as init_checklist_store, g as MockUniversalStore, h as init_test_provider_store, i as init_manager, j as USER_TAG_FILTER, k as BUILT_IN_FILTERS, l as useServiceCommand, m as createTestProviderStore, ot as init_storybook_error, p as UNIVERSAL_TEST_PROVIDER_STORE_OPTIONS, q as init_emotion, r as getService, s as useServiceQuery, st as UniversalStore, u as UNIVERSAL_CHECKLIST_STORE_OPTIONS, v as init_use_universal_store_manager, w as queryFromLocation, x as router_exports, y as useUniversalStore, z as UNIVERSAL_STATUS_STORE_OPTIONS } from "./sb-manager-chunks/globals-runtime-Cflda4-i.js";
+import { a as channels_exports, c as init_channel_slot, d as init_client_logger, f as logger, i as mockChannel, l as setChannel, n as init_components, o as init_channels, r as init_mock_channel, s as getChannel, t as components_exports, u as client_logger_exports } from "./sb-manager-chunks/globals-runtime-CrIlGmMk.js";
+import { A as STORY_CHANGED, B as UPDATE_STORY_ARGS, C as SHARED_STATE_CHANGED, D as STORIES_COLLAPSE_ALL, E as SIDEBAR_OPEN_CONTEXT_MENU, F as STORY_SPECIFIED, H as init_core_events, I as TELEMETRY_ERROR, L as TOGGLE_WHATS_NEW_NOTIFICATIONS, M as STORY_INDEX_INVALIDATED, N as STORY_MISSING, O as STORIES_EXPAND_ALL, P as STORY_PREPARED, R as UPDATE_GLOBALS, S as SET_WHATS_NEW_CACHE, T as SIDEBAR_FILTER_CHANGED, V as core_events_exports, _ as SET_CURRENT_STORY, a as FORCE_REMOUNT, b as SET_INDEX, c as OPEN_IN_EDITOR_REQUEST, d as PREVIEW_KEYDOWN, f as REQUEST_WHATS_NEW_DATA, g as SET_CONFIG, h as SELECT_STORY, i as DOCS_PREPARED, j as STORY_FINISHED, k as STORY_ARGS_UPDATED, l as OPEN_IN_EDITOR_RESPONSE, m as RESULT_WHATS_NEW_DATA, n as CONFIG_ERROR, o as GLOBALS_UPDATED, p as RESET_STORY_ARGS, r as CURRENT_STORY_WAS_SET, s as NAVIGATE_URL, u as PRELOAD_ENTRIES, v as SET_FILTER, w as SHARED_STATE_SET, x as SET_STORIES, y as SET_GLOBALS, z as UPDATE_QUERY_PARAMS } from "./sb-manager-chunks/globals-runtime-BnoFoqpH.js";
+import { H as init_FocusScope, V as FocusScope_exports } from "./sb-manager-chunks/globals-runtime-BegBkYtZ.js";
+import { n as require_client, r as require_react_dom } from "./sb-manager-chunks/globals-runtime-CAPW-dZw.js";
+import { B as require_memoizerific, C as init_object, D as pick, M as init_predicate, P as isEqual, S as init_dist$1, T as toMerged, d as init_array, j as mergeWith, k as omit, l as throttle, m as countBy, p as partition, s as init_function, u as require_copy_to_clipboard, x as dequal } from "./sb-manager-chunks/globals-runtime-u9sqSbwn.js";
+import { a as stringify$1, r as init_main } from "./sb-manager-chunks/globals-runtime-DpaqQNwi.js";
+import { d as init_dist$2, s as FailedIcon, t as require_browser_dtector_umd_min, u as dist_exports } from "./sb-manager-chunks/globals-runtime-dog2pap7.js";
+import { n as types_exports, r as Addon_TypesEnum, t as init_types } from "./sb-manager-chunks/globals-runtime-BSbaoTf2.js";
+import { a as toId, i as titleToPath, r as sanitize, t as init_csf } from "./sb-manager-chunks/globals-runtime-DG56VGa1.js";
+import { a as getMinor, c as isPrerelease, i as getMajor, n as init_dist$3, o as getPatch, r as difference, u as isGreaterThan } from "./sb-manager-chunks/globals-runtime-DBUxLUUB.js";
 //#region src/preview-errors.ts
 var InvalidChannelPageError, StatusTypeIdMismatchError$1;
 var init_preview_errors = __esmMin((() => {
@@ -889,7 +889,7 @@ var init$10;
 var init_globals = __esmMin((() => {
 	init_client_logger();
 	init_core_events();
-	init_dist$2();
+	init_dist$1();
 	init_events();
 	init$10 = ({ store, fullAPI, provider }) => {
 		const api = {
@@ -1315,7 +1315,7 @@ var import_react$3, init$7;
 var init_open_in_editor = __esmMin((() => {
 	import_react$3 = /* @__PURE__ */ __toESM(require_react(), 1);
 	init_core_events();
-	init_dist$1();
+	init_dist$2();
 	init$7 = ({ provider, fullAPI }) => {
 		return {
 			api: { openInEditor(payload) {
@@ -1333,7 +1333,7 @@ var init_open_in_editor = __esmMin((() => {
 			} },
 			state: { notifications: [] },
 			init: async () => {
-				const { color } = await import("./sb-manager-chunks/globals-runtime-ChBIqY90.js").then((n) => (n.q(), n.G));
+				const { color } = await import("./sb-manager-chunks/globals-runtime-Cflda4-i.js").then((n) => (n.q(), n.G));
 				provider.channel?.on(OPEN_IN_EDITOR_RESPONSE, (payload) => {
 					if (payload.error !== null) fullAPI.addNotification({
 						id: "open-in-editor-error",
@@ -2704,7 +2704,7 @@ var parseBoolean, parseSerializedParam, mergeSerializedParams, resolveIframeUrl,
 var init_url = __esmMin((() => {
 	init_core_events();
 	init_router();
-	init_dist$2();
+	init_dist$1();
 	init_object();
 	init_main();
 	init_merge();
@@ -2928,20 +2928,15 @@ var init_url = __esmMin((() => {
 //#region src/manager-api/version.ts
 var version;
 var init_version = __esmMin((() => {
-	version = "11.0.7";
+	version = "11.1.0";
 }));
 //#endregion
 //#region src/manager-api/modules/versions.ts
 var versions_exports = /* @__PURE__ */ __exportAll({ init: () => init$1 });
-var import_memoizerific, import_diff, import_gt, import_major, import_minor, import_patch, import_prerelease, getVersionCheckData, normalizeRendererName, init$1;
+var import_memoizerific, getVersionCheckData, normalizeRendererName, init$1;
 var init_versions = __esmMin((() => {
 	import_memoizerific = /* @__PURE__ */ __toESM(require_memoizerific(), 1);
-	import_diff = /* @__PURE__ */ __toESM(require_diff(), 1);
-	import_gt = /* @__PURE__ */ __toESM(require_gt(), 1);
-	import_major = /* @__PURE__ */ __toESM(require_major(), 1);
-	import_minor = /* @__PURE__ */ __toESM(require_minor(), 1);
-	import_patch = /* @__PURE__ */ __toESM(require_patch(), 1);
-	import_prerelease = /* @__PURE__ */ __toESM(require_prerelease(), 1);
+	init_dist$3();
 	init_version();
 	getVersionCheckData = (0, import_memoizerific.default)(1)(() => {
 		try {
@@ -2970,7 +2965,7 @@ var init_versions = __esmMin((() => {
 			},
 			getLatestVersion: () => {
 				const { versions: { latest, next, current } } = store.getState();
-				if (current && (0, import_prerelease.default)(current.version) && next) return latest && (0, import_gt.default)(latest.version, next.version) ? latest : next;
+				if (current && isPrerelease(current.version) && next) return latest && isGreaterThan(latest.version, next.version) ? latest : next;
 				return latest;
 			},
 			getDocsUrl: ({ asset, subpath = asset, versioned, renderer, ref = "ui" }) => {
@@ -2979,10 +2974,10 @@ var init_versions = __esmMin((() => {
 				const currentVersion = versions.current?.version;
 				const activeVersion = currentVersion?.startsWith("0.0.0") && latestVersion || currentVersion;
 				let url = `https://storybook.js.org/${asset ? "docs-assets" : "docs"}/`;
-				if (asset && activeVersion) url += `${(0, import_major.default)(activeVersion)}.${(0, import_minor.default)(activeVersion)}/`;
+				if (asset && activeVersion) url += `${getMajor(activeVersion)}.${getMinor(activeVersion)}/`;
 				else if (versioned && activeVersion && latestVersion) {
-					const versionDiff = (0, import_diff.default)(latestVersion, activeVersion);
-					if (!(versionDiff === "patch" || versionDiff === null)) url += `${(0, import_major.default)(activeVersion)}.${(0, import_minor.default)(activeVersion)}/`;
+					const versionDiff = difference(latestVersion, activeVersion);
+					if (!(versionDiff === "patch" || versionDiff === null)) url += `${getMajor(activeVersion)}.${getMinor(activeVersion)}/`;
 				}
 				const [cleanedSubpath, hash] = subpath?.split("#") || [];
 				if (cleanedSubpath) url += asset ? cleanedSubpath : `${cleanedSubpath}/`;
@@ -3000,9 +2995,9 @@ var init_versions = __esmMin((() => {
 				if (latest) {
 					if (!latest.version) return true;
 					if (!current.version) return true;
-					const actualCurrent = !!(0, import_prerelease.default)(current.version) ? `${(0, import_major.default)(current.version)}.${(0, import_minor.default)(current.version)}.${(0, import_patch.default)(current.version)}` : current.version;
-					const releaseDiff = (0, import_diff.default)(actualCurrent, latest.version);
-					return (0, import_gt.default)(latest.version, actualCurrent) && releaseDiff !== "patch" && !releaseDiff.includes("pre");
+					const actualCurrent = !!isPrerelease(current.version) ? `${getMajor(current.version)}.${getMinor(current.version)}.${getPatch(current.version)}` : current.version;
+					const releaseDiff = difference(actualCurrent, latest.version);
+					return isGreaterThan(latest.version, actualCurrent) && releaseDiff !== "patch" && !releaseDiff.includes("pre");
 				}
 				return false;
 			}
@@ -3655,7 +3650,7 @@ var init_runtime = __esmMin((() => {
 	init_manager_errors();
 	init_router();
 	init_types();
-	init_dist$1();
+	init_dist$2();
 	init_manager_api();
 	init_emotion();
 	init_create();
