@@ -437,6 +437,16 @@
         "$ref": "../services/core/story-docs/dates-yearpickerinput.json#/components/dates-yearpickerinput"
       }
     },
+    "recipes-usefieldcontroller": {
+      "id": "recipes-usefieldcontroller",
+      "name": "CustomInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/recipes-usefieldcontroller.json#/components/recipes-usefieldcontroller"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/recipes-usefieldcontroller.json#/components/recipes-usefieldcontroller"
+      }
+    },
     "examples-full-form": {
       "id": "examples-full-form",
       "name": "App",
