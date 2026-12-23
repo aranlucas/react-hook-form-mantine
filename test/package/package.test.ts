@@ -15,7 +15,7 @@ import { TextInput, useFieldController } from "react-hook-form-mantine";
 
 export function Example() {
   const { control } = useForm<{ name: string }>({ defaultValues: { name: "Ada" } });
-  return <TextInput control={control} name="name" label="Name" />;
+  return <TextInput control={control} name="name" label="Name" disabled exact={false} />;
 }
 
 export function Custom() {

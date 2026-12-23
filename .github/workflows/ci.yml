@@ -55,8 +55,6 @@ jobs:
           pnpm typecheck:dist
 
   peer-floor:
-    # The ci job runs against the lockfile's Mantine. This job installs the lowest versions the
-    # peer ranges allow, so a floor older than a component this package wraps fails here.
     if: ${{ github.event.pull_request.draft != true }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -80,14 +78,22 @@ jobs:
           dates=$(jq -r '.peerDependencies["@mantine/dates"] | ltrimstr("^")' package.json)
           pnpm add --save-dev --workspace-root "@mantine/core@$core" "@mantine/dates@$dates" "@mantine/hooks@$core"
 
-      - name: Typecheck
-        run: pnpm exec tsc --noEmit
+      - parallel:
+          - name: Typecheck
+            run: pnpm exec tsc --noEmit
 
-      - name: Test
-        run: pnpm test:unit --run
+          - name: Build
+            run: pnpm build
 
-      - name: Build
-        run: pnpm build
+      - name: Install the lowest supported React Hook Form for consumers
+        run: |
+          rhf=$(jq -r '.peerDependencies["react-hook-form"] | ltrimstr("^")' package.json)
+          pnpm add --save-dev --workspace-root --save-exact "react-hook-form@$rhf"
+
+      - name: Test the wrappers and packed consumer at the peer minimums
+        env:
+          TEST_PREBUILT_DIST: "1"
+        run: pnpm exec vitest run --project unit --project package
 
   e2e:
     runs-on: ubuntu-latest

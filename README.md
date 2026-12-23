@@ -12,10 +12,9 @@ React Hook Form Mantine connects Mantine inputs to React Hook Form. Add `name` a
 pnpm add react-hook-form-mantine react-hook-form @mantine/core @mantine/hooks @mantine/dates dayjs
 ```
 
-The package is ESM and needs Mantine 9 (9.2 or later) and React 19. `@mantine/hooks` and `dayjs` are
-Mantine's own peers. The React Hook Form peer range starts at `^7.43`, but `useController`
-accepts `disabled` only from 7.46 and `exact` only from 7.67. Use 7.46 or later for the
-`disabled` behaviour described below. Exact peer ranges are in [`package.json`](package.json).
+The package is ESM and needs Mantine 9 (9.2 or later), React 19 and React Hook Form 7
+(7.67.0 or later for `useController`'s `exact` option). `@mantine/hooks` and `dayjs` are
+Mantine's own peers. Exact peer ranges are in [`package.json`](package.json).
 
 Load Mantine's styles and wrap your app in `MantineProvider`, as shown in [`example/src/main.tsx`](example/src/main.tsx).
 

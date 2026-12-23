@@ -2,14 +2,6 @@
 
 What a developer using the library can do once each item ships. Breaking changes are marked.
 
-## Known bugs
-
-- `peerDependencies` allow React Hook Form `^7.43`, but `useController` only accepts `disabled` from 7.46, so on 7.43–7.45 the documented `disabled` handling is not available.
-
-## Now
-
-- Install with a React Hook Form floor that matches what the wrappers call (raise the peer to `^7.46`; breaking for apps on 7.43–7.45).
-
 ## Next
 
 - Bind `PhoneInput`, `Mentions` and `Cascader` from `@mantine/core` 9.
