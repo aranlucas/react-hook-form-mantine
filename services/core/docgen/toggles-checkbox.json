@@ -15,22 +15,23 @@
             "name": "name",
             "required": true,
             "type": {
-              "name": "string"
+              "name": "string",
+              "declared": "Path<T> & (string | undefined)"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               },
               {
                 "name": "InputHTMLAttributes",
-                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+                "fileName": "node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts"
               }
             ]
           },
@@ -44,12 +45,12 @@
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -63,12 +64,12 @@
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -76,18 +77,19 @@
             "name": "defaultValue",
             "required": false,
             "type": {
-              "name": "PathValueImpl<T, Path<T>>"
+              "name": "any",
+              "declared": "PathValueImpl<T, Path<T>>"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -101,12 +103,12 @@
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -120,16 +122,16 @@
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               },
               {
                 "name": "InputHTMLAttributes",
-                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+                "fileName": "node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts"
               }
             ]
           },
@@ -143,12 +145,12 @@
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -162,12 +164,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -181,12 +183,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -200,12 +202,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -219,12 +221,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -238,12 +240,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -257,12 +259,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -276,12 +278,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -295,12 +297,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -314,12 +316,12 @@
             "defaultValue": null,
             "parent": {
               "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
             },
             "declarations": [
               {
                 "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
               }
             ]
           },
@@ -333,12 +335,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -352,12 +354,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -373,12 +375,12 @@
             },
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -394,12 +396,12 @@
             },
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -415,12 +417,12 @@
             },
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -434,12 +436,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -464,12 +466,12 @@
             },
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -483,12 +485,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -502,12 +504,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -521,12 +523,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -540,12 +542,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -559,12 +561,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -578,12 +580,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -597,12 +599,12 @@
             "defaultValue": null,
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -618,12 +620,12 @@
             },
             "parent": {
               "name": "CheckboxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
             },
             "declarations": [
               {
                 "name": "CheckboxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Checkbox/Checkbox.d.ts"
               }
             ]
           },
@@ -637,12 +639,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -656,12 +658,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -675,12 +677,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -694,12 +696,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -713,12 +715,12 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           },
@@ -732,16 +734,38 @@
             "defaultValue": null,
             "parent": {
               "name": "StylesApiProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
             },
             "declarations": [
               {
                 "name": "StylesApiProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/styles-api/styles-api.types.d.ts"
               }
             ]
           }
-        }
+        },
+        "typeParams": "T extends FieldValues",
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/style-props/style-props.types.d.ts",
+            "types": [
+              "MantineStyleProps"
+            ],
+            "count": 54
+          },
+          {
+            "fileName": "node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "InputHTMLAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 301
+          }
+        ]
       },
       "argTypes": {
         "name": {
@@ -790,11 +814,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "PathValueImpl<T, Path<T>>"
+            "value": "any"
           },
           "table": {
             "type": {
-              "summary": "PathValueImpl<T, Path<T>>"
+              "summary": "any"
             }
           }
         },

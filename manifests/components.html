@@ -709,7 +709,7 @@ classNames?: Partial&lt;Record&lt;ColorSliderStylesNames, string | undefined&gt;
 
 color: string
 
-control?: Control&lt;FieldValues, any, FieldValues&gt;
+control?: Control&lt;T, any, T&gt;
 
 /**
  * Determines whether component should be hidden in dark color scheme with `display: none`
@@ -764,7 +764,7 @@ onScrubEnd?: () =&gt; void
  */
 onScrubStart?: () =&gt; void
 
-rules?: Omit&lt;RegisterOptions&lt;FieldValues, string&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
+rules?: Omit&lt;RegisterOptions&lt;T, Path&lt;T&gt;&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
 
 shouldUnregister?: boolean
 
@@ -916,7 +916,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Sets `data-disabled` attribute, disables interactions
@@ -1321,7 +1321,7 @@ data?: ComboboxGenericData | undefined
  */
 defaultDropdownOpened?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -1738,7 +1738,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Description below the label
@@ -1990,7 +1990,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -2321,7 +2321,7 @@ darkHidden?: boolean
  */
 defaultChecked?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 disabled?: boolean
 
@@ -2498,7 +2498,7 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
  */
 children?: ReactNode
 
-control?: Control&lt;FieldValues, any, FieldValues&gt;
+control?: Control&lt;T, any, T&gt;
 
 defaultValue?: any
 
@@ -2518,7 +2518,7 @@ name: string
  */
 onChange?: (value: string | string[]) =&gt; void
 
-rules?: Omit&lt;RegisterOptions&lt;FieldValues, string&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
+rules?: Omit&lt;RegisterOptions&lt;T, Path&lt;T&gt;&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
 
 shouldUnregister?: boolean</code></pre>
           </div>
@@ -2687,7 +2687,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -3097,7 +3097,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 disabled?: boolean
 
@@ -3523,7 +3523,7 @@ defaultDate?: string | Date | undefined
  */
 defaultLevel?: &quot;month&quot; | &quot;year&quot; | &quot;decade&quot;
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -4263,7 +4263,7 @@ defaultDate?: string | Date | undefined
  */
 defaultLevel?: &quot;month&quot; | &quot;year&quot; | &quot;decade&quot;
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 disabled?: boolean
 
@@ -4866,7 +4866,7 @@ defaultDate?: string | Date | undefined
  */
 defaultLevel?: &quot;month&quot; | &quot;year&quot; | &quot;decade&quot;
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -5663,7 +5663,7 @@ defaultLevel?: &quot;month&quot; | &quot;year&quot; | &quot;decade&quot;
  */
 defaultTimeValue?: string
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -6343,7 +6343,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -6460,7 +6460,7 @@ mod?: BoxMod | undefined
 /**
  * If set, user can pick more than one file
  */
-multiple?: Multiple = false
+multiple?: boolean = false
 
 /**
  * Input name attribute
@@ -6720,7 +6720,7 @@ className?: string
 
 classNames?: Partial&lt;Record&lt;ColorSliderStylesNames, string | undefined&gt;&gt; | ((theme: MantineTheme, props: ColorSliderProps, ctx: unknown) =&gt; Partial&lt;...&gt;) | undefined
 
-control?: Control&lt;FieldValues, any, FieldValues&gt;
+control?: Control&lt;T, any, T&gt;
 
 /**
  * Determines whether component should be hidden in dark color scheme with `display: none`
@@ -6775,7 +6775,7 @@ onScrubEnd?: () =&gt; void
  */
 onScrubStart?: () =&gt; void
 
-rules?: Omit&lt;RegisterOptions&lt;FieldValues, string&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
+rules?: Omit&lt;RegisterOptions&lt;T, Path&lt;T&gt;&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
 
 shouldUnregister?: boolean
 
@@ -7059,7 +7059,7 @@ defaultLevel?: &quot;month&quot; | &quot;year&quot; | &quot;decade&quot;
  */
 defaultTimeValue?: string
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 disabled?: boolean
 
@@ -7507,7 +7507,7 @@ className?: string
 
 classNames?: Partial&lt;Record&lt;InputStylesNames, string | undefined&gt;&gt; | ((theme: MantineTheme, props: InputProps, ctx: InputStylesCtx) =&gt; Partial&lt;...&gt;) | undefined
 
-control?: Control&lt;FieldValues, any, FieldValues&gt;
+control?: Control&lt;T, any, T&gt;
 
 /**
  * Determines whether component should be hidden in dark color scheme with `display: none`
@@ -7540,7 +7540,7 @@ mod?: BoxMod | undefined
 
 name: string
 
-rules?: Omit&lt;RegisterOptions&lt;FieldValues, string&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
+rules?: Omit&lt;RegisterOptions&lt;T, Path&lt;T&gt;&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
 
 shouldUnregister?: boolean
 
@@ -7738,7 +7738,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -8164,7 +8164,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -8645,7 +8645,7 @@ defaultDate?: string | Date | undefined
  */
 defaultLevel?: &quot;month&quot; | &quot;year&quot; | &quot;decade&quot;
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 disabled?: boolean
 
@@ -9097,7 +9097,7 @@ defaultDate?: string | Date | undefined
  */
 defaultLevel?: &quot;month&quot; | &quot;year&quot; | &quot;decade&quot;
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -9683,7 +9683,7 @@ defaultDropdownOpened?: boolean
  */
 defaultSearchValue?: string
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -10208,7 +10208,7 @@ darkHidden?: boolean
  */
 data?: ComboboxStringGroupData | undefined
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -10570,7 +10570,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -10936,7 +10936,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * If set, the input value is visible by default
@@ -11313,7 +11313,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Adds disabled attribute to all inputs
@@ -11594,7 +11594,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Description displayed below the label
@@ -11815,7 +11815,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -12108,7 +12108,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Disables slider
@@ -12318,7 +12318,7 @@ count?: number
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 disabled?: boolean
 
@@ -12534,7 +12534,7 @@ classNames?: Partial&lt;Record&lt;SegmentedControlStylesNames, string | undefine
  */
 color?: DefaultMantineColor | undefined
 
-control?: Control&lt;FieldValues, any, FieldValues&gt;
+control?: Control&lt;T, any, T&gt;
 
 /**
  * Determines whether component should be hidden in dark color scheme with `display: none`
@@ -12603,7 +12603,7 @@ radius?: MantineRadius | undefined = theme.defaultRadius
  */
 readOnly?: boolean
 
-rules?: Omit&lt;RegisterOptions&lt;FieldValues, string&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
+rules?: Omit&lt;RegisterOptions&lt;T, Path&lt;T&gt;&gt;, &quot;disabled&quot; | &quot;valueAsNumber&quot; | &quot;valueAsDate&quot; | &quot;setValueAs&quot;&gt;
 
 shouldUnregister?: boolean
 
@@ -12889,7 +12889,7 @@ defaultDropdownOpened?: boolean
  */
 defaultSearchValue?: string
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -13382,7 +13382,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Disables slider
@@ -13710,7 +13710,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Description displayed below the label
@@ -13965,7 +13965,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -14320,7 +14320,7 @@ defaultDropdownOpened?: boolean
  */
 defaultSearchValue?: string
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -14840,7 +14840,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -15229,7 +15229,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -15610,7 +15610,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -15982,7 +15982,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -16335,7 +16335,7 @@ control?: Control&lt;T, any, T&gt;
  */
 darkHidden?: boolean
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.
@@ -16760,7 +16760,7 @@ decadeLabelFormat?: string | ((startOfDecade: string, endOfDecade: string) =&gt;
  */
 defaultDate?: string | Date | undefined
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 disabled?: boolean
 
@@ -17167,7 +17167,7 @@ decadeLabelFormat?: string | ((startOfDecade: string, endOfDecade: string) =&gt;
  */
 defaultDate?: string | Date | undefined
 
-defaultValue?: PathValueImpl&lt;T, Path&lt;T&gt;&gt;
+defaultValue?: any
 
 /**
  * Contents of `Input.Description` component. If not set, description is not displayed.

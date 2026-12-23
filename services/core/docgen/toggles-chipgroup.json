@@ -15,18 +15,19 @@
             "name": "name",
             "required": true,
             "type": {
-              "name": "string"
+              "name": "string",
+              "declared": "Path<T>"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -34,18 +35,18 @@
             "name": "rules",
             "required": false,
             "type": {
-              "name": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+              "name": "Omit<RegisterOptions<T, Path<T>>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -59,12 +60,12 @@
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -72,18 +73,19 @@
             "name": "defaultValue",
             "required": false,
             "type": {
-              "name": "any"
+              "name": "any",
+              "declared": "PathValueImpl<T, Path<T>>"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -91,18 +93,18 @@
             "name": "control",
             "required": false,
             "type": {
-              "name": "Control<FieldValues, any, FieldValues>"
+              "name": "Control<T, any, T>"
             },
             "description": "",
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -116,12 +118,12 @@
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -135,12 +137,12 @@
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
-              "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
             },
             "declarations": [
               {
                 "name": "TypeLiteral",
-                "fileName": "node_modules/.pnpm/react-hook-form@7.93.0_@types+react@19.3.3_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
               }
             ]
           },
@@ -154,12 +156,12 @@
             "defaultValue": null,
             "parent": {
               "name": "ChipGroupProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
             },
             "declarations": [
               {
                 "name": "ChipGroupProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
               }
             ]
           },
@@ -173,12 +175,12 @@
             "defaultValue": null,
             "parent": {
               "name": "ChipGroupProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
             },
             "declarations": [
               {
                 "name": "ChipGroupProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
               }
             ]
           },
@@ -192,16 +194,17 @@
             "defaultValue": null,
             "parent": {
               "name": "ChipGroupProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
             },
             "declarations": [
               {
                 "name": "ChipGroupProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_93d35fe0018ebf1a6eb3021beb5c264d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
               }
             ]
           }
-        }
+        },
+        "typeParams": "T extends FieldValues"
       },
       "argTypes": {
         "name": {
@@ -223,11 +226,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            "value": "Omit<RegisterOptions<T, Path<T>>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
           },
           "table": {
             "type": {
-              "summary": "Omit<RegisterOptions<FieldValues, string>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+              "summary": "Omit<RegisterOptions<T, Path<T>>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
             }
           }
         },
@@ -264,11 +267,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "Control<FieldValues, any, FieldValues>"
+            "value": "Control<T, any, T>"
           },
           "table": {
             "type": {
-              "summary": "Control<FieldValues, any, FieldValues>"
+              "summary": "Control<T, any, T>"
             }
           }
         },
