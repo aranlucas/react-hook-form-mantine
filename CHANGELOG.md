@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.2.0](https://github.com/aranlucas/react-hook-form-mantine/compare/v4.1.6...v4.2.0) (2026-12-23)
+
+
+### Features
+
+* export useFieldController, add pnpm check, move releases to release-please ([#127](https://github.com/aranlucas/react-hook-form-mantine/issues/127)) ([9e2a1cb](https://github.com/aranlucas/react-hook-form-mantine/commit/9e2a1cb8e9a97cb2db9f7231a7b1e4ad920a4ac9))
+
 ## [4.1.0](https://github.com/aranlucas/react-hook-form-mantine/compare/v4.0.3...v4.1.0) (2026-10-05)
 
 ### Features
