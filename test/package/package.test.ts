@@ -66,9 +66,14 @@ describe("packed react-hook-form-mantine", () => {
     const { renderToString } = await import("react-dom/server");
     const { MantineProvider } = await import("@mantine/core");
     const { useForm } = await import("react-hook-form");
-    const entry = join(consumerDir, "node_modules", "react-hook-form-mantine", "dist", "index.js");
 
-    const loaded: unknown = await import(/* @vite-ignore */ pathToFileURL(entry).href);
+    // Resolve the bare specifier through the package's `exports`, as Node does for a consumer.
+    const entry = import.meta.resolve(
+      "react-hook-form-mantine",
+      pathToFileURL(join(consumerDir, "index.js")).href,
+    );
+
+    const loaded: unknown = await import(/* @vite-ignore */ entry);
     // SAFETY: the built entry exports what src/index.ts exports. The test below fails if it does not.
     const { TextInput } = loaded as typeof PackageEntry;
     expect(TextInput).toBeTypeOf("function");
