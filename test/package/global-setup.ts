@@ -32,12 +32,16 @@ export default function setup(project: TestProject) {
   const consumerDir = join(workDir, "consumer");
   const nodeModules = join(consumerDir, "node_modules");
 
-  // Vitest sets NODE_ENV=test, which would switch the build to the development JSX runtime.
-  execFileSync("pnpm", ["build"], {
-    cwd: root,
-    stdio: "inherit",
-    env: { ...process.env, NODE_ENV: "production" },
-  });
+  // The peer-floor job builds before swapping React Hook Form for the consumer's version.
+  if (process.env.TEST_PREBUILT_DIST !== "1") {
+    // Vitest sets NODE_ENV=test, which would switch the build to the development JSX runtime.
+    execFileSync("pnpm", ["build"], {
+      cwd: root,
+      stdio: "inherit",
+      env: { ...process.env, NODE_ENV: "production" },
+    });
+  }
+
   execFileSync("pnpm", ["pack", "--pack-destination", workDir], { cwd: root, stdio: "inherit" });
   const tarball = readdirSync(workDir).find((name) => name.endsWith(".tgz"));
 

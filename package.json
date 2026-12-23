@@ -103,7 +103,7 @@
     "@mantine/dates": "^9.2.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-hook-form": "^7.43"
+    "react-hook-form": "^7.67.0"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,mjs,cjs,mts,cts}": [
