@@ -69,7 +69,7 @@ pnpm check
 
 `pnpm format` checks formatting; `pnpm format:fix` writes it.
 
-`pnpm test` runs three Vitest projects: `unit` (jsdom), `example` (the example app's tests) and `storybook` (headless Chromium interactions and accessibility). The E2E web engine installs its pinned headless browser on first use. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for all three.
+`pnpm test` runs four Vitest projects: `package` (builds and packs the tarball, then type-checks it under `nodenext` and server-renders an input from a temporary consumer project), `unit` (jsdom), `example` (the example app's tests) and `storybook` (headless Chromium interactions and accessibility). The E2E web engine installs its pinned headless browser on first use. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for all projects.
 
 ## Storybook
 

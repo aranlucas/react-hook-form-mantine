@@ -19,9 +19,21 @@ export default mergeConfig(
         },
         {
           extends: true,
+          // Tests the packed tarball in a temporary consumer project; see test/package/.
+          test: {
+            name: "package",
+            include: ["test/package/**/*.test.ts"],
+            environment: "node",
+            globalSetup: "./test/package/global-setup.ts",
+            testTimeout: 60_000,
+          },
+        },
+        {
+          extends: true,
           test: {
             name: "unit",
             include: ["test/**/*.test.{ts,tsx}"],
+            exclude: ["test/package/**"],
             css: true,
             globals: true,
             environment: "jsdom",

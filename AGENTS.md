@@ -29,4 +29,4 @@ Before hand-writing general-purpose code, use a well-maintained library: activel
 
 ## Verify locally
 
-Run `pnpm check` (about 15 s warm, needs Chromium: `pnpm exec playwright install --only-shell chromium`). It covers format, lint, typecheck, all Vitest projects, build, the `nodenext` dist types check and E2E. It does not cover the CI `peer-floor` job or `pnpm build-storybook`. Use `pnpm test:watch`, never bare `vitest`, which hangs in watch mode.
+Run `pnpm check` (about 15 s warm, needs Chromium: `pnpm exec playwright install --only-shell chromium`). It covers format, lint, typecheck, all Vitest projects (including a test of the packed tarball), build, the `nodenext` dist types check and E2E. It does not cover the CI `peer-floor` job or `pnpm build-storybook`. Use `pnpm test:watch`, never bare `vitest`, which hangs in watch mode.
