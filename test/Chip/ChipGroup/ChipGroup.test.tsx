@@ -43,7 +43,11 @@ describe("ChipGroup", () => {
       });
 
       return (
-        <form onSubmit={(event) => void submit(event)}>
+        <form
+          onSubmit={(event) => {
+            submit(event).catch(() => {});
+          }}
+        >
           <ChipGroup control={control} name="choice" disabled={false} onChange={onChange}>
             <Chip.Item value="a" disabled={false}>
               A
