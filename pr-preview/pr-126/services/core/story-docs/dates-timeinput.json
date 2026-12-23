@@ -1,0 +1,98 @@
+{
+  "components": {
+    "dates-timeinput": {
+      "id": "dates-timeinput",
+      "name": "TimeInput",
+      "path": "./src/TimeInput/TimeInput.stories.tsx",
+      "import": "import { TimeInput } from 'react-hook-form-mantine';",
+      "stories": {
+        "dates-timeinput--primary": {
+          "id": "dates-timeinput--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <TimeInput\n    name=\"test\"\n    label=\"Pick a time\"\n    placeholder=\"Pick a time\"\n    description=\"Select a time\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <TimeInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Pick a time\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Pick a time\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Select a time\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "description"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "dates-timeinput--with-value": {
+          "id": "dates-timeinput--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => (\n  <TimeInput name=\"test\" label=\"Time input\" placeholder=\"Pick a time\" />\n);",
+          "template": [
+            "const WithValue = () => (\n  <TimeInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Time input\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Pick a time\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
