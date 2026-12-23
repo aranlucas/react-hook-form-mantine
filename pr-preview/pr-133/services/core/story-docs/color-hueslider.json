@@ -1,0 +1,45 @@
+{
+  "components": {
+    "color-hueslider": {
+      "id": "color-hueslider",
+      "name": "HueSlider",
+      "path": "./src/HueSlider/HueSlider.stories.tsx",
+      "import": "import { HueSlider } from 'react-hook-form-mantine';\nimport { Stack } from '@mantine/core';",
+      "stories": {
+        "color-hueslider--primary": {
+          "id": "color-hueslider--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Stack>\n  <HueSlider aria-label=\"Hue\" name=\"test\" />\n</Stack>;",
+          "template": [
+            "const Primary = () => <Stack>\n  <HueSlider",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Hue\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</Stack>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
