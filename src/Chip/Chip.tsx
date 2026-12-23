@@ -8,20 +8,20 @@ import {
   type ChipProps as $ChipProps,
   Chip as $Chip,
 } from "@mantine/core";
-import { ChipGroup } from "./ChipGroup/ChipGroup";
+import { ChipGroup } from "./ChipGroup/ChipGroup.js";
 
 export type ChipProps<T extends FieldValues> = UseControllerProps<T> &
   Omit<$ChipProps, "value" | "defaultValue">;
 
 /** Standalone chip input with react-hook-form controller. For use inside `ChipGroup`, use `Chip.Item` to avoid double controller registration. */
-export const Chip = <T extends FieldValues>(props: ChipProps<T>) => {
+export function Chip<T extends FieldValues>(props: ChipProps<T>) {
   const {
     field: { value, ...field },
     props: inputProps,
   } = useFieldController(props);
 
   return <$Chip checked={value} {...field} {...inputProps} />;
-};
+}
 
 Chip.Group = ChipGroup;
 

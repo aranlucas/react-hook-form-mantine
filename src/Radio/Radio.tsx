@@ -1,7 +1,7 @@
 import { useFieldController } from "../internal/useFieldController";
 import { type UseControllerProps, type FieldValues } from "react-hook-form";
 import { Radio as $Radio, type RadioProps as $RadioProps } from "@mantine/core";
-import { RadioGroup } from "./RadioGroup/RadioGroup";
+import { RadioGroup } from "./RadioGroup/RadioGroup.js";
 
 export type RadioProps<T extends FieldValues> = UseControllerProps<T> &
   Omit<$RadioProps, "value" | "defaultValue">;
