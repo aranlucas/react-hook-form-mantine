@@ -30,3 +30,7 @@ Before hand-writing general-purpose code, use a well-maintained library: activel
 ## Verify locally
 
 Run `pnpm check` (about 15 s warm, needs Chromium: `pnpm exec playwright install --only-shell chromium`). It covers format, lint, typecheck, all Vitest projects (including a test of the packed tarball), build, the `nodenext` dist types check and E2E. It does not cover the CI `peer-floor` job or `pnpm build-storybook`. Use `pnpm test:watch`, never bare `vitest`, which hangs in watch mode.
+
+## Releasing
+
+Releases use [release-please](https://github.com/googleapis/release-please) from `.github/workflows/release.yml` (keep that file name: npm trusted publishing is bound to it). Every push to main updates a release PR from the Conventional Commits since the last tag. Merging that PR creates the tag, the changelog and the GitHub release, and the same workflow then publishes to npm. This repo squash-merges, so the PR title becomes the commit subject: it must be a Conventional Commit (`feat:`, `fix:`, `docs:` ...), and only `feat:`, `fix:` and breaking changes release anything. The release PR is opened with `GITHUB_TOKEN`, so a maintainer must approve the workflow runs on it on the PR page before its required checks run and it can merge.
