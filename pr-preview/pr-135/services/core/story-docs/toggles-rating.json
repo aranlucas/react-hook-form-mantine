@@ -1,0 +1,70 @@
+{
+  "components": {
+    "toggles-rating": {
+      "id": "toggles-rating",
+      "name": "Rating",
+      "path": "./src/Rating/Rating.stories.tsx",
+      "import": "import { Rating } from 'react-hook-form-mantine';",
+      "stories": {
+        "toggles-rating--primary": {
+          "id": "toggles-rating--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Rating name=\"test\" />;",
+          "template": [
+            "const Primary = () => <Rating",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "toggles-rating--five-stars": {
+          "id": "toggles-rating--five-stars",
+          "name": "Five Stars",
+          "snippet": "const FiveStars = () => <Rating name=\"test\" count={5} />;",
+          "template": [
+            "const FiveStars = () => <Rating",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "count",
+              "text": " count={5}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "count"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
