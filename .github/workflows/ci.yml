@@ -29,6 +29,7 @@ jobs:
         uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
           cache: true
+          save-cache: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
           require-lockfile: true
 
       - name: Install Playwright
@@ -69,6 +70,7 @@ jobs:
         uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
           cache: true
+          save-cache: false
           require-lockfile: true
 
       - name: Install the lowest Mantine versions the peer ranges allow
@@ -99,6 +101,7 @@ jobs:
       - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
           cache: true
+          save-cache: false
           require-lockfile: true
       # The web engine installs its pinned Chromium headless shell during preparation.
       - run: pnpm e2e
