@@ -46,6 +46,32 @@ export function ProfileForm() {
 
 Browse the [component demo](https://aranlucas.github.io/react-hook-form-mantine) for props and interactions, or copy the [full form with Zod validation](example/src/App.tsx). The complete export list is [`src/index.ts`](src/index.ts).
 
+## Bind your own input
+
+`useFieldController` is the hook every wrapper here uses. Call it with `name`, `control` and your props, spread `field` on the input, and read errors from `fieldState`. Your own `onChange`, `onBlur` and `ref` run alongside React Hook Form's, so the form still tracks the field.
+
+```tsx
+import { type FieldValues, type UseControllerProps } from "react-hook-form";
+import { useFieldController } from "react-hook-form-mantine";
+
+type NicknameInputProps<T extends FieldValues> = UseControllerProps<T> & { label: string };
+
+function NicknameInput<T extends FieldValues>(props: NicknameInputProps<T>) {
+  const { field, fieldState, props: inputProps } = useFieldController(props);
+  const { label, ...rest } = inputProps;
+
+  return (
+    <label>
+      {label}
+      <input {...field} value={field.value ?? ""} {...rest} />
+      {fieldState.error ? <span role="alert">{fieldState.error.message}</span> : null}
+    </label>
+  );
+}
+```
+
+The Storybook story "Recipes/useFieldController" runs this pattern.
+
 ## Controller lifecycle
 
 Custom `onChange` and `onBlur` callbacks run alongside React Hook Form's handlers,

@@ -11,11 +11,17 @@ import { inject, describe, expect, it } from "vitest";
 const consumerDir = inject("consumerDir");
 
 const consumerSource = `import { useForm } from "react-hook-form";
-import { TextInput } from "react-hook-form-mantine";
+import { TextInput, useFieldController } from "react-hook-form-mantine";
 
 export function Example() {
   const { control } = useForm<{ name: string }>({ defaultValues: { name: "Ada" } });
   return <TextInput control={control} name="name" label="Name" />;
+}
+
+export function Custom() {
+  const { control } = useForm<{ name: string }>();
+  const { field } = useFieldController({ control, name: "name" });
+  return <input {...field} />;
 }
 
 export function WrongName() {
@@ -75,8 +81,9 @@ describe("packed react-hook-form-mantine", () => {
 
     const loaded: unknown = await import(/* @vite-ignore */ entry);
     // SAFETY: the built entry exports what src/index.ts exports. The test below fails if it does not.
-    const { TextInput } = loaded as typeof PackageEntry;
+    const { TextInput, useFieldController } = loaded as typeof PackageEntry;
     expect(TextInput).toBeTypeOf("function");
+    expect(useFieldController).toBeTypeOf("function");
 
     const values: FieldValues = { name: "Ada" };
 

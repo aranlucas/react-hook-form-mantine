@@ -12,7 +12,6 @@ What a developer using the library can do once each item ships. Breaking changes
 
 ## Next
 
-- Wrap your own or a third-party input with the same controller logic, through an exported `useFieldController` and a documented recipe.
 - Bind `PhoneInput`, `Mentions` and `Cascader` from `@mantine/core` 9.
 - Bind `WeekPicker`, `WeekPickerInput`, `QuarterPicker`, `QuarterPickerInput` and `MaskedDateInput` from `@mantine/dates` 9.
 
