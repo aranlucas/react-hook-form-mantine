@@ -139,6 +139,10 @@ jobs:
           retention-days: 1
 
   deploy-storybook:
+    # Serialize main and preview pushes while the preview action waits for Pages.
+    concurrency:
+      group: storybook-gh-pages
+      queue: max
     name: Deploy Storybook
     needs: storybook
     runs-on: ubuntu-latest

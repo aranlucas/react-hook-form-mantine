@@ -40,6 +40,10 @@ jobs:
           retention-days: 7
 
   deploy-preview:
+    # Serialize main and preview pushes while the preview action waits for Pages.
+    concurrency:
+      group: storybook-gh-pages
+      queue: max
     # Fork pull requests get a read-only token, so they can't push a preview. Dependabot pull
     # requests are skipped too: the auto-merge workflow merges them with GITHUB_TOKEN, events from
     # GITHUB_TOKEN start no workflows, so the closed run that removes the preview never happens.
