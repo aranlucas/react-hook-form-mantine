@@ -75,5 +75,6 @@ jobs:
           preview-branch: gh-pages
           umbrella-dir: pr-preview
           qr-code: false
-          # Post the comment once Pages has published the preview, not just pushed it.
-          wait-for-pages-deployment: true
+          # On merge, main's Storybook push can supersede the cleanup's Pages build.
+          # Still require the removal push to succeed before updating the comment.
+          wait-for-pages-deployment: ${{ github.event.pull_request.merged != true }}
