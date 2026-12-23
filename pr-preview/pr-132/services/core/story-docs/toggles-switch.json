@@ -1,0 +1,98 @@
+{
+  "components": {
+    "toggles-switch": {
+      "id": "toggles-switch",
+      "name": "Switch",
+      "path": "./src/Switch/Switch.stories.tsx",
+      "import": "import { Switch } from 'react-hook-form-mantine';",
+      "stories": {
+        "toggles-switch--primary": {
+          "id": "toggles-switch--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Switch\n    name=\"test\"\n    label=\"Enable notifications\"\n    description=\"Receive email notifications\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Enable notifications\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Receive email notifications\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "description"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "toggles-switch--with-label": {
+          "id": "toggles-switch--with-label",
+          "name": "With Label",
+          "snippet": "const WithLabel = () => (\n  <Switch\n    name=\"test\"\n    label=\"Dark mode\"\n    description=\"Use dark theme\"\n    thumbIcon=\"🌙\"\n  />\n);",
+          "template": [
+            "const WithLabel = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Dark mode\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Use dark theme\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "thumbIcon",
+              "text": "\n    thumbIcon=\"🌙\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "description",
+                "thumbIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
