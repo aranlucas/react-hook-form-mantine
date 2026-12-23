@@ -25,7 +25,11 @@ it("locks the rating during submission and restores the reset value when enabled
     });
 
     return (
-      <form onSubmit={(event) => void submit(event)}>
+      <form
+        onSubmit={(event) => {
+          submit(event).catch(() => {});
+        }}
+      >
         <button type="submit">Save</button>
         <Rating
           control={control}

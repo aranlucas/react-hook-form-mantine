@@ -25,7 +25,12 @@ it("skips disabled color controls during submission and restores the reset color
     });
 
     return (
-      <form aria-label="Palette" onSubmit={(event) => void submit(event)}>
+      <form
+        aria-label="Palette"
+        onSubmit={(event) => {
+          submit(event).catch(() => {});
+        }}
+      >
         <button type="submit">Save</button>
         <ColorPicker
           name="color"
