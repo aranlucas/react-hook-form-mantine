@@ -1,4 +1,6 @@
-# [4.1.0](https://github.com/aranlucas/react-hook-form-mantine/compare/v4.0.3...v4.1.0) (2026-10-05)
+# Changelog
+
+## [4.1.0](https://github.com/aranlucas/react-hook-form-mantine/compare/v4.0.3...v4.1.0) (2026-10-05)
 
 ### Features
 
