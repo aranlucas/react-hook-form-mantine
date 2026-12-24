@@ -437,6 +437,16 @@
         "$ref": "../services/core/story-docs/dates-yearpickerinput.json#/components/dates-yearpickerinput"
       }
     },
+    "recipes-bindfields": {
+      "id": "recipes-bindfields",
+      "name": "OrderForm",
+      "docgen": {
+        "$ref": "../services/core/docgen/recipes-bindfields.json#/components/recipes-bindfields"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/recipes-bindfields.json#/components/recipes-bindfields"
+      }
+    },
     "recipes-usefieldcontroller": {
       "id": "recipes-usefieldcontroller",
       "name": "CustomInput",
