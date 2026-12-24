@@ -4,6 +4,8 @@ export * from "./AngleSlider/AngleSlider.js";
 
 export * from "./Autocomplete/Autocomplete.js";
 
+export * from "./bindFields/bindFields.js";
+
 export * from "./Checkbox/Checkbox.js";
 
 export * from "./Checkbox/CheckBoxGroup/CheckBoxGroup.js";
