@@ -72,22 +72,10 @@ export function ProfileForm() {
 }
 ```
 
-The same fields with `name` and `control`, which keeps working and mixes freely with bound inputs:
-
-```tsx
-<TextInput name="address.city" control={control} label="City" />
-<TextInput name="address.zip" control={control} label="ZIP code" />
-<NumberInput name="age" control={control} label="Age" />
-```
-
 - Call `bindFields` in the component that renders the fields. The same `control` and input always give back the same bound input, so typing never remounts it. A child component can take `control` and call `bindFields` again.
 - Pass only the inputs you use: the others, and `@mantine/dates`, stay out of your bundle.
-- `rules.validate` and `defaultValue` get the type of the named field.
-- Resolvers that change the values' type work: names come from what the user types, not from the parsed result.
 - For groups, pass `CheckboxGroup`, `RadioGroup`, `ChipGroup` or `SwitchGroup`, and keep `Checkbox.Item`, `Radio.Item`, `Chip.Item` or `Switch.Item` for the options.
 - Your own inputs work too, if they take `name` and `control` like the one below.
-
-The Storybook story "Recipes/bindFields" runs an order form with a list of items.
 
 ## Bind your own input
 
@@ -113,9 +101,7 @@ function NicknameInput<T extends FieldValues>(props: NicknameInputProps<T>) {
 }
 ```
 
-The Storybook story "Recipes/useFieldController" runs this pattern.
-
-## Controller lifecycle
+## Behavior
 
 Custom `onChange` and `onBlur` callbacks run alongside React Hook Form's handlers,
 so blur still marks the field touched and runs `mode: "onBlur"` validation.
@@ -125,7 +111,7 @@ Use `readOnly` where supported if a non-editable value should still be submitted
 
 ## Development
 
-Use the Node version in [`.node-version`](.node-version) and the pnpm version in [`package.json`](package.json). On a fresh Linux machine, run `pnpm exec playwright install-deps chromium` after installing dependencies to provision Chromium’s system libraries. GitHub’s Ubuntu runner already supplies the libraries used by the headless tests.
+Use the Node version in [`.node-version`](.node-version). On a fresh Linux machine, also run `pnpm exec playwright install-deps chromium`.
 
 ```bash
 corepack enable
@@ -134,18 +120,6 @@ pnpm exec playwright install --only-shell chromium
 pnpm check
 ```
 
-`pnpm check` runs format check, lint, typecheck, all Vitest projects (once, not watch), build, a `nodenext` typecheck of `dist/index.d.ts`, and the E2E run. It takes about 15 seconds on a warm machine. It does not cover the CI `peer-floor` job (lowest Mantine versions) or the Storybook static build (`pnpm build-storybook`). Use `pnpm test:watch` for watch mode.
-
-`pnpm format` checks formatting; `pnpm format:fix` writes it.
-
-`pnpm test` runs four Vitest projects: `package` (builds and packs the tarball, then type-checks it under `nodenext` and server-renders an input from a temporary consumer project), `unit` (jsdom), `example` (the example app's tests) and `storybook` (headless Chromium interactions and accessibility). The E2E web engine installs its pinned headless browser on first use. Run one project with `pnpm test:unit --run` or `pnpm test:storybook --run`; use `pnpm coverage --project=unit` for unit coverage or `pnpm coverage` for all projects.
-
-## Storybook
-
-`pnpm storybook` starts Storybook through [Portless](https://github.com/vercel-labs/portless); `pnpm --dir example dev` starts the Vite example. Use the URL printed by Portless. Its first run may ask for `sudo` to bind port 443 and trust a local certificate. The Storybook dev server exposes its component manifest and stories at `/mcp`.
-
-`pnpm build-storybook` produces the static site. GitHub Pages serves main's Storybook from the root of `gh-pages`. Non-draft, same-repository PRs get `/pr-preview/pr-<number>/`, linked in a PR comment and removed on close; fork PRs cannot deploy previews.
-
-Storybook's docgen reads prop types through the TypeScript compiler API, which TypeScript 7 doesn't provide. `.pnpmfile.cjs` gives the docgen packages TypeScript 6 while the project compiles with 7.
+`pnpm storybook` starts Storybook at the URL [Portless](https://github.com/vercel-labs/portless) prints. Its first run may ask for `sudo` to bind port 443 and trust a local certificate.
 
 Licensed under the [MIT License](LICENSE).
