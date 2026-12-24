@@ -1,103 +1,87 @@
 ---
 name: verify
-description: Verify react-hook-form-mantine the way a consumer gets it. Packs the library, installs the tarball in a copy of the example app, and fills in the form in a headless browser. Use after changing a component, `useFieldController`, exports, peer ranges or the build. Skip for docs-only or test-only changes.
+description: Verify react-hook-form-mantine the way a consumer gets it. Packs the library, installs the tarball in a copy of the example app, and fills in forms in a headless browser. Use after changing a component, `bindFields`, `useFieldController`, exports, peer ranges or the build. Skip for docs-only or test-only changes.
 ---
 
 # Verify the form components
 
-`pnpm check` is the repo's own gate. Its E2E runs the example against `src/`. This skill runs the same app against the packed tarball.
+`pnpm check` is the repo's own gate. Its E2E runs the example against `src/`. This skill runs the same app against the packed tarball. It never publishes.
 
 ## Launch
 
-Needs Node 26, pnpm and Chrome. No secrets. Uses port 5291: if it is taken, pick another, and never kill a server you did not start. Run everything in one shell, from the repo root.
+Needs Node 26, pnpm 12, `jq`, Chrome and the npm registry. No secrets. Run everything in one shell, from the repo root. The build happens in a copy under `$RUN`, and portless picks free ports in a private state folder, so the checkout stays unchanged and two runs can go side by side.
+
+`ISO` gives a command a temporary home folder, so your own stores, settings, browser sessions and portless routes are neither read nor changed. Do not use `pnpm storybook` here: it loads real settings from Infisical.
 
 ```sh
-pnpm install --frozen-lockfile && pnpm build
-OUT=$(mktemp -d)
-pnpm pack --pack-destination "$OUT"
-cp -R example "$OUT/app" && rm -rf "$OUT/app/node_modules" && cd "$OUT/app"
-pnpm pkg set "dependencies.react-hook-form-mantine=file:$(ls "$OUT"/*.tgz)"
-# The example's own config points the import at src/. This one uses the installed package.
-echo 'import react from "@vitejs/plugin-react"; export default { plugins: [react()] };' > vite.config.ts
-pnpm install
-pnpm exec vite --host 127.0.0.1 --port 5291 --strictPort > "$OUT/vite.log" 2>&1 & VITE=$!
-curl -s --retry 20 --retry-delay 1 --retry-connrefused -o /dev/null -w '%{http_code}\n' http://127.0.0.1:5291/
-cd "$OUT"
-pw() { npx -y @playwright/cli@latest -s=rhf-mantine "$@"; }
-pw open http://127.0.0.1:5291/
+REPO=$PWD; RUN=$(mktemp -d) && EVIDENCE=${VERIFY_EVIDENCE:-$(mktemp -d)} && mkdir -p "$EVIDENCE" "$RUN/home" "$RUN/src" && echo "evidence: $EVIDENCE"
+export PORTLESS_STATE_DIR="$RUN/portless" PORTLESS_HTTPS=0 PORTLESS_SYNC_HOSTS=0
+export PORTLESS_PORT=$(node -e 'const s=require("net").createServer().listen(0,"127.0.0.1",()=>{console.log(s.address().port);s.close()})')
+ISO=(env -u PNPM_HOME -u XDG_CONFIG_HOME -u XDG_CACHE_HOME -u XDG_DATA_HOME -u XDG_STATE_HOME HOME="${RUN:?}/home")
+iso() { "${ISO[@]}" "$@" < /dev/null; }
+files() { (cd "$REPO" && comm -23 <(git ls-files -co --exclude-standard | sort -u) <(git ls-files -d | sort -u)); }
+sums() { files | (cd "$REPO" && tr '\n' '\0' | xargs -0 shasum 2>/dev/null); }
+SUMS=$(sums); files | tar -C "$REPO" -cf - -T - | tar -xf - -C "$RUN/src"
+(cd "$RUN/src" && iso pnpm install --frozen-lockfile && iso pnpm build && iso pnpm pack --pack-destination "$RUN") > "$EVIDENCE/pack.txt" 2>&1; echo "pack exit $?"
 ```
 
-Ready when curl prints `200` and the page title is `Vite + React + TS`.
+Expect `pack exit 0`. If not, stop, read `$EVIDENCE/pack.txt`, clean up and start again. (Seen once: pnpm reported `Broken pipe` for `.pnpmfile.cjs`.) Then install the tarball in a copy of the example and start it. The example's own Vite and TypeScript configs point the import at `src/`, so both are replaced.
+
+```sh
+BIN="$RUN/src/node_modules/.bin" NAME=verify.react-hook-form-mantine
+portless() { iso "$BIN/portless" "$@"; }
+pw() { (cd "$RUN" && iso "$BIN/playwright" cli -s="$(basename "$RUN")" "$@"); }
+app() { cd "$RUN/app" && exec "${ISO[@]}" "$BIN/portless" run --name $NAME --no-worktree node_modules/.bin/vite; }
+(cd "$RUN" && tar -C src --exclude node_modules -cf - example | tar -xf - && mv example app && cd app && rm -r src/App.stories.tsx test vitest.config.ts &&
+  echo 'import react from "@vitejs/plugin-react"; export default { plugins: [react()] };' > vite.config.ts &&
+  echo '{"extends":"./tsconfig.json","compilerOptions":{"paths":{}}}' > tsconfig.verify.json &&
+  iso pnpm pkg set "dependencies.react-hook-form-mantine=file:$(ls "$RUN"/*.tgz)" && iso pnpm install) > "$EVIDENCE/install.txt" 2>&1; echo "install exit $?"
+app > "$EVIDENCE/app.log" 2>&1 < /dev/null & APP=$!
+URL=$(portless get $NAME --no-worktree); echo "$URL"
+curl -s --retry 40 --retry-delay 1 --retry-all-errors -f -o /dev/null -w '%{http_code}\n' "$URL/" && pw open "$URL/" | grep Title
+```
+
+Ready when it prints `install exit 0`, `200` and the title `Vite + React + TS`.
+
+## Doctor
+
+Read-only. Expect the commit you mean to test, then `proxy is ours`, `route is ours`, `build matches the checkout`, `installed files match` and `page uses the package`. A missing line means stop.
+
+```sh
+AT="$RUN/app/node_modules/react-hook-form-mantine" KEYS='{version,type,exports,dependencies,peerDependencies,sideEffects}'
+git -C "$REPO" log -1 --format='%h %s'; git -C "$REPO" status --short; node --version; iso pnpm --version
+portless doctor > "$EVIDENCE/portless.txt" && echo 'proxy is ours'
+[ "$(portless list --json | jq -r '.routes[] | "\(.hostname) \(.pid)"')" = "$NAME.localhost $APP" ] && echo 'route is ours'
+[ -n "$SUMS" ] && [ "$SUMS" = "$(sums)" ] && echo 'build matches the checkout'
+(for d in dist README.md LICENSE; do diff -r "$RUN/src/$d" "$AT/$d" || exit 1; done) &&
+  diff <(jq "$KEYS" "$RUN/src/package.json") <(jq "$KEYS" "$AT/package.json") && echo 'installed files match'
+curl -s "$URL/src/App.tsx" | grep -q '/deps/react-hook-form-mantine.js' && echo 'page uses the package'
+```
 
 ## Drive
 
-1. Submit the empty form. Nine messages appear, among them `Enter your full name` and `You must accept the terms`, and focus moves to `fullName`.
+Run both, in this order. [features/README.md](features/README.md) holds the baseline and proof rules.
 
-```sh
-pw click "getByRole('button', { name: 'Submit' })" > /dev/null
-pw --raw snapshot | grep -E 'paragraph.*(Enter|must|Pick|Use)'
-pw --raw eval "() => document.activeElement.name"
-pw screenshot --full-page --filename="$OUT/empty.png"
-```
+- [features/form.md](features/form.md): validation, every input in the example, submit and reset.
+- [features/binding.md](features/binding.md): `bindFields`, `useFieldController` and the types, with the README's own code.
 
-2. Fill it in and submit. The JSON holds typed values: `"checkbox":true`, `"multiSelect":["react"]`, `"numberInput":18` (a number), `"pinInput":"1234"`, `"select":"vue"` and a `datePicker` ending in `-15`.
+If you changed a component, also use that field by hand and check its value in the submitted JSON.
 
-```sh
-cat > fill.js <<'JS'
-async (page) => {
-  const field = (role, name) => page.getByRole(role, { name });
-  const option = (list, name) => field("listbox", list).getByRole("option", { name });
-  await field("textbox", /Full name/).fill("Ada Example");
-  await field("checkbox", "I accept the terms").check();
-  await field("group", /Frameworks you have used/).getByRole("checkbox", { name: "React" }).check();
-  await page.getByLabel(/Start date/).click();
-  await field("button", /^15 /).click();
-  await field("combobox", /Frameworks your team uses/).click();
-  await option(/Frameworks your team uses/, "React").click();
-  await page.keyboard.press("Escape");
-  await page.getByLabel(/^Password/).fill("example-password");
-  await field("group", "Verification code").getByRole("textbox").first().click();
-  await page.keyboard.type("1234");
-  await field("radiogroup", /Favorite framework/).getByRole("radio", { name: "React" }).check();
-  await field("combobox", /Framework you know best/).click();
-  await option(/Framework you know best/, "Vue").click();
-  await field("button", "Submit").click();
-  return JSON.parse(await page.getByTestId("submitted").textContent());
-}
-JS
-pw --raw run-code --filename=fill.js
-pw screenshot --full-page --filename="$OUT/filled.png"
-```
+## Evidence
 
-Look at both screenshots. If you changed a component, also use that field by hand and check its value in the JSON.
-
-Then try to break it:
-
-3. A cleared number is an error, not `0`. Expect `[1,1,"17"]`: `Enter your age`, then `You must be at least 18`, and typed letters are ignored.
-
-```sh
-pw --raw run-code 'async (page) => {
-  const age = page.getByRole("textbox", { name: "Your age" });
-  const shown = (text) => page.getByText(text).count();
-  await age.fill(""); await page.getByRole("button", { name: "Submit" }).click(); const empty = await shown("Enter your age");
-  await age.fill("17"); const young = await shown("You must be at least 18");
-  await age.pressSequentially("abc"); return [empty, young, await age.inputValue()]; }'
-```
-
-4. Reset. Every field goes back to its default and the submitted values go away: `["", "18", false]`. The console has no errors.
-
-```sh
-pw click "getByRole('button', { name: 'Reset' })" > /dev/null
-pw --raw eval "() => [document.querySelector('[name=fullName]').value, document.querySelector('[name=numberInput]').value, !!document.querySelector('[data-testid=submitted]')]"
-pw console error
-```
+`$EVIDENCE` holds `pack.txt`, `install.txt`, `app.log`, `form.txt`, `binding.txt` and the screenshots `empty.png`, `filled.png` and `binding.png`. Look at the screenshots.
 
 ## Clean up
 
 ```sh
-pw close; kill $VITE; cd - > /dev/null; rm -rf "${OUT:?}"
+pw close; kill $APP; wait $APP; portless list --json | jq -c .routes; portless proxy stop
+curl -s -o /dev/null "$URL/" || echo 'port is free'
+cd "$REPO" && [ "$SUMS" = "$(sums)" ] && echo 'checkout unchanged'
+rm -rf "${RUN:?}"; ls "$EVIDENCE"; echo "evidence kept: $EVIDENCE"
 ```
+
+Expect `[]`, `port is free` and `checkout unchanged`.
 
 ## Report
 
-Give the messages from step 1, the JSON from step 2, both screenshots, and the result of each break attempt. Say which fields you did not touch.
+Give the messages, the submitted JSON, the screenshots and the result of each break attempt. Say which components are not in the example and were not touched, and that nothing was published.
