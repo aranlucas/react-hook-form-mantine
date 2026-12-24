@@ -1,9 +1,10 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { basename, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import type * as PackageEntry from "../../src/index.ts";
 import type { FieldValues } from "react-hook-form";
+import { build } from "vite";
 import { inject, describe, expect, it } from "vitest";
 
 // These tests use the tarball that `pnpm pack` produces, not `src/`, so a broken `exports`,
@@ -11,7 +12,7 @@ import { inject, describe, expect, it } from "vitest";
 const consumerDir = inject("consumerDir");
 
 const consumerSource = `import { useForm } from "react-hook-form";
-import { TextInput, useFieldController } from "react-hook-form-mantine";
+import { bindFields, TextInput, useFieldController } from "react-hook-form-mantine";
 
 export function Example() {
   const { control } = useForm<{ name: string }>({ defaultValues: { name: "Ada" } });
@@ -29,7 +30,55 @@ export function WrongName() {
   // @ts-expect-error "missing" is not a field of the form values.
   return <TextInput control={control} name="missing" />;
 }
+
+export function useBoundFields() {
+  const { control } = useForm<{ address: { city: string } }>();
+  return bindFields(control, { TextInput });
+}
+
+export function Bound() {
+  const Field = useBoundFields();
+  return <Field.TextInput name="address.city" label="City" />;
+}
+
+export function WrongBoundName() {
+  const Field = useBoundFields();
+  // @ts-expect-error "address.town" is not a field of the form values.
+  return <Field.TextInput name="address.town" />;
+}
 `;
+
+// Bundles an app that imports from the installed package. Dependencies stay imports, so the output
+// shows which of them the app would ship.
+async function bundle(name: string, source: string) {
+  const entry = join(consumerDir, `${name}.js`);
+  writeFileSync(entry, source);
+
+  const result = await build({
+    root: consumerDir,
+    configFile: false,
+    logLevel: "silent",
+    build: {
+      write: false,
+      minify: false,
+      lib: { entry, formats: ["es"] },
+      rolldownOptions: { external: /^(?!react-hook-form-mantine)[\w@]/ },
+    },
+  });
+
+  const [output] = [result].flat();
+
+  if (!output || !("output" in output)) {
+    throw new Error("Vite returned no bundle.");
+  }
+
+  const [chunk] = output.output;
+
+  return {
+    imports: chunk.imports,
+    modules: chunk.moduleIds.map((id) => basename(id, ".js")).filter((id) => id !== name),
+  };
+}
 
 describe("packed react-hook-form-mantine", () => {
   it("ships only the built files", () => {
@@ -99,5 +148,50 @@ describe("packed react-hook-form-mantine", () => {
 
     expect(html).toContain('value="Ada"');
     expect(html).toContain("Name");
+  });
+
+  it("server-renders bound inputs through the package entry point", async () => {
+    const { createElement } = await import("react");
+    const { renderToString } = await import("react-dom/server");
+    const { MantineProvider } = await import("@mantine/core");
+    const { useForm } = await import("react-hook-form");
+
+    const entry = import.meta.resolve(
+      "react-hook-form-mantine",
+      pathToFileURL(join(consumerDir, "index.js")).href,
+    );
+
+    const loaded: unknown = await import(/* @vite-ignore */ entry);
+    // SAFETY: the built entry exports what src/index.ts exports. The test below fails if it does not.
+    const { bindFields, TextInput } = loaded as typeof PackageEntry;
+
+    function Form() {
+      const { control } = useForm({ defaultValues: { address: { city: "Lima" } } });
+      const Field = bindFields(control, { TextInput });
+
+      return createElement(Field.TextInput, { name: "address.city", label: "City" });
+    }
+
+    const html = renderToString(
+      createElement(MantineProvider, { env: "test" }, createElement(Form)),
+    );
+
+    expect(html).toContain('value="Lima"');
+    expect(html).toContain('name="address.city"');
+  });
+
+  it("bundles only the inputs an app imports", async () => {
+    const plain = await bundle("plain", 'export { TextInput } from "react-hook-form-mantine";');
+
+    const bound = await bundle(
+      "bound",
+      `import { bindFields, TextInput } from "react-hook-form-mantine";
+export const bind = (control) => bindFields(control, { TextInput });`,
+    );
+
+    expect(plain.modules.toSorted()).toEqual(["TextInput", "useFieldController"]);
+    expect(bound.modules.toSorted()).toEqual(["TextInput", "bindFields", "useFieldController"]);
+    expect(plain.imports).not.toContain("@mantine/dates");
+    expect(bound.imports).not.toContain("@mantine/dates");
   });
 });

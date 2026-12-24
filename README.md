@@ -45,6 +45,50 @@ export function ProfileForm() {
 
 Browse the [component demo](https://aranlucas.github.io/react-hook-form-mantine) for props and interactions, or copy the [full form with Zod validation](example/src/App.tsx). The complete export list is [`src/index.ts`](src/index.ts).
 
+## Stop repeating `control`
+
+`bindFields` takes a form's `control` and the inputs you use, and returns those inputs already bound to the form. Each field then needs only a `name`, which your editor completes from the form's values. A name that isn't in the form is a type error.
+
+```tsx
+import { useForm } from "react-hook-form";
+import { bindFields, NumberInput, TextInput } from "react-hook-form-mantine";
+
+type Profile = { address: { city: string; zip: string }; age: number };
+
+export function ProfileForm() {
+  const { control, handleSubmit } = useForm<Profile>({
+    defaultValues: { address: { city: "", zip: "" }, age: 18 },
+  });
+  const Field = bindFields(control, { NumberInput, TextInput });
+
+  return (
+    <form onSubmit={handleSubmit(console.log)}>
+      <Field.TextInput name="address.city" label="City" />
+      <Field.TextInput name="address.zip" label="ZIP code" />
+      <Field.NumberInput name="age" label="Age" />
+      <button type="submit">Save profile</button>
+    </form>
+  );
+}
+```
+
+The same fields with `name` and `control`, which keeps working and mixes freely with bound inputs:
+
+```tsx
+<TextInput name="address.city" control={control} label="City" />
+<TextInput name="address.zip" control={control} label="ZIP code" />
+<NumberInput name="age" control={control} label="Age" />
+```
+
+- Call `bindFields` in the component that renders the fields. The same `control` and input always give back the same bound input, so typing never remounts it. A child component can take `control` and call `bindFields` again.
+- Pass only the inputs you use: the others, and `@mantine/dates`, stay out of your bundle.
+- `rules.validate` and `defaultValue` get the type of the named field.
+- Resolvers that change the values' type work: names come from what the user types, not from the parsed result.
+- For groups, pass `CheckboxGroup`, `RadioGroup`, `ChipGroup` or `SwitchGroup`, and keep `Checkbox.Item`, `Radio.Item`, `Chip.Item` or `Switch.Item` for the options.
+- Your own inputs work too, if they take `name` and `control` like the one below.
+
+The Storybook story "Recipes/bindFields" runs an order form with a list of items.
+
 ## Bind your own input
 
 `useFieldController` is the hook every wrapper here uses. Call it with `name`, `control` and your props, spread `field` on the input, and read errors from `fieldState`. Your own `onChange`, `onBlur` and `ref` run alongside React Hook Form's, so the form still tracks the field.

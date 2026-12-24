@@ -183,9 +183,13 @@ describe("controller lifecycle contracts", () => {
   });
 
   // ChipGroup renders no element for a ref; TextInput has both ref-merging tests below.
-  // useFieldController is a hook, not a component; the wrappers' ref tests exercise it.
+  // useFieldController and bindFields are not components; the wrappers' ref tests exercise the hook.
   const refTargets = Object.entries(fields).filter(
-    ([key]) => key !== "ChipGroup" && key !== "TextInput" && key !== "useFieldController",
+    ([key]) =>
+      key !== "ChipGroup" &&
+      key !== "TextInput" &&
+      key !== "useFieldController" &&
+      key !== "bindFields",
   );
 
   const requiredProps = {
