@@ -77,6 +77,19 @@ export function ProfileForm() {
 - For groups, pass `CheckboxGroup`, `RadioGroup`, `ChipGroup` or `SwitchGroup`, and keep `Checkbox.Item`, `Radio.Item`, `Chip.Item` or `Switch.Item` for the options.
 - Your own inputs work too, if they take `name` and `control` like the one below.
 
+### Keep typing fast in large forms
+
+`useWatch({ control })` or `watch()` re-renders the component that calls it on every keystroke. Bound inputs skip that render when their props are unchanged. Two things keep it that way:
+
+- Define `rules`, arrays, objects, JSX and handlers outside the component, or memoize them. An inline prop such as `rules={{ required: true }}` or `data={["React", "Vue"]}` is new on every render, so that input redraws each time.
+- Call `useWatch` in a small child component that shows the value, so the form itself does not re-render. This also helps inputs that take `control` directly, which do not skip renders.
+
+```tsx
+function CityPreview({ control }: { control: Control<Profile> }) {
+  return <output>{useWatch({ control, name: "address.city" })}</output>;
+}
+```
+
 ## Bind your own input
 
 `useFieldController` is the hook every wrapper here uses. Call it with `name`, `control` and your props, spread `field` on the input, and read errors from `fieldState`. Your own `onChange`, `onBlur` and `ref` run alongside React Hook Form's, so the form still tracks the field.

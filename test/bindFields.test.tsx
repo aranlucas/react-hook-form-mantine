@@ -1,7 +1,7 @@
 import { createRef, StrictMode } from "react";
 import { MantineProvider } from "@mantine/core";
-import { FormProvider, useForm, useWatch } from "react-hook-form";
-import { bindFields, TextInput } from "@/index";
+import { type FieldValues, FormProvider, useForm, useWatch } from "react-hook-form";
+import { bindFields, TextInput, type TextInputProps } from "@/index";
 import { render, screen, userEvent } from "@test/test-utils";
 
 type Profile = { name: string };
@@ -40,6 +40,38 @@ test("typing keeps the same focused input while the form re-renders", async () =
   expect(screen.getByRole("button", { name: "Save Ada" })).toBeInTheDocument();
   expect(screen.getByRole("textbox", { name: "Name" })).toBe(input);
   expect(input).toHaveFocus();
+});
+
+test("typing in one field does not redraw the others when the form re-renders", async () => {
+  const onRender = vi.fn();
+
+  function TrackedInput<T extends FieldValues>(props: TextInputProps<T>) {
+    onRender(props.name);
+
+    return <TextInput {...props} />;
+  }
+
+  function Page() {
+    const { control } = useForm({ defaultValues: { first: "", last: "" } });
+    const first = useWatch({ control, name: "first" });
+    const Field = bindFields(control, { TrackedInput });
+
+    return (
+      <MantineProvider env="test">
+        <Field.TrackedInput name="first" label="First" />
+        <Field.TrackedInput name="last" label="Last" />
+        <output>{first}</output>
+      </MantineProvider>
+    );
+  }
+
+  render(<Page />);
+  onRender.mockClear();
+
+  await userEvent.type(screen.getByRole("textbox", { name: "First" }), "Ada");
+
+  expect(screen.getByRole("status")).toHaveTextContent("Ada");
+  expect(onRender).not.toHaveBeenCalledWith("last");
 });
 
 test("each form gets its own values, even inside another form's provider", async () => {

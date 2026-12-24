@@ -1,4 +1,4 @@
-import { type ComponentType, type ReactNode } from "react";
+import { type ComponentType, memo, type ReactNode } from "react";
 import {
   type Control,
   type FieldPath,
@@ -68,7 +68,8 @@ function bindField(control: Control, component: FieldComponent): BoundComponent 
   // SAFETY: Bindable only lets components through that take `name` and `control`.
   const Component = component as ComponentType<UseControllerProps>;
 
-  const Bound: BoundComponent = (props) => <Component {...props} control={control} />;
+  // Each input subscribes to its own form state, so a parent render with the same props can skip it.
+  const Bound: BoundComponent = memo((props) => <Component {...props} control={control} />);
 
   Bound.displayName = `Bound(${Component.displayName ?? Component.name})`;
   boundByControl.set(control, bound.set(component, Bound));
