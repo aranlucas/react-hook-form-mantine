@@ -7,3 +7,5 @@ storybook-static/
 package-lock.json
 yarn.lock
 .e2e/
+.env.local
+.env.*.local
