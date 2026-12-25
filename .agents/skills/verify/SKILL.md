@@ -81,7 +81,7 @@ If you changed a component, also use that field by hand and check its value in t
 ## Clean up
 
 ```sh
-browser close; kill $APP $VITE; wait $APP; portless list --json | jq -c .routes; portless proxy stop
+browser close; kill $APP $VITE; wait $APP; portless list --json | jq -c .routes; [ -s "$PORTLESS_STATE_DIR/proxy.pid" ] && portless proxy stop
 [ -n "$VITE" ] && ! kill -0 $VITE 2> /dev/null && ! curl -s -o /dev/null "$URL/" && echo 'server stopped'
 cd "$REPO" && [ "$SUMS" = "$(sums)" ] && echo 'checkout unchanged'
 rm -rf "${RUN:?}"; ls "$EVIDENCE"; echo "evidence kept: $EVIDENCE"
