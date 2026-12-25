@@ -50,7 +50,7 @@ Preconditions: the browser and baseline from [README.md](README.md).
      return JSON.parse(await page.getByTestId("submitted").textContent());'
    ```
 
-3. Change every other input and submit again. Expect `"autocomplete":"Rust"`, `"chip":false`, `"chipGroupSingle":"vue"`, `"chipGroupMultiple":["react","ng"]`, `"colorInput":"#ff0000"`, a `colorPicker` that is not empty, `"fileInput":{}`, `"jsonInput":"{\n  \"a\": 1\n}"`, `"nativeSelect":"Vue"`, `"rangeSlider":[21,80]`, `"rating":3`, `"segmentedControl":"svelte"`, `"slider":41`, `"switch":true`, `"tagsInput":["one","two"]`, `"textarea":"Hello"` and `"resume":"resume.txt"`.
+3. Change every other input and submit again. Expect `"autocomplete":"Rust"`, `"chip":false`, `"chipGroupSingle":"vue"`, `"chipGroupMultiple":["react","ng"]`, `"colorInput":"#ff0000"`, a `colorPicker` that is not empty, `"fileInput":{}`, `"jsonInput":"{\n  \"a\": 1\n}"`, `"nativeSelect":"Vue"`, `"rangeSlider":[21,80]`, `"rating":3`, `"segmentedControl":"svelte"`, `"slider":41`, `"switch":true`, `"tagsInput":["one","two"]`, `"textarea":"Hello"` and `"resume":"resume.txt"`. `shown` lists what looks selected: `I accept the terms`, `React`, `Vue`, `React`, `Angular`, `React`, `3`, `Svelte`, `Subscribe to the newsletter`.
 
    ```sh
    echo hi > "$RUN/resume.txt"; pw click "getByRole('button', { name: 'Your resume' })" > /dev/null; pw upload "$RUN/resume.txt" > /dev/null
@@ -74,7 +74,8 @@ Preconditions: the browser and baseline from [README.md](README.md).
      await field("textbox", "Your comment").fill("Hello");
      await field("button", "Submit").click();
      await page.getByTestId("submitted").getByText("Hello").waitFor();
-     return { ...JSON.parse(await page.getByTestId("submitted").textContent()), resume: await field("button", "Your resume").textContent() };'
+     return { ...JSON.parse(await page.getByTestId("submitted").textContent()), resume: await field("button", "Your resume").textContent(),
+       shown: await page.locator("input:checked").evaluateAll((inputs) => inputs.map((input) => input.labels[0]?.textContent.trim() || input.value)) };'
    pw screenshot --full-page --filename="$EVIDENCE/filled.png" > /dev/null
    ```
 
