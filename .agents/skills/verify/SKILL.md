@@ -30,7 +30,8 @@ Expect `pack exit 0`. If not, stop, read `$EVIDENCE/pack.txt`, clean up and star
 ```sh
 BIN="$RUN/src/node_modules/.bin" NAME=verify.react-hook-form-mantine
 portless() { iso "$BIN/portless" "$@"; }
-pw() { (cd "$RUN" && iso "$BIN/playwright" cli -s="$(basename "$RUN")" "$@"); }
+browser() { (cd "$RUN" && iso "$BIN/playwright" cli -s="$(basename "$RUN")" "$@"); }
+pw() { [ -n "$CHECKED" ] || { echo "STOP: Doctor has not passed" >&2; return 1; }; browser "$@"; }
 app() { cd "$RUN/app" && exec "${ISO[@]}" "$BIN/portless" run --name $NAME --no-worktree node_modules/.bin/vite; }
 (cd "$RUN" && tar -C src --exclude node_modules -cf - example | tar -xf - && mv example app && cd app && rm -r src/App.stories.tsx test vitest.config.ts &&
   echo 'import react from "@vitejs/plugin-react"; export default { plugins: [react()] };' > vite.config.ts &&
@@ -38,24 +39,30 @@ app() { cd "$RUN/app" && exec "${ISO[@]}" "$BIN/portless" run --name $NAME --no-
   iso pnpm pkg set "dependencies.react-hook-form-mantine=file:$(ls "$RUN"/*.tgz)" && iso pnpm install) > "$EVIDENCE/install.txt" 2>&1; echo "install exit $?"
 app > "$EVIDENCE/app.log" 2>&1 < /dev/null & APP=$!
 URL=$(portless get $NAME --no-worktree); echo "$URL"
-curl -s --retry 40 --retry-delay 1 --retry-all-errors -f -o /dev/null -w '%{http_code}\n' "$URL/" && pw open "$URL/" | grep Title
+curl -s --retry 40 --retry-delay 1 --retry-all-errors -f -o /dev/null -w '%{http_code}\n' "$URL/" && browser open "$URL/" | grep Title
+VITE=$(pgrep -P $APP)
 ```
 
 Ready when it prints `install exit 0`, `200` and the title `Vite + React + TS`.
 
 ## Doctor
 
-Read-only. Expect the commit you mean to test, then `proxy is ours`, `route is ours`, `build matches the checkout`, `installed files match` and `page uses the package`. A missing line means stop.
+Read-only. Expect the commit you mean to test, then six `ok` lines: `proxy is ours`, `route is ours`, `build matches the checkout`, `installed files match`, `page uses the package` and `browser shows the page`. Without all six, the browser helper `pw` refuses to run.
 
 ```sh
 AT="$RUN/app/node_modules/react-hook-form-mantine" KEYS='{version,type,exports,dependencies,peerDependencies,sideEffects}'
-git -C "$REPO" log -1 --format='%h %s'; git -C "$REPO" status --short; node --version; iso pnpm --version
-portless doctor > "$EVIDENCE/portless.txt" && echo 'proxy is ours'
-[ "$(portless list --json | jq -r '.routes[] | "\(.hostname) \(.pid)"')" = "$NAME.localhost $APP" ] && echo 'route is ours'
-[ -n "$SUMS" ] && [ "$SUMS" = "$(sums)" ] && echo 'build matches the checkout'
-(for d in dist README.md LICENSE; do diff -r "$RUN/src/$d" "$AT/$d" || exit 1; done) &&
-  diff <(jq "$KEYS" "$RUN/src/package.json") <(jq "$KEYS" "$AT/package.json") && echo 'installed files match'
-curl -s "$URL/src/App.tsx" | grep -q '/deps/react-hook-form-mantine.js' && echo 'page uses the package'
+checks() {
+  git -C "$REPO" log -1 --format='%h %s'; git -C "$REPO" status --short; node --version; iso pnpm --version
+  portless doctor > "$EVIDENCE/portless.txt" && echo 'ok: proxy is ours'
+  [ "$(portless list --json | jq -r '.routes[] | "\(.hostname) \(.pid)"')" = "$NAME.localhost $APP" ] && echo 'ok: route is ours'
+  [ -n "$SUMS" ] && [ "$SUMS" = "$(sums)" ] && echo 'ok: build matches the checkout'
+  (for d in dist README.md LICENSE; do diff -r "$RUN/src/$d" "$AT/$d" || exit 1; done) &&
+    diff <(jq "$KEYS" "$RUN/src/package.json") <(jq "$KEYS" "$AT/package.json") && echo 'ok: installed files match'
+  curl -s "$URL/src/App.tsx" | grep -q '/deps/react-hook-form-mantine.js' && echo 'ok: page uses the package'
+  browser --raw eval "() => document.title + ' ' + location.origin" | grep -qF "Vite + React + TS $URL" && echo 'ok: browser shows the page'
+}
+doctor() { CHECKED=; checks 2>&1 | tee "$EVIDENCE/doctor.txt"; [ "$(grep -c '^ok: ' "$EVIDENCE/doctor.txt")" = 6 ] && CHECKED=$RUN || { echo 'STOP: Doctor failed'; return 1; }; }
+doctor
 ```
 
 ## Drive
@@ -74,13 +81,13 @@ If you changed a component, also use that field by hand and check its value in t
 ## Clean up
 
 ```sh
-pw close; kill $APP; wait $APP; portless list --json | jq -c .routes; portless proxy stop
-curl -s -o /dev/null "$URL/" || echo 'port is free'
+browser close; kill $APP $VITE; wait $APP; portless list --json | jq -c .routes; portless proxy stop
+[ -n "$VITE" ] && ! kill -0 $VITE 2> /dev/null && ! curl -s -o /dev/null "$URL/" && echo 'server stopped'
 cd "$REPO" && [ "$SUMS" = "$(sums)" ] && echo 'checkout unchanged'
 rm -rf "${RUN:?}"; ls "$EVIDENCE"; echo "evidence kept: $EVIDENCE"
 ```
 
-Expect `[]`, `port is free` and `checkout unchanged`.
+Expect `[]`, `server stopped` and `checkout unchanged`. `$VITE` is the server itself: it can outlive portless, so it is stopped by its own ID.
 
 ## Report
 
