@@ -1,0 +1,14 @@
+{
+  "components": {
+    "recipes-usefieldcontroller": {
+      "id": "recipes-usefieldcontroller",
+      "path": "./src/internal/useFieldController.stories.tsx",
+      "name": "CustomInput",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"CustomInput\" component.\nsrc/internal/useFieldController.stories.tsx: (24:0)\n> 24 | const meta = preview.meta({\n     | ^\n\n./src/internal/useFieldController.stories.tsx:\nimport { type ComponentProps } from \"react\";\nimport { type FieldValues, type UseControllerProps } from \"react-hook-form\";\nimport { expect } from \"storybook/test\";\nimport preview from \"../../.storybook/preview\";\nimport { useFieldController } from \"./useFieldController\";\n\ntype CustomInputProps<T extends FieldValues> = UseControllerProps<T> &\n  Omit<ComponentProps<\"input\">, \"name\" | \"defaultValue\"> & { label: string };\n\n/** Any input can be bound with `useFieldController`: spread `field`, show `fieldState`. */\nfunction CustomInput<T extends FieldValues>(props: CustomInputProps<T>) {\n  const { field, fieldState, props: inputProps } = useFieldController(props);\n  const { label, ...rest } = inputProps;\n\n  return (\n    <label>\n      {label}\n      <input {...field} value={field.value ?? \"\"} {...rest} />\n      {fieldState.error ? <span role=\"alert\">{fieldState.error.message}</span> : null}\n    </label>\n  );\n}\n\nconst meta = preview.meta({\n  title: \"Recipes/useFieldController\",\n  component: CustomInput,\n});\n\nexport const CustomInputStory = meta.story({\n  name: \"Custom input\",\n  args: {\n    name: \"test\",\n    label: \"Nickname\",\n    rules: { required: \"Nickname is required\" },\n  },\n  parameters: {\n    form: {\n      defaultValues: {\n        test: \"\",\n      },\n    },\n  },\n});\n\nCustomInputStory.test(\"writes typed text to the form\", async ({ canvas, userEvent }) => {\n  await userEvent.type(canvas.getByRole(\"textbox\", { name: \"Nickname\" }), \"Ada\");\n\n  await expect(canvas.getByRole(\"status\")).toHaveTextContent(\"Unsaved changes\");\n});\n\nCustomInputStory.test(\"shows the validation error on submit\", async ({ canvas, userEvent }) => {\n  await userEvent.click(canvas.getByRole(\"button\", { name: \"Submit\" }));\n\n  await expect(await canvas.findByRole(\"alert\")).toHaveTextContent(\"Nickname is required\");\n});\n"
+      }
+    }
+  }
+}
