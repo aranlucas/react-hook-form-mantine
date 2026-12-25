@@ -1,0 +1,84 @@
+{
+  "components": {
+    "dates-timepicker": {
+      "id": "dates-timepicker",
+      "name": "TimePicker",
+      "path": "./src/TimePicker/TimePicker.stories.tsx",
+      "import": "import { TimePicker } from 'react-hook-form-mantine';",
+      "stories": {
+        "dates-timepicker--primary": {
+          "id": "dates-timepicker--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <TimePicker name=\"test\" label=\"Pick a time\" description=\"Select a time\" />\n);",
+          "template": [
+            "const Primary = () => (\n  <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Pick a time\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"Select a time\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "description"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "dates-timepicker--with-value": {
+          "id": "dates-timepicker--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => <TimePicker name=\"test\" label=\"Time picker\" />;",
+          "template": [
+            "const WithValue = () => <TimePicker",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Time picker\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

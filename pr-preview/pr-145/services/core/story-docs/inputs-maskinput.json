@@ -1,0 +1,119 @@
+{
+  "components": {
+    "inputs-maskinput": {
+      "id": "inputs-maskinput",
+      "name": "MaskInput",
+      "path": "./src/MaskInput/MaskInput.stories.tsx",
+      "import": "import { MaskInput } from 'react-hook-form-mantine';",
+      "stories": {
+        "inputs-maskinput--phone-number": {
+          "id": "inputs-maskinput--phone-number",
+          "name": "Phone Number",
+          "snippet": "const PhoneNumber = () => (\n  <MaskInput\n    name=\"test\"\n    label=\"Phone number\"\n    placeholder=\"(555) 123-4567\"\n    description=\"Enter your phone number\"\n    mask=\"(000) 000-0000\"\n  />\n);",
+          "template": [
+            "const PhoneNumber = () => (\n  <MaskInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Phone number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"(555) 123-4567\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Enter your phone number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mask",
+              "text": "\n    mask=\"(000) 000-0000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "description",
+                "mask"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "inputs-maskinput--credit-card": {
+          "id": "inputs-maskinput--credit-card",
+          "name": "Credit Card",
+          "snippet": "const CreditCard = () => (\n  <MaskInput\n    name=\"test\"\n    label=\"Credit card number\"\n    placeholder=\"1234 5678 9012 3456\"\n    description=\"Enter your credit card number\"\n    mask=\"0000 0000 0000 0000\"\n  />\n);",
+          "template": [
+            "const CreditCard = () => (\n  <MaskInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Credit card number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"1234 5678 9012 3456\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Enter your credit card number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mask",
+              "text": "\n    mask=\"0000 0000 0000 0000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "description",
+                "mask"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
