@@ -14,7 +14,7 @@ Needs Node 26, pnpm 12, `jq`, Chrome and the npm registry. No secrets. Run every
 `ISO` gives a command a temporary home folder, so your own stores, settings, browser sessions and portless routes are neither read nor changed. Do not use `pnpm storybook` here: it loads real settings from Infisical.
 
 ```sh
-REPO=$PWD; RUN=$(mktemp -d) && EVIDENCE=${VERIFY_EVIDENCE:-$(mktemp -d)} && mkdir -p "$EVIDENCE" "$RUN/home" "$RUN/src" && echo "evidence: $EVIDENCE"
+REPO=$PWD; RUN=$(mktemp -d) && : > "$RUN/.verify-run" && EVIDENCE=${VERIFY_EVIDENCE:-$(mktemp -d)} && mkdir -p "$EVIDENCE" "$RUN/home" "$RUN/src" && echo "evidence: $EVIDENCE"
 export PORTLESS_STATE_DIR="$RUN/portless" PORTLESS_HTTPS=0 PORTLESS_SYNC_HOSTS=0
 export PORTLESS_PORT=$(node -e 'const s=require("net").createServer().listen(0,"127.0.0.1",()=>{console.log(s.address().port);s.close()})')
 ISO=(env -u PNPM_HOME -u XDG_CONFIG_HOME -u XDG_CACHE_HOME -u XDG_DATA_HOME -u XDG_STATE_HOME HOME="${RUN:?}/home")
@@ -84,7 +84,7 @@ If you changed a component, also use that field by hand and check its value in t
 browser close; kill $APP $VITE; wait $APP; portless list --json | jq -c .routes; [ -s "$PORTLESS_STATE_DIR/proxy.pid" ] && portless proxy stop
 [ -n "$VITE" ] && ! kill -0 $VITE 2> /dev/null && ! curl -s -o /dev/null "$URL/" && echo 'server stopped'
 cd "$REPO" && [ "$SUMS" = "$(sums)" ] && echo 'checkout unchanged'
-rm -rf "${RUN:?}"; ls "$EVIDENCE"; echo "evidence kept: $EVIDENCE"
+[ -f "${RUN:?}/.verify-run" ] && rm -rf "$RUN"; ls "$EVIDENCE"; echo "evidence kept: $EVIDENCE"
 ```
 
 Expect `[]`, `server stopped` and `checkout unchanged`. `$VITE` is the server itself: it can outlive portless, so it is stopped by its own ID.
