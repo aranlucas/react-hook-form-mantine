@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";function t(e,t){return typeof e==`boolean`?e:t.autoContrast}function n(){return(n=e((()=>{})))()}export{n,t};
