@@ -1,6 +1,6 @@
 import { type ChangeEvent } from "react";
 import { vi } from "vitest";
-import { act, renderWithForm, screen, userEvent } from "@test/test-utils";
+import { act, renderWithForm, screen, userEvent, waitFor } from "@test/test-utils";
 import { Radio } from "@/Radio/Radio";
 
 describe("Radio", () => {
@@ -29,5 +29,20 @@ describe("Radio", () => {
     expect(input).toBeChecked();
     expect(onChange).toHaveBeenCalledTimes(1);
     expect(onChange.mock.calls[0][0].target).toBe(input);
+  });
+
+  it("shows the validation message when a required radio is unchecked", async () => {
+    const { form } = renderWithForm(
+      <Radio name="test" label="Label" rules={{ required: "Pick this option" }} />,
+      { defaultValues: { test: false } },
+    );
+
+    await act(async () => {
+      await form.trigger("test");
+    });
+    await waitFor(() => {
+      expect(screen.getByText("Pick this option")).toBeInTheDocument();
+    });
+    expect(form.getFieldState("test").error?.message).toBe("Pick this option");
   });
 });

@@ -3,25 +3,5 @@
   "$schema": "../node_modules/oxlint/configuration_schema.json",
   "env": {
     "node": true
-  },
-  "ignorePatterns": [
-    "**/node_modules/**",
-    "**/dist/**",
-    "**/build/**",
-    "**/coverage/**",
-    "**/.next/**",
-    "**/.expo/**",
-    "**/.vercel/**",
-    "**/.agent/**",
-    "**/.agents/**",
-    "**/.claude/**",
-    "**/.codex/**",
-    "**/.continue/**",
-    "**/.cursor/**",
-    "**/.gemini/**",
-    "**/.opencode/**",
-    "**/.pi/**",
-    "**/.roo/**",
-    "**/.windsurf/**"
-  ]
+  }
 }

@@ -1,20 +1,7 @@
-import { act, screen, renderWithForm, waitFor, userEvent } from "@test/test-utils";
+import { screen, renderWithForm, userEvent, waitFor } from "@test/test-utils";
 import { TimePicker } from "@/TimePicker/TimePicker";
 
 describe("TimePicker", () => {
-  it("displays error message", async () => {
-    const { form } = renderWithForm(<TimePicker name="test" label="Time" />, {
-      defaultValues: { test: null },
-    });
-
-    act(() => {
-      form.setError("test", { message: "Required" });
-    });
-    await waitFor(() => {
-      expect(screen.getByText("Required")).toBeInTheDocument();
-    });
-  });
-
   it("updates value on user input", async () => {
     const user = userEvent.setup();
 

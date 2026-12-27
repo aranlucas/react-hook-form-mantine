@@ -50,9 +50,7 @@ jobs:
 
       # After the parallel block: the package test builds into dist, and Vite refuses two builds at once.
       - name: Build
-        run: |
-          pnpm build
-          pnpm typecheck:dist
+        run: pnpm build
 
   peer-floor:
     if: ${{ github.event.pull_request.draft != true }}

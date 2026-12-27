@@ -14,11 +14,6 @@ updates:
     directory: /
     patterns: ["*"]
     multi-ecosystem-group: weekly-dependencies
-    schedule:
-      interval: weekly
-      day: thursday
-      time: "06:00"
-      timezone: America/Los_Angeles
     # Let new releases age before proposing them. GitHub Actions supports only default-days.
     cooldown:
       default-days: 3
@@ -26,11 +21,6 @@ updates:
     directory: /
     patterns: ["*"]
     multi-ecosystem-group: weekly-dependencies
-    schedule:
-      interval: weekly
-      day: thursday
-      time: "06:00"
-      timezone: America/Los_Angeles
     # Let new releases age before proposing them; pnpm's minimumReleaseAge rejects anything
     # published less than a day ago.
     cooldown:

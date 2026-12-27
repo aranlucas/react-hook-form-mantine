@@ -1,7 +1,29 @@
 import { type ComponentType, type Ref, type FocusEvent, type ReactElement, createRef } from "react";
 import { vi } from "vitest";
 import * as fields from "@/index";
-import { Checkbox, CheckboxGroup, DateInput, Select, Slider, TextInput } from "@/index";
+import {
+  Checkbox,
+  CheckboxGroup,
+  ColorInput,
+  DateInput,
+  DatePickerInput,
+  DateTimePicker,
+  JsonInput,
+  MaskInput,
+  MonthPickerInput,
+  PasswordInput,
+  Select,
+  Slider,
+  Switch,
+  SwitchGroup,
+  TagsInput,
+  Textarea,
+  TextInput,
+  TimeInput,
+  TimePicker,
+  TreeSelect,
+  YearPickerInput,
+} from "@/index";
 import { act, fireEvent, renderWithForm, screen, userEvent, waitFor } from "@test/test-utils";
 
 type TestValues = { test: string | string[] | number | boolean | null };
@@ -260,4 +282,204 @@ describe("controller lifecycle contracts", () => {
     expect(form.getValues("test")).toBe("a");
     expect(onChange).toHaveBeenCalledWith("a", expect.objectContaining({ value: "a", label: "A" }));
   });
+});
+
+// Each wrapper passes the form's error to its Mantine input, which renders it as text.
+type ErrorCase = {
+  name: string;
+  label: string;
+  message?: string;
+  initial: TestValues["test"];
+  element: ReactElement;
+};
+
+const errorCases: ErrorCase[] = [
+  {
+    name: "ColorInput",
+    label: "Color",
+    initial: "",
+    element: <ColorInput name="test" label="Color" />,
+  },
+  {
+    name: "DateInput",
+    label: "Date",
+    initial: null,
+    element: <DateInput name="test" label="Date" />,
+  },
+  {
+    name: "DatePickerInput",
+    label: "Date",
+    initial: null,
+    element: <DatePickerInput name="test" label="Date" />,
+  },
+  {
+    name: "DateTimePicker",
+    label: "DateTime",
+    initial: null,
+    element: <DateTimePicker name="test" label="DateTime" />,
+  },
+  {
+    name: "JsonInput",
+    label: "JSON",
+    message: "Invalid",
+    initial: "",
+    element: <JsonInput name="test" label="JSON" />,
+  },
+  {
+    name: "MaskInput",
+    label: "Phone",
+    initial: "",
+    element: <MaskInput name="test" label="Phone" mask="***-***-****" />,
+  },
+  {
+    name: "MonthPickerInput",
+    label: "Month",
+    initial: null,
+    element: <MonthPickerInput name="test" label="Month" />,
+  },
+  {
+    name: "Switch",
+    label: "Enable",
+    initial: false,
+    element: <Switch name="test" label="Enable" />,
+  },
+  {
+    name: "SwitchGroup",
+    label: "Options",
+    initial: [],
+    element: (
+      <SwitchGroup name="test" label="Options">
+        {null}
+      </SwitchGroup>
+    ),
+  },
+  {
+    name: "TagsInput",
+    label: "Tags",
+    initial: [],
+    element: <TagsInput name="test" label="Tags" data={[]} />,
+  },
+  {
+    name: "TimeInput",
+    label: "Time",
+    initial: "",
+    element: <TimeInput name="test" label="Time" />,
+  },
+  {
+    name: "TimePicker",
+    label: "Time",
+    initial: null,
+    element: <TimePicker name="test" label="Time" />,
+  },
+  {
+    name: "TreeSelect",
+    label: "Category",
+    initial: "",
+    element: <TreeSelect name="test" label="Category" data={[]} />,
+  },
+  {
+    name: "YearPickerInput",
+    label: "Year",
+    initial: null,
+    element: <YearPickerInput name="test" label="Year" />,
+  },
+];
+
+describe("form errors", () => {
+  it.each(errorCases)(
+    "$name displays the form error under its label",
+    async ({ label, message = "Required", initial, element }) => {
+      const { form } = renderWithForm(element, { defaultValues: { test: initial } });
+
+      expect(screen.getByText(label)).toBeInTheDocument();
+
+      act(() => {
+        form.setError("test", { message });
+      });
+      await waitFor(() => {
+        expect(screen.getByText(message)).toBeInTheDocument();
+      });
+    },
+  );
+});
+
+type TypingCase = { name: string; element: ReactElement; input: () => HTMLElement };
+
+const typingCases: TypingCase[] = [
+  {
+    name: "ColorInput",
+    element: <ColorInput name="test" label="Label" />,
+    input: () => screen.getByRole("textbox"),
+  },
+  {
+    name: "JsonInput",
+    element: <JsonInput name="test" label="Label" />,
+    input: () => screen.getByRole("textbox"),
+  },
+  {
+    name: "PasswordInput",
+    element: <PasswordInput name="test" label="Label" />,
+    input: () => screen.getByLabelText("Label"),
+  },
+  {
+    name: "Textarea",
+    element: <Textarea name="test" label="Label" />,
+    input: () => screen.getByRole("textbox"),
+  },
+];
+
+describe("typed text", () => {
+  it.each(typingCases)("$name writes typed text to the form value", async ({ element, input }) => {
+    const user = userEvent.setup();
+    const { form } = renderWithForm(element, { defaultValues: { test: "" } });
+
+    await user.type(input(), "Hello");
+    expect(form.getValues("test")).toBe("Hello");
+  });
+});
+
+type PickerCase = { name: string; element: ReactElement; cell: string; expected: string };
+
+const pickerCases: PickerCase[] = [
+  {
+    name: "DatePickerInput",
+    element: <DatePickerInput name="test" label="Label" defaultDate="2024-01-01" />,
+    cell: "15",
+    expected: "2024-01-15",
+  },
+  {
+    name: "DateTimePicker",
+    element: (
+      <DateTimePicker name="test" label="Label" defaultDate="2024-01-01" defaultTimeValue="00:00" />
+    ),
+    cell: "15",
+    expected: "2024-01-15 00:00:00",
+  },
+  {
+    name: "MonthPickerInput",
+    element: <MonthPickerInput name="test" label="Label" defaultDate="2024-01-01" />,
+    cell: "Jul",
+    expected: "2024-07-01",
+  },
+  {
+    name: "YearPickerInput",
+    element: <YearPickerInput name="test" label="Label" defaultDate="2024-01-01" />,
+    cell: "2026",
+    expected: "2026-01-01",
+  },
+];
+
+describe("popover pickers", () => {
+  it.each(pickerCases)(
+    "$name stores the clicked cell in the form",
+    async ({ element, cell, expected }) => {
+      const user = userEvent.setup();
+      const { form } = renderWithForm(element, { defaultValues: { test: null } });
+
+      await user.click(screen.getByLabelText("Label"));
+      await waitFor(() => expect(screen.getByText(cell)).toBeInTheDocument());
+      await user.click(screen.getByText(cell));
+      expect(form.getValues("test")).toBe(expected);
+    },
+  );
 });

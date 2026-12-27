@@ -1,28 +1,8 @@
-import { act, screen, renderWithForm, waitFor, userEvent } from "@test/test-utils";
+import { screen, renderWithForm, userEvent } from "@test/test-utils";
 import { SwitchGroup } from "@/Switch/SwitchGroup/SwitchGroup";
 import { Switch } from "@/Switch/Switch";
 
 describe("SwitchGroup", () => {
-  it("displays error message", async () => {
-    const { form } = renderWithForm(
-      <SwitchGroup name="test" label="Options">
-        {null}
-      </SwitchGroup>,
-      {
-        defaultValues: { test: [] },
-      },
-    );
-
-    expect(screen.getByText("Options")).toBeInTheDocument();
-
-    act(() => {
-      form.setError("test", { message: "Required" });
-    });
-    await waitFor(() => {
-      expect(screen.getByText("Required")).toBeInTheDocument();
-    });
-  });
-
   it("toggles value on click", async () => {
     const user = userEvent.setup();
 

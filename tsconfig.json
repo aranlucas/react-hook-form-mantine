@@ -1,22 +1,15 @@
 {
   "compilerOptions": {
     "ignoreDeprecations": "6.0",
-    "declaration": false,
     "target": "es2022",
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
     "skipLibCheck": true,
-    "esModuleInterop": true,
-    "allowSyntheticDefaultImports": true,
     "strict": true,
-    "forceConsistentCasingInFileNames": true,
     "module": "esnext",
     "moduleResolution": "bundler",
-    "resolveJsonModule": true,
     "isolatedModules": true,
     "jsx": "react-jsx",
-    "jsxFactory": "",
-    "jsxFragmentFactory": "",
     "types": ["vitest/globals", "@testing-library/jest-dom/vitest"],
     "noEmit": true,
     "allowImportingTsExtensions": true,
@@ -25,6 +18,5 @@
       "@test/*": ["./test/*"]
     }
   },
-  "include": ["src", ".storybook", "*.ts", "test", "e2e"],
-  "exclude": ["dist", "storybook-static", "example", "node_modules"]
+  "include": ["src", ".storybook", "*.ts", "test", "e2e"]
 }

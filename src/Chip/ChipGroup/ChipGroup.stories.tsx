@@ -5,9 +5,6 @@ import { Chip } from "../Chip";
 const meta = preview.meta({
   title: "Toggles/ChipGroup",
   component: ChipGroup,
-});
-
-export const Single = meta.story({
   render: (args) => (
     <ChipGroup {...args}>
       <Chip.Item value="react">React</Chip.Item>
@@ -16,6 +13,9 @@ export const Single = meta.story({
       <Chip.Item value="vue">Vue</Chip.Item>
     </ChipGroup>
   ),
+});
+
+export const Single = meta.story({
   args: {
     name: "test",
     multiple: false,
@@ -30,14 +30,6 @@ export const Single = meta.story({
 });
 
 export const Multiple = meta.story({
-  render: (args) => (
-    <ChipGroup {...args}>
-      <Chip.Item value="react">React</Chip.Item>
-      <Chip.Item value="ng">Angular</Chip.Item>
-      <Chip.Item value="svelte">Svelte</Chip.Item>
-      <Chip.Item value="vue">Vue</Chip.Item>
-    </ChipGroup>
-  ),
   args: {
     name: "test",
     multiple: true,

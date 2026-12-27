@@ -1,54 +1,29 @@
-import { useState } from "react";
-import { MantineProvider } from "@mantine/core";
-import { useForm } from "react-hook-form";
 import { vi } from "vitest";
 import { ColorPicker } from "@/index";
-import { act, render, screen, userEvent } from "@test/test-utils";
+import { act, renderSavingForm, screen, userEvent } from "@test/test-utils";
 
 it("skips disabled color controls during submission and restores the reset color", async () => {
   const user = userEvent.setup();
   const save = Promise.withResolvers<void>();
   const onChange = vi.fn();
 
-  function ColorForm() {
-    const [saving, setSaving] = useState(false);
-
-    const { control, handleSubmit, reset } = useForm({
-      defaultValues: { color: "#ff0000" },
-      disabled: saving,
-    });
-
-    const submit = handleSubmit(async () => {
-      setSaving(true);
-      await save.promise;
-      setSaving(false);
-    });
-
-    return (
-      <form
-        aria-label="Palette"
-        onSubmit={(event) => {
-          submit(event).catch(() => {});
-        }}
-      >
-        <button type="submit">Save</button>
-        <ColorPicker
-          name="color"
-          control={control}
-          disabled={false}
-          hueLabel="Hue"
-          saturationLabel="Saturation"
-          swatches={["#00ff00"]}
-          onChange={onChange}
-        />
-        <button type="button" onClick={() => reset({ color: "#0000ff" })}>
-          Reset
-        </button>
-      </form>
-    );
-  }
-
-  render(<ColorForm />, { wrapper: MantineProvider });
+  renderSavingForm({
+    save: save.promise,
+    defaultValues: { color: "#ff0000" },
+    resetValues: { color: "#0000ff" },
+    saveFirst: true,
+    renderFields: (control) => (
+      <ColorPicker
+        name="color"
+        control={control}
+        disabled={false}
+        hueLabel="Hue"
+        saturationLabel="Saturation"
+        swatches={["#00ff00"]}
+        onChange={onChange}
+      />
+    ),
+  });
   const form = screen.getByRole<HTMLFormElement>("form", { name: "Palette" });
 
   await user.click(screen.getByRole("button", { name: "Save" }));

@@ -266,9 +266,8 @@ export function Welcome() {
             ))}
           </SimpleGrid>
           <Text size="sm" c="dimmed" mt="md">
-            Using a coding agent? The dev server serves an MCP endpoint at{" "}
-            <Code>http://localhost:6006/mcp</Code> with the component manifest and every story — see
-            the{" "}
+            Using a coding agent? The dev server serves an MCP endpoint at <Code>/mcp</Code> on the
+            URL Portless prints, with the component manifest and every story — see the{" "}
             <Anchor
               href="https://storybook.js.org/docs/ai/mcp/overview"
               target="_blank"

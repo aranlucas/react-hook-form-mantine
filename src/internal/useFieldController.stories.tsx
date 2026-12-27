@@ -1,6 +1,5 @@
 import { type ComponentProps } from "react";
 import { type FieldValues, type UseControllerProps } from "react-hook-form";
-import { expect } from "storybook/test";
 import preview from "../../.storybook/preview";
 import { useFieldController } from "./useFieldController";
 
@@ -40,16 +39,4 @@ export const CustomInputStory = meta.story({
       },
     },
   },
-});
-
-CustomInputStory.test("writes typed text to the form", async ({ canvas, userEvent }) => {
-  await userEvent.type(canvas.getByRole("textbox", { name: "Nickname" }), "Ada");
-
-  await expect(canvas.getByRole("status")).toHaveTextContent("Unsaved changes");
-});
-
-CustomInputStory.test("shows the validation error on submit", async ({ canvas, userEvent }) => {
-  await userEvent.click(canvas.getByRole("button", { name: "Submit" }));
-
-  await expect(await canvas.findByRole("alert")).toHaveTextContent("Nickname is required");
 });

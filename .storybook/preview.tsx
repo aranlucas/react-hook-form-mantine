@@ -15,7 +15,6 @@ import { definePreview } from "@storybook/react-vite";
 import { fn } from "storybook/test";
 import { z } from "zod";
 import { DocsPage } from "./DocsPage";
-import { type Resolver } from "react-hook-form";
 import { StoryForm, type StoryFormParameters } from "./StoryForm";
 import { lightTheme } from "./theme";
 
@@ -45,7 +44,7 @@ const controllerProp = (description: string, summary: string) => ({
   table: { category: "react-hook-form", type: { summary } },
 });
 
-type FormParameters = { form?: StoryFormParameters | false; resolver?: Resolver };
+type FormParameters = { form?: StoryFormParameters | false };
 
 type ToolbarGlobals = { primaryColor: MantineColor; radius: string; colorScheme: "light" | "dark" };
 
@@ -115,7 +114,6 @@ const preview = definePreview({
             ...(name && { [name]: args[name] }),
             ...parameters.form?.defaultValues,
           }}
-          resolver={parameters.resolver}
         >
           <Story />
         </StoryForm>

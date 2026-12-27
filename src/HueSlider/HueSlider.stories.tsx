@@ -1,5 +1,4 @@
 import preview from "../../.storybook/preview";
-import { Stack } from "@mantine/core";
 import { HueSlider } from "./HueSlider";
 
 const meta = preview.meta({
@@ -8,11 +7,6 @@ const meta = preview.meta({
   args: {
     "aria-label": "Hue",
   },
-  render: (args) => (
-    <Stack>
-      <HueSlider {...args} />
-    </Stack>
-  ),
 });
 
 export const Primary = meta.story({
