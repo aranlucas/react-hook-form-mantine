@@ -4,14 +4,14 @@
       "id": "color-hueslider",
       "name": "HueSlider",
       "path": "./src/HueSlider/HueSlider.stories.tsx",
-      "import": "import { HueSlider } from 'react-hook-form-mantine';\nimport { Stack } from '@mantine/core';",
+      "import": "import { HueSlider } from 'react-hook-form-mantine';",
       "stories": {
         "color-hueslider--primary": {
           "id": "color-hueslider--primary",
           "name": "Primary",
-          "snippet": "const Primary = () => <Stack>\n  <HueSlider aria-label=\"Hue\" name=\"test\" />\n</Stack>;",
+          "snippet": "const Primary = () => <HueSlider aria-label=\"Hue\" name=\"test\" />;",
           "template": [
-            "const Primary = () => <Stack>\n  <HueSlider",
+            "const Primary = () => <HueSlider",
             {
               "kind": "attr",
               "arg": "aria-label",
@@ -35,7 +35,7 @@
               "text": "",
               "space": " "
             },
-            " />\n</Stack>;"
+            " />;"
           ]
         }
       }

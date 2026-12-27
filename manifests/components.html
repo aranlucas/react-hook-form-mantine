@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">2/46 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">40/46 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/46 without API description</a><span class="filter-pill ok" aria-disabled="true">88 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">2/46 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">40/46 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/46 without API description</a><span class="filter-pill ok" aria-disabled="true">86 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -3308,14 +3308,13 @@ withPicker?: boolean = true</code></pre>
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>No component file found for the &quot;CustomInput&quot; component.
-src/internal/useFieldController.stories.tsx: (24:0)
-&gt; 24 | const meta = preview.meta({
+src/internal/useFieldController.stories.tsx: (23:0)
+&gt; 23 | const meta = preview.meta({
      | ^
 
 ./src/internal/useFieldController.stories.tsx:
 import { type ComponentProps } from &quot;react&quot;;
 import { type FieldValues, type UseControllerProps } from &quot;react-hook-form&quot;;
-import { expect } from &quot;storybook/test&quot;;
 import preview from &quot;../../.storybook/preview&quot;;
 import { useFieldController } from &quot;./useFieldController&quot;;
 
@@ -3355,18 +3354,6 @@ export const CustomInputStory = meta.story({
       },
     },
   },
-});
-
-CustomInputStory.test(&quot;writes typed text to the form&quot;, async ({ canvas, userEvent }) =&gt; {
-  await userEvent.type(canvas.getByRole(&quot;textbox&quot;, { name: &quot;Nickname&quot; }), &quot;Ada&quot;);
-
-  await expect(canvas.getByRole(&quot;status&quot;)).toHaveTextContent(&quot;Unsaved changes&quot;);
-});
-
-CustomInputStory.test(&quot;shows the validation error on submit&quot;, async ({ canvas, userEvent }) =&gt; {
-  await userEvent.click(canvas.getByRole(&quot;button&quot;, { name: &quot;Submit&quot; }));
-
-  await expect(await canvas.findByRole(&quot;alert&quot;)).toHaveTextContent(&quot;Nickname is required&quot;);
 });
 </code></pre></div>
     </div>
@@ -6961,8 +6948,7 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { HueSlider } from 'react-hook-form-mantine';
-import { Stack } from '@mantine/core';</code></pre>
+                <pre><code>import { HueSlider } from 'react-hook-form-mantine';</code></pre>
               </div>
           
           
@@ -6973,9 +6959,7 @@ import { Stack } from '@mantine/core';</code></pre>
               </div>
               
               
-              <pre><code>const Primary = () =&gt; &lt;Stack&gt;
-  &lt;HueSlider aria-label=&quot;Hue&quot; name=&quot;test&quot; /&gt;
-&lt;/Stack&gt;;</code></pre>
+              <pre><code>const Primary = () =&gt; &lt;HueSlider aria-label=&quot;Hue&quot; name=&quot;test&quot; /&gt;;</code></pre>
               
             </div>
         </div>
@@ -11531,7 +11515,6 @@ wrapperProps?: WrapperProps</code></pre>
     placeholder=&quot;Password&quot;
     label=&quot;Password&quot;
     description=&quot;Password must include at least one letter, number and special character&quot;
-    visible={false}
   /&gt;
 );</code></pre>
               
@@ -12584,7 +12567,7 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
       <div class="badges">
         <label for="c-32-toggles-rating-props" class="badge ok as-toggle">34 prop types</label>
         <label for="c-32-toggles-rating-info" class="badge info as-toggle">1 info</label>
-        <label for="c-32-toggles-rating-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-32-toggles-rating-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -12780,16 +12763,6 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
               <pre><code>const Primary = () =&gt; &lt;Rating name=&quot;test&quot; /&gt;;</code></pre>
               
             </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Five Stars</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const FiveStars = () =&gt; &lt;Rating name=&quot;test&quot; count={5} /&gt;;</code></pre>
-              
-            </div>
         </div>
     
     
@@ -12810,7 +12783,7 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SegmentedControl</h2>
       <div class="badges">
-        <label for="c-33-toggles-segmentedcontrol-props" class="badge ok as-toggle">35 prop types</label>
+        <label for="c-33-toggles-segmentedcontrol-props" class="badge ok as-toggle">34 prop types</label>
         <label for="c-33-toggles-segmentedcontrol-info" class="badge info as-toggle">1 info</label>
         <label for="c-33-toggles-segmentedcontrol-stories" class="badge ok as-toggle">2 stories</label>
         
@@ -12846,7 +12819,7 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">35 prop types</span>
+              <span class="badge ok">34 prop types</span>
             </div>
             <pre><code>Component: src/SegmentedControl/SegmentedControl.tsx::SegmentedControl</code></pre>
             <pre><code>Props:</code></pre>
@@ -12891,9 +12864,6 @@ darkHidden?: boolean
  */
 data: SegmentedControlData&lt;string&gt;
 
-/**
- * Uncontrolled component default value
- */
 defaultValue?: any
 
 /**
@@ -12975,11 +12945,6 @@ transitionDuration?: number = 200
 transitionTimingFunction?: string = ease
 
 unstyled?: boolean
-
-/**
- * Controlled component value
- */
-value?: string
 
 variant?: string
 
@@ -13570,16 +13535,16 @@ wrapperProps?: WrapperProps</code></pre>
               
               <pre><code>const Primary = () =&gt; (
   &lt;Select
-    name=&quot;test&quot;
-    label=&quot;Your favorite framework/library&quot;
-    placeholder=&quot;Pick one&quot;
-    description=&quot;Select one option&quot;
     data={[
       { label: &quot;React&quot;, value: &quot;react&quot; },
       { label: &quot;Angular&quot;, value: &quot;ng&quot; },
       { label: &quot;Vue&quot;, value: &quot;vue&quot; },
       { label: &quot;Svelte&quot;, value: &quot;svelte&quot; },
     ]}
+    name=&quot;test&quot;
+    label=&quot;Your favorite framework/library&quot;
+    placeholder=&quot;Pick one&quot;
+    description=&quot;Select one option&quot;
   /&gt;
 );</code></pre>
               
@@ -13593,15 +13558,15 @@ wrapperProps?: WrapperProps</code></pre>
               
               <pre><code>const WithValidation = () =&gt; (
   &lt;Select
-    name=&quot;test&quot;
-    label=&quot;Required selection&quot;
-    placeholder=&quot;Pick one&quot;
     data={[
       { label: &quot;React&quot;, value: &quot;react&quot; },
       { label: &quot;Angular&quot;, value: &quot;ng&quot; },
       { label: &quot;Vue&quot;, value: &quot;vue&quot; },
       { label: &quot;Svelte&quot;, value: &quot;svelte&quot; },
     ]}
+    name=&quot;test&quot;
+    label=&quot;Required selection&quot;
+    placeholder=&quot;Pick one&quot;
     rules={{
       required: {
         value: true,
@@ -13621,17 +13586,17 @@ wrapperProps?: WrapperProps</code></pre>
               
               <pre><code>const Searchable = () =&gt; (
   &lt;Select
-    name=&quot;test&quot;
-    label=&quot;Searchable select&quot;
-    placeholder=&quot;Search...&quot;
-    searchable
-    nothingFoundMessage=&quot;No options found&quot;
     data={[
       { label: &quot;React&quot;, value: &quot;react&quot; },
       { label: &quot;Angular&quot;, value: &quot;ng&quot; },
       { label: &quot;Vue&quot;, value: &quot;vue&quot; },
       { label: &quot;Svelte&quot;, value: &quot;svelte&quot; },
     ]}
+    name=&quot;test&quot;
+    label=&quot;Searchable select&quot;
+    placeholder=&quot;Search...&quot;
+    searchable
+    nothingFoundMessage=&quot;No options found&quot;
   /&gt;
 );</code></pre>
               
@@ -13658,7 +13623,7 @@ wrapperProps?: WrapperProps</code></pre>
       <div class="badges">
         <label for="c-35-sliders-slider-props" class="badge ok as-toggle">49 prop types</label>
         <label for="c-35-sliders-slider-info" class="badge info as-toggle">1 info</label>
-        <label for="c-35-sliders-slider-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-35-sliders-slider-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -13937,28 +13902,6 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
       { value: 20, label: &quot;20%&quot; },
       { value: 50, label: &quot;50%&quot; },
       { value: 80, label: &quot;80%&quot; },
-    ]}
-  /&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">With Marks</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const WithMarks = () =&gt; (
-  &lt;Slider
-    thumbLabel=&quot;Volume&quot;
-    name=&quot;test&quot;
-    marks={[
-      { value: 0, label: &quot;0&quot; },
-      { value: 25, label: &quot;25&quot; },
-      { value: 50, label: &quot;50&quot; },
-      { value: 75, label: &quot;75&quot; },
-      { value: 100, label: &quot;100&quot; },
     ]}
   /&gt;
 );</code></pre>
@@ -17946,14 +17889,13 @@ yearsListFormat?: DateLabelFormat | undefined = &quot;YYYY&quot;</code></pre>
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>No component file found for the &quot;CustomInput&quot; component.
-src/internal/useFieldController.stories.tsx: (24:0)
-&gt; 24 | const meta = preview.meta({
+src/internal/useFieldController.stories.tsx: (23:0)
+&gt; 23 | const meta = preview.meta({
      | ^
 
 ./src/internal/useFieldController.stories.tsx:
 import { type ComponentProps } from &quot;react&quot;;
 import { type FieldValues, type UseControllerProps } from &quot;react-hook-form&quot;;
-import { expect } from &quot;storybook/test&quot;;
 import preview from &quot;../../.storybook/preview&quot;;
 import { useFieldController } from &quot;./useFieldController&quot;;
 
@@ -17993,18 +17935,6 @@ export const CustomInputStory = meta.story({
       },
     },
   },
-});
-
-CustomInputStory.test(&quot;writes typed text to the form&quot;, async ({ canvas, userEvent }) =&gt; {
-  await userEvent.type(canvas.getByRole(&quot;textbox&quot;, { name: &quot;Nickname&quot; }), &quot;Ada&quot;);
-
-  await expect(canvas.getByRole(&quot;status&quot;)).toHaveTextContent(&quot;Unsaved changes&quot;);
-});
-
-CustomInputStory.test(&quot;shows the validation error on submit&quot;, async ({ canvas, userEvent }) =&gt; {
-  await userEvent.click(canvas.getByRole(&quot;button&quot;, { name: &quot;Submit&quot; }));
-
-  await expect(await canvas.findByRole(&quot;alert&quot;)).toHaveTextContent(&quot;Nickname is required&quot;);
 });
 </code></pre></div>
     </div>

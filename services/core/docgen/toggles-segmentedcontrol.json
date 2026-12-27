@@ -77,9 +77,9 @@
             "required": false,
             "type": {
               "name": "any",
-              "declared": "PathValueImpl<T, Path<T>> & string"
+              "declared": "PathValueImpl<T, Path<T>>"
             },
-            "description": "Uncontrolled component default value",
+            "description": "",
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
@@ -89,10 +89,6 @@
               {
                 "name": "TypeLiteral",
                 "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
-              },
-              {
-                "name": "SegmentedControlProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
               }
             ]
           },
@@ -157,6 +153,177 @@
               }
             ]
           },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class added to the root element, if applicable",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "MantineStyleProp"
+            },
+            "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__vars": {
+            "name": "__vars",
+            "required": false,
+            "type": {
+              "name": "CssVarsProp | undefined"
+            },
+            "description": "CSS variables defined on root component element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "__size": {
+            "name": "__size",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "`size` property passed down the HTML element",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "hiddenFrom": {
+            "name": "hiddenFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint above which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "visibleFrom": {
+            "name": "visibleFrom",
+            "required": false,
+            "type": {
+              "name": "MantineBreakpoint | undefined"
+            },
+            "description": "Breakpoint below which the component is hidden with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "lightHidden": {
+            "name": "lightHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "darkHidden": {
+            "name": "darkHidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
+          "mod": {
+            "name": "mod",
+            "required": false,
+            "type": {
+              "name": "BoxMod | undefined"
+            },
+            "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+            "defaultValue": null,
+            "parent": {
+              "name": "BoxProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BoxProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
+              }
+            ]
+          },
           "data": {
             "name": "data",
             "required": true,
@@ -164,25 +331,6 @@
               "name": "SegmentedControlData<string>"
             },
             "description": "Data based on which controls are rendered",
-            "defaultValue": null,
-            "parent": {
-              "name": "SegmentedControlProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "SegmentedControlProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/SegmentedControl/SegmentedControl.d.ts"
-              }
-            ]
-          },
-          "value": {
-            "name": "value",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "Controlled component value",
             "defaultValue": null,
             "parent": {
               "name": "SegmentedControlProps",
@@ -427,177 +575,6 @@
               }
             ]
           },
-          "className": {
-            "name": "className",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "Class added to the root element, if applicable",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-              }
-            ]
-          },
-          "style": {
-            "name": "style",
-            "required": false,
-            "type": {
-              "name": "MantineStyleProp"
-            },
-            "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-              }
-            ]
-          },
-          "__vars": {
-            "name": "__vars",
-            "required": false,
-            "type": {
-              "name": "CssVarsProp | undefined"
-            },
-            "description": "CSS variables defined on root component element",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-              }
-            ]
-          },
-          "__size": {
-            "name": "__size",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "`size` property passed down the HTML element",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-              }
-            ]
-          },
-          "hiddenFrom": {
-            "name": "hiddenFrom",
-            "required": false,
-            "type": {
-              "name": "MantineBreakpoint | undefined"
-            },
-            "description": "Breakpoint above which the component is hidden with `display: none`",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-              }
-            ]
-          },
-          "visibleFrom": {
-            "name": "visibleFrom",
-            "required": false,
-            "type": {
-              "name": "MantineBreakpoint | undefined"
-            },
-            "description": "Breakpoint below which the component is hidden with `display: none`",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-              }
-            ]
-          },
-          "lightHidden": {
-            "name": "lightHidden",
-            "required": false,
-            "type": {
-              "name": "boolean"
-            },
-            "description": "Determines whether component should be hidden in light color scheme with `display: none`",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-              }
-            ]
-          },
-          "darkHidden": {
-            "name": "darkHidden",
-            "required": false,
-            "type": {
-              "name": "boolean"
-            },
-            "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-              }
-            ]
-          },
-          "mod": {
-            "name": "mod",
-            "required": false,
-            "type": {
-              "name": "BoxMod | undefined"
-            },
-            "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
-            "defaultValue": null,
-            "parent": {
-              "name": "BoxProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "BoxProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/core/Box/Box.d.ts"
-              }
-            ]
-          },
           "unstyled": {
             "name": "unstyled",
             "required": false,
@@ -778,7 +755,7 @@
         },
         "defaultValue": {
           "name": "defaultValue",
-          "description": "Uncontrolled component default value",
+          "description": "",
           "type": {
             "required": false,
             "name": "other",
@@ -830,6 +807,128 @@
             }
           }
         },
+        "className": {
+          "name": "className",
+          "description": "Class added to the root element, if applicable",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineStyleProp"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineStyleProp"
+            }
+          }
+        },
+        "__vars": {
+          "name": "__vars",
+          "description": "CSS variables defined on root component element",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CssVarsProp | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CssVarsProp | undefined"
+            }
+          }
+        },
+        "__size": {
+          "name": "__size",
+          "description": "`size` property passed down the HTML element",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hiddenFrom": {
+          "name": "hiddenFrom",
+          "description": "Breakpoint above which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "visibleFrom": {
+          "name": "visibleFrom",
+          "description": "Breakpoint below which the component is hidden with `display: none`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MantineBreakpoint | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MantineBreakpoint | undefined"
+            }
+          }
+        },
+        "lightHidden": {
+          "name": "lightHidden",
+          "description": "Determines whether component should be hidden in light color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "darkHidden": {
+          "name": "darkHidden",
+          "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "mod": {
+          "name": "mod",
+          "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "BoxMod | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "BoxMod | undefined"
+            }
+          }
+        },
         "data": {
           "name": "data",
           "description": "Data based on which controls are rendered",
@@ -841,19 +940,6 @@
           "table": {
             "type": {
               "summary": "SegmentedControlData<string>"
-            }
-          }
-        },
-        "value": {
-          "name": "value",
-          "description": "Controlled component value",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
             }
           }
         },
@@ -1027,128 +1113,6 @@
             },
             "defaultValue": {
               "summary": "true"
-            }
-          }
-        },
-        "className": {
-          "name": "className",
-          "description": "Class added to the root element, if applicable",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            }
-          }
-        },
-        "style": {
-          "name": "style",
-          "description": "Inline style added to root component element, can subscribe to theme defined on MantineProvider",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MantineStyleProp"
-          },
-          "table": {
-            "type": {
-              "summary": "MantineStyleProp"
-            }
-          }
-        },
-        "__vars": {
-          "name": "__vars",
-          "description": "CSS variables defined on root component element",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "CssVarsProp | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "CssVarsProp | undefined"
-            }
-          }
-        },
-        "__size": {
-          "name": "__size",
-          "description": "`size` property passed down the HTML element",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            }
-          }
-        },
-        "hiddenFrom": {
-          "name": "hiddenFrom",
-          "description": "Breakpoint above which the component is hidden with `display: none`",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MantineBreakpoint | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "MantineBreakpoint | undefined"
-            }
-          }
-        },
-        "visibleFrom": {
-          "name": "visibleFrom",
-          "description": "Breakpoint below which the component is hidden with `display: none`",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "MantineBreakpoint | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "MantineBreakpoint | undefined"
-            }
-          }
-        },
-        "lightHidden": {
-          "name": "lightHidden",
-          "description": "Determines whether component should be hidden in light color scheme with `display: none`",
-          "type": {
-            "required": false,
-            "name": "boolean"
-          },
-          "table": {
-            "type": {
-              "summary": "boolean"
-            }
-          }
-        },
-        "darkHidden": {
-          "name": "darkHidden",
-          "description": "Determines whether component should be hidden in dark color scheme with `display: none`",
-          "type": {
-            "required": false,
-            "name": "boolean"
-          },
-          "table": {
-            "type": {
-              "summary": "boolean"
-            }
-          }
-        },
-        "mod": {
-          "name": "mod",
-          "description": "Element modifiers transformed into `data-` attributes, for example, `{ 'data-size': 'xl' }`, falsy values are removed",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "BoxMod | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "BoxMod | undefined"
             }
           }
         },

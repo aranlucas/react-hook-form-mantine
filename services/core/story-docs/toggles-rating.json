@@ -30,38 +30,6 @@
             },
             " />;"
           ]
-        },
-        "toggles-rating--five-stars": {
-          "id": "toggles-rating--five-stars",
-          "name": "Five Stars",
-          "snippet": "const FiveStars = () => <Rating name=\"test\" count={5} />;",
-          "template": [
-            "const FiveStars = () => <Rating",
-            {
-              "kind": "attr",
-              "arg": "name",
-              "text": " name=\"test\"",
-              "space": " "
-            },
-            {
-              "kind": "attr",
-              "arg": "count",
-              "text": " count={5}",
-              "space": " "
-            },
-            {
-              "kind": "attrs",
-              "spread": true,
-              "except": [
-                "name",
-                "count"
-              ],
-              "separator": " ",
-              "text": "",
-              "space": " "
-            },
-            " />;"
-          ]
         }
       }
     }
