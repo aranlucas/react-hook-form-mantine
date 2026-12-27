@@ -4,7 +4,11 @@
 [![Demo](https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f)](https://aranlucas.github.io/react-hook-form-mantine)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-React Hook Form Mantine connects Mantine inputs to React Hook Form. Add `name` and `control` to bind a field's value and validation.
+Connect Mantine inputs to React Hook Form by passing `name` and `control`. The wrapper binds each field’s value and validation state.
+
+[Try the components](https://aranlucas.github.io/react-hook-form-mantine/) · [Explore the sample form](example/src/App.tsx) · [Use FormProvider](#stop-repeating-control)
+
+![A blue thread connects a slider, a checkbox and a toggle.](docs/images/cover.jpg)
 
 ## Install and use
 
