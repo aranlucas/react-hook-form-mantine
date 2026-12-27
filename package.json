@@ -55,7 +55,7 @@
     "merge-refs": "^2.0.1"
   },
   "devDependencies": {
-    "@aranlucas/oxforge": "^0.3.4",
+    "@aranlucas/oxforge": "^0.4.0",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@e2e-dev/web": "0.17.2",
