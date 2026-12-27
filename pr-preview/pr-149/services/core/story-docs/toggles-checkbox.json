@@ -1,0 +1,91 @@
+{
+  "components": {
+    "toggles-checkbox": {
+      "id": "toggles-checkbox",
+      "name": "Checkbox",
+      "path": "./src/Checkbox/Checkbox.stories.tsx",
+      "import": "import { Checkbox } from 'react-hook-form-mantine';",
+      "stories": {
+        "toggles-checkbox--primary": {
+          "id": "toggles-checkbox--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Checkbox\n    name=\"test\"\n    label=\"I agree to sell my privacy\"\n    description=\"You can unsubscribe at any time\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"I agree to sell my privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"You can unsubscribe at any time\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "description"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "toggles-checkbox--required": {
+          "id": "toggles-checkbox--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <Checkbox\n    name=\"test\"\n    label=\"I accept the terms and conditions\"\n    rules={{\n      required: {\n        value: true,\n        message: \"You must accept the terms\",\n      },\n    }}\n  />\n);",
+          "template": [
+            "const Required = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"I accept the terms and conditions\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rules",
+              "text": "\n    rules={{\n      required: {\n        value: true,\n        message: \"You must accept the terms\",\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "rules"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
