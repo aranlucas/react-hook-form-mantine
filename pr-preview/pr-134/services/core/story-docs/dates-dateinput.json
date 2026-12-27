@@ -1,0 +1,112 @@
+{
+  "components": {
+    "dates-dateinput": {
+      "id": "dates-dateinput",
+      "name": "DateInput",
+      "path": "./src/DateInput/DateInput.stories.tsx",
+      "import": "import { DateInput } from 'react-hook-form-mantine';",
+      "stories": {
+        "dates-dateinput--primary": {
+          "id": "dates-dateinput--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <DateInput\n    name=\"test\"\n    label=\"Pick a date\"\n    placeholder=\"Pick a date\"\n    description=\"Select any date\"\n    valueFormat=\"YYYY-MM-DD\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <DateInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Pick a date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Pick a date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Select any date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueFormat",
+              "text": "\n    valueFormat=\"YYYY-MM-DD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "description",
+                "valueFormat"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "dates-dateinput--with-value": {
+          "id": "dates-dateinput--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => (\n  <DateInput\n    name=\"test\"\n    label=\"Date input\"\n    placeholder=\"Pick a date\"\n    valueFormat=\"MMMM DD, YYYY\"\n  />\n);",
+          "template": [
+            "const WithValue = () => (\n  <DateInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Date input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Pick a date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueFormat",
+              "text": "\n    valueFormat=\"MMMM DD, YYYY\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "valueFormat"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

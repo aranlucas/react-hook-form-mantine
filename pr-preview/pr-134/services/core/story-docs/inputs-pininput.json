@@ -1,0 +1,84 @@
+{
+  "components": {
+    "inputs-pininput": {
+      "id": "inputs-pininput",
+      "name": "PinInput",
+      "path": "./src/PinInput/PinInput.stories.tsx",
+      "import": "import { PinInput } from 'react-hook-form-mantine';",
+      "stories": {
+        "inputs-pininput--primary": {
+          "id": "inputs-pininput--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <PinInput name=\"test\" length={6} />;",
+          "template": [
+            "const Primary = () => <PinInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "length",
+              "text": " length={6}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "length"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "inputs-pininput--with-value": {
+          "id": "inputs-pininput--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => <PinInput name=\"test\" length={4} type=\"number\" />;",
+          "template": [
+            "const WithValue = () => <PinInput",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "length",
+              "text": " length={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"number\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "length",
+                "type"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
