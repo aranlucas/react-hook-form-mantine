@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "docs": {
+    "introduction--docs": {
+      "id": "introduction--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/introduction--docs.json#/components/introduction--docs/docs/introduction--docs"
+      },
+      "title": "Introduction"
+    }
+  }
+}
