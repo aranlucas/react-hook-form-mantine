@@ -1,5 +1,23 @@
 # Changelog
 
+## [5.0.0](https://github.com/aranlucas/react-hook-form-mantine/compare/v4.2.0...v5.0.0) (2026-12-26)
+
+
+### ⚠ BREAKING CHANGES
+
+* require react-hook-form 7.67.0 for controller options ([#133](https://github.com/aranlucas/react-hook-form-mantine/issues/133))
+
+### Features
+
+* bind inputs to a form once with bindFields ([#140](https://github.com/aranlucas/react-hook-form-mantine/issues/140)) ([a08037c](https://github.com/aranlucas/react-hook-form-mantine/commit/a08037cc597d04983403d43e9d08aec548f116c7))
+
+
+### Bug Fixes
+
+* require react-hook-form 7.67.0 for controller options ([#133](https://github.com/aranlucas/react-hook-form-mantine/issues/133)) ([fb99376](https://github.com/aranlucas/react-hook-form-mantine/commit/fb99376cc9d57764e5d2c5db0ece0e035cbc3f6a))
+* skip redrawing bound inputs when the form re-renders ([#143](https://github.com/aranlucas/react-hook-form-mantine/issues/143)) ([a0f887a](https://github.com/aranlucas/react-hook-form-mantine/commit/a0f887ade269f3878157cb9572d38bc9a57e6579))
+* **verify:** stop only the proxy that this run started ([#146](https://github.com/aranlucas/react-hook-form-mantine/issues/146)) ([35779f7](https://github.com/aranlucas/react-hook-form-mantine/commit/35779f7f8b78e19eeb054d02390b95d079c602ee))
+
 ## [4.2.0](https://github.com/aranlucas/react-hook-form-mantine/compare/v4.1.6...v4.2.0) (2026-12-23)
 
 
