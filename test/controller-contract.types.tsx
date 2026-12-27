@@ -1,4 +1,4 @@
-import { CheckboxGroup, FileInput, type CheckboxGroupProps } from "@/index";
+import { CheckboxGroup, FileInput, SegmentedControl, type CheckboxGroupProps } from "@/index";
 
 type ChoiceValues = { choices: string[] };
 
@@ -25,6 +25,17 @@ export function fileInputTypeContract() {
     <>
       <FileInput name="file" onChange={(file) => file?.slice()} />
       <FileInput multiple name="files" onChange={(files) => files.map((file) => file.name)} />
+    </>
+  );
+}
+
+// The form owns the value, so SegmentedControl rejects `value` as Select does.
+export function segmentedControlTypeContract() {
+  return (
+    <>
+      <SegmentedControl name="choice" data={["a", "b"]} />
+      {/* @ts-expect-error The form value cannot be overridden through props. */}
+      <SegmentedControl name="choice" data={["a", "b"]} value="a" />
     </>
   );
 }

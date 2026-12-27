@@ -3,7 +3,6 @@ import { type ReactNode, useCallback, useRef, useState } from "react";
 import {
   type FieldValues,
   FormProvider,
-  type Resolver,
   useFormContext,
   useForm,
   useFormState,
@@ -13,13 +12,10 @@ import { FormBridge } from "./form-addon/FormBridge";
 
 export type StoryFormParameters = {
   defaultValues?: FieldValues;
-  mode?: "onSubmit" | "onBlur" | "onChange" | "onTouched" | "all";
-  onSubmit?: (data: FieldValues) => void;
 };
 
 type StoryFormProps = StoryFormParameters & {
   storyId: string;
-  resolver?: Resolver;
   children: ReactNode;
 };
 
@@ -45,15 +41,8 @@ function FormStatus() {
   );
 }
 
-export function StoryForm({
-  storyId,
-  defaultValues,
-  mode = "onChange",
-  onSubmit,
-  resolver,
-  children,
-}: StoryFormProps) {
-  const methods = useForm({ defaultValues, mode, resolver });
+export function StoryForm({ storyId, defaultValues, children }: StoryFormProps) {
+  const methods = useForm({ defaultValues, mode: "onChange" });
   const [submitted, setSubmitted] = useState<FieldValues | null>(null);
   const formRef = useRef<HTMLFormElement>(null);
   const { reset } = methods;
@@ -78,7 +67,6 @@ export function StoryForm({
             methods
               .handleSubmit((data) => {
                 setSubmitted(data);
-                onSubmit?.(data);
                 action("onSubmit")(data);
               })(event)
               .catch(console.error);
@@ -99,7 +87,7 @@ export function StoryForm({
       </Box>
       <FormBridge
         storyId={storyId}
-        mode={mode}
+        mode="onChange"
         submitted={submitted}
         formRef={formRef}
         onReset={handleReset}

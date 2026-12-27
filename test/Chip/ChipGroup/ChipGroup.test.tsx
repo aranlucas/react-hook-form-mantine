@@ -1,8 +1,5 @@
-import { useState } from "react";
-import { MantineProvider } from "@mantine/core";
-import { useForm } from "react-hook-form";
 import { vi } from "vitest";
-import { act, render, screen, renderWithForm, userEvent } from "@test/test-utils";
+import { act, renderSavingForm, screen, renderWithForm, userEvent } from "@test/test-utils";
 import { ChipGroup } from "@/Chip/ChipGroup/ChipGroup";
 import { Chip } from "@/Chip/Chip";
 
@@ -28,44 +25,22 @@ describe("ChipGroup", () => {
     const save = Promise.withResolvers<void>();
     const onChange = vi.fn();
 
-    function ChipForm() {
-      const [saving, setSaving] = useState(false);
-
-      const { control, handleSubmit, reset } = useForm({
-        defaultValues: { choice: "a" },
-        disabled: saving,
-      });
-
-      const submit = handleSubmit(async () => {
-        setSaving(true);
-        await save.promise;
-        setSaving(false);
-      });
-
-      return (
-        <form
-          onSubmit={(event) => {
-            submit(event).catch(() => {});
-          }}
-        >
-          <ChipGroup control={control} name="choice" disabled={false} onChange={onChange}>
-            <Chip.Item value="a" disabled={false}>
-              A
-            </Chip.Item>
-            <Chip.Item value="b">B</Chip.Item>
-            <Chip.Item value="c" disabled>
-              C
-            </Chip.Item>
-          </ChipGroup>
-          <button type="submit">Save</button>
-          <button type="button" onClick={() => reset({ choice: "b" })}>
-            Reset
-          </button>
-        </form>
-      );
-    }
-
-    render(<ChipForm />, { wrapper: MantineProvider });
+    renderSavingForm({
+      save: save.promise,
+      defaultValues: { choice: "a" },
+      resetValues: { choice: "b" },
+      renderFields: (control) => (
+        <ChipGroup control={control} name="choice" disabled={false} onChange={onChange}>
+          <Chip.Item value="a" disabled={false}>
+            A
+          </Chip.Item>
+          <Chip.Item value="b">B</Chip.Item>
+          <Chip.Item value="c" disabled>
+            C
+          </Chip.Item>
+        </ChipGroup>
+      ),
+    });
     const a = screen.getByRole("radio", { name: "A" });
     const b = screen.getByRole("radio", { name: "B" });
 

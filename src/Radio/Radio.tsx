@@ -10,6 +10,7 @@ export type RadioProps<T extends FieldValues> = UseControllerProps<T> &
 export function Radio<T extends FieldValues>({ onChange, ...props }: RadioProps<T>) {
   const {
     field: { value, ...field },
+    fieldState,
     props: inputProps,
   } = useFieldController(props);
 
@@ -17,6 +18,7 @@ export function Radio<T extends FieldValues>({ onChange, ...props }: RadioProps<
     <$Radio
       checked={!!value}
       {...field}
+      error={fieldState.error?.message}
       // React Hook Form reads a radio's change event as its value attribute ("on" by default),
       // so store the checked state and hand the event to the caller's handler unchanged.
       onChange={(event) => {

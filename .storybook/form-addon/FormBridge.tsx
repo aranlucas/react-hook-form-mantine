@@ -33,8 +33,9 @@ export function FormBridge({ storyId, mode, submitted, formRef, onReset }: FormB
   const { control } = useFormContext();
   const values = useWatch({ control });
 
-  const { isDirty, isValid, isSubmitSuccessful, errors, touchedFields, dirtyFields, submitCount } =
-    useFormState({ control });
+  const { isDirty, isValid, errors, touchedFields, dirtyFields, submitCount } = useFormState({
+    control,
+  });
 
   const fields: FieldSnapshot[] = Object.keys(values).map((name) => ({
     name,
@@ -49,7 +50,6 @@ export function FormBridge({ storyId, mode, submitted, formRef, onReset }: FormB
     mode,
     isValid,
     isDirty,
-    isSubmitSuccessful,
     submitCount,
     fields,
     values: json(values, 2),

@@ -28,7 +28,6 @@ export type FormSnapshot = {
   mode: string;
   isValid: boolean;
   isDirty: boolean;
-  isSubmitSuccessful: boolean;
   submitCount: number;
   fields: FieldSnapshot[];
   values: string;

@@ -18,17 +18,3 @@ export const Primary = meta.story({
     },
   },
 });
-
-export const FiveStars = meta.story({
-  args: {
-    name: "test",
-    count: 5,
-  },
-  parameters: {
-    form: {
-      defaultValues: {
-        test: 4,
-      },
-    },
-  },
-});

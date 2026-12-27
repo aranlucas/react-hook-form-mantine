@@ -6,7 +6,7 @@ import {
 } from "@mantine/core";
 
 export type SegmentedControlProps<T extends FieldValues> = UseControllerProps<T> &
-  Omit<$SegmentedControlProps, "values" | "defaultValues">;
+  Omit<$SegmentedControlProps, "value" | "defaultValue">;
 
 export function SegmentedControl<T extends FieldValues>(props: SegmentedControlProps<T>) {
   const { field, props: inputProps } = useFieldController(props);

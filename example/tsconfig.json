@@ -23,6 +23,6 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src"],
+  "include": ["src", "test", "../test/setupTests.ts"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }

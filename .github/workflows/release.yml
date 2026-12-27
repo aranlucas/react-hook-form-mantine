@@ -63,7 +63,7 @@ jobs:
         # The storybook test project runs every story in a real browser.
         run: pnpm exec playwright install --only-shell chromium
       - name: Verify and build
-        # Format, lint, typecheck, tests, build, dist types and E2E: the same command as CI.
+        # Format, lint, typecheck, tests (including the packed-package nodenext type check), build and E2E: the same command as CI.
         run: pnpm check
         env:
           E2E_TELEMETRY_DISABLED: "1"

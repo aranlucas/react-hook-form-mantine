@@ -1,3 +1,4 @@
+import { expect } from "storybook/test";
 import preview from "../../.storybook/preview";
 import { PasswordInput } from "./PasswordInput";
 import { submitShowsError } from "../../.storybook/play";
@@ -13,7 +14,6 @@ export const Primary = meta.story({
     placeholder: "Password",
     label: "Password",
     description: "Password must include at least one letter, number and special character",
-    visible: false,
   },
   parameters: {
     form: {
@@ -22,6 +22,14 @@ export const Primary = meta.story({
       },
     },
   },
+});
+
+Primary.test("the visibility button reveals the password", async ({ canvas, userEvent }) => {
+  const input = canvas.getByPlaceholderText("Password");
+
+  await expect(input).toHaveAttribute("type", "password");
+  await userEvent.click(canvas.getByRole("button", { name: "Toggle password visibility" }));
+  await expect(input).toHaveAttribute("type", "text");
 });
 
 export const WithValidation = meta.story({

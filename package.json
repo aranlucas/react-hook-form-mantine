@@ -14,7 +14,6 @@
     "type": "git",
     "url": "https://github.com/aranlucas/react-hook-form-mantine.git"
   },
-  "source": "src/index.ts",
   "files": [
     "dist"
   ],
@@ -36,7 +35,7 @@
   "scripts": {
     "build": "vite build",
     "build-storybook": "storybook build",
-    "check": "pnpm format && pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm typecheck:dist && pnpm e2e",
+    "check": "pnpm format && pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm e2e",
     "coverage": "vitest run --coverage",
     "e2e": "e2e run",
     "format": "oxfmt --check --config oxfmt.config.ts",
@@ -49,7 +48,6 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit && pnpm --dir example typecheck",
-    "typecheck:dist": "tsc --ignoreConfig --module nodenext --noEmit --types react,vite/client dist/index.d.ts",
     "test:unit": "vitest --project=unit",
     "test:storybook": "vitest --project=storybook"
   },
@@ -116,10 +114,5 @@
       "oxfmt --write --config oxfmt.config.ts --no-error-on-unmatched-pattern"
     ]
   },
-  "packageManager": "pnpm@12.30.1",
-  "pnpm": {
-    "shamefullyHoist": true,
-    "strictPeerDependencies": false
-  },
-  "isLibrary": true
+  "packageManager": "pnpm@12.30.1"
 }

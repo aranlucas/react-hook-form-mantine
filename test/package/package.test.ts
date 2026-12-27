@@ -2,10 +2,13 @@ import { spawnSync } from "node:child_process";
 import { existsSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { pathToFileURL } from "node:url";
-import type * as PackageEntry from "../../src/index.ts";
-import type { FieldValues } from "react-hook-form";
+import { MantineProvider } from "@mantine/core";
+import { createElement } from "react";
+import { renderToString } from "react-dom/server";
+import { type FieldValues, useForm } from "react-hook-form";
 import { build } from "vite";
 import { inject, describe, expect, it } from "vitest";
+import type * as PackageEntry from "../../src/index.ts";
 
 // These tests use the tarball that `pnpm pack` produces, not `src/`, so a broken `exports`,
 // `files` or build output fails here before a release publishes it.
@@ -47,6 +50,20 @@ export function WrongBoundName() {
   return <Field.TextInput name="address.town" />;
 }
 `;
+
+// Loads the package entry at run time. The bare specifier resolves through the package's `exports`,
+// as Node does for a consumer.
+async function loadPackage() {
+  const entry = import.meta.resolve(
+    "react-hook-form-mantine",
+    pathToFileURL(join(consumerDir, "index.js")).href,
+  );
+
+  const loaded: unknown = await import(/* @vite-ignore */ entry);
+
+  // SAFETY: the built entry exports what src/index.ts exports. The tests that use it fail if it does not.
+  return loaded as typeof PackageEntry;
+}
 
 // Bundles an app that imports from the installed package. Dependencies stay imports, so the output
 // shows which of them the app would ship.
@@ -117,20 +134,7 @@ describe("packed react-hook-form-mantine", () => {
   });
 
   it("server-renders a wrapped input through the package entry point", async () => {
-    const { createElement } = await import("react");
-    const { renderToString } = await import("react-dom/server");
-    const { MantineProvider } = await import("@mantine/core");
-    const { useForm } = await import("react-hook-form");
-
-    // Resolve the bare specifier through the package's `exports`, as Node does for a consumer.
-    const entry = import.meta.resolve(
-      "react-hook-form-mantine",
-      pathToFileURL(join(consumerDir, "index.js")).href,
-    );
-
-    const loaded: unknown = await import(/* @vite-ignore */ entry);
-    // SAFETY: the built entry exports what src/index.ts exports. The test below fails if it does not.
-    const { TextInput, useFieldController } = loaded as typeof PackageEntry;
+    const { TextInput, useFieldController } = await loadPackage();
     expect(TextInput).toBeTypeOf("function");
     expect(useFieldController).toBeTypeOf("function");
 
@@ -151,19 +155,7 @@ describe("packed react-hook-form-mantine", () => {
   });
 
   it("server-renders bound inputs through the package entry point", async () => {
-    const { createElement } = await import("react");
-    const { renderToString } = await import("react-dom/server");
-    const { MantineProvider } = await import("@mantine/core");
-    const { useForm } = await import("react-hook-form");
-
-    const entry = import.meta.resolve(
-      "react-hook-form-mantine",
-      pathToFileURL(join(consumerDir, "index.js")).href,
-    );
-
-    const loaded: unknown = await import(/* @vite-ignore */ entry);
-    // SAFETY: the built entry exports what src/index.ts exports. The test below fails if it does not.
-    const { bindFields, TextInput } = loaded as typeof PackageEntry;
+    const { bindFields, TextInput } = await loadPackage();
 
     function Form() {
       const { control } = useForm({ defaultValues: { address: { city: "Lima" } } });
