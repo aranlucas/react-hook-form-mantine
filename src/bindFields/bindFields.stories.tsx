@@ -3,7 +3,6 @@ import { useFieldArray, useForm, useWatch } from "react-hook-form";
 import { expect } from "storybook/test";
 import preview from "../../.storybook/preview";
 import { Checkbox } from "../Checkbox/Checkbox";
-import { CheckboxGroup } from "../Checkbox/CheckBoxGroup/CheckBoxGroup";
 import { NumberInput } from "../NumberInput/NumberInput";
 import { TextInput } from "../TextInput/TextInput";
 import { bindFields } from "./bindFields";
@@ -26,7 +25,7 @@ function OrderForm() {
 
   const { fields, append, remove } = useFieldArray({ control, name: "items" });
   const values = useWatch({ control });
-  const Field = bindFields(control, { CheckboxGroup, NumberInput, TextInput });
+  const Field = bindFields(control, { Checkbox, NumberInput, TextInput });
 
   return (
     <form
@@ -53,12 +52,12 @@ function OrderForm() {
         <Button variant="default" onClick={() => append({ product: "", quantity: 1 })}>
           Add product
         </Button>
-        <Field.CheckboxGroup name="extras" label="Extras">
+        <Field.Checkbox.Group name="extras" label="Extras">
           <Group mt="xs">
-            <Checkbox.Item value="gift" label="Gift wrap" />
-            <Checkbox.Item value="express" label="Express delivery" />
+            <Field.Checkbox.Item value="gift" label="Gift wrap" />
+            <Field.Checkbox.Item value="express" label="Express delivery" />
           </Group>
-        </Field.CheckboxGroup>
+        </Field.Checkbox.Group>
         <Button type="submit">Place order</Button>
         <Code block data-testid="values">
           {JSON.stringify(values, null, 2)}
@@ -97,6 +96,16 @@ OrderFormStory.test("follows field array rows", async ({ canvas, userEvent }) =>
 
   await expect(canvas.getByRole("textbox", { name: "Product 1" })).toHaveValue("Tea");
   await expect(canvas.getByTestId("values")).toHaveTextContent('"product": "Tea"');
+});
+
+OrderFormStory.test("keeps focus when a group selection changes", async ({ canvas, userEvent }) => {
+  const gift = canvas.getByRole("checkbox", { name: "Gift wrap" });
+
+  await userEvent.click(gift);
+  await expect(canvas.getByTestId("values")).toHaveTextContent('"gift"');
+  await expect(gift).toHaveFocus();
+  await userEvent.keyboard(" ");
+  await expect(canvas.getByTestId("values")).not.toHaveTextContent('"gift"');
 });
 
 OrderFormStory.test("focuses the invalid field on submit", async ({ canvas, userEvent }) => {
