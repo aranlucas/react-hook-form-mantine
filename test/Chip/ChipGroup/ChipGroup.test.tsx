@@ -1,9 +1,56 @@
+import { type FocusEventHandler } from "react";
 import { vi } from "vitest";
-import { act, renderSavingForm, screen, renderWithForm, userEvent } from "@test/test-utils";
+import {
+  act,
+  renderSavingForm,
+  screen,
+  renderWithForm,
+  userEvent,
+  waitFor,
+} from "@test/test-utils";
 import { ChipGroup } from "@/Chip/ChipGroup/ChipGroup";
 import { Chip } from "@/Chip/Chip";
 
 describe("ChipGroup", () => {
+  it.each([false, true])(
+    "validates on item blur and preserves both callbacks (multiple=%s)",
+    async (multiple) => {
+      const user = userEvent.setup();
+      const onGroupBlur = vi.fn<FocusEventHandler<HTMLInputElement>>();
+      const onItemBlur = vi.fn<FocusEventHandler<HTMLInputElement>>();
+
+      const { form } = renderWithForm(
+        <ChipGroup
+          name="test"
+          multiple={multiple}
+          rules={{ required: "Choose an option" }}
+          onBlur={onGroupBlur}
+        >
+          <div>
+            <Chip.Item value="a" onBlur={onItemBlur}>
+              A
+            </Chip.Item>
+          </div>
+        </ChipGroup>,
+        { defaultValues: { test: multiple ? [] : "" }, mode: "onBlur" },
+      );
+
+      const item = screen.getByRole(multiple ? "checkbox" : "radio", { name: "A" });
+      await user.tab();
+      expect(item).toHaveFocus();
+      await user.tab();
+
+      await waitFor(() => {
+        expect(form.getFieldState("test").isTouched).toBe(true);
+        expect(form.getFieldState("test").error?.message).toBe("Choose an option");
+      });
+      expect(onGroupBlur).toHaveBeenCalledTimes(1);
+      expect(onItemBlur).toHaveBeenCalledTimes(1);
+      expect(onGroupBlur.mock.calls[0][0].target).toBe(item);
+      expect(onItemBlur.mock.calls[0][0]).toBe(onGroupBlur.mock.calls[0][0]);
+    },
+  );
+
   it("selects value on click", async () => {
     const user = userEvent.setup();
 
