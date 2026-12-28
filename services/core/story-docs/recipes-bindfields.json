@@ -4,7 +4,7 @@
       "id": "recipes-bindfields",
       "name": "OrderForm",
       "path": "./src/bindFields/bindFields.stories.tsx",
-      "import": "import { Button, Code, Group, Stack } from '@mantine/core';\nimport { Checkbox } from 'react-hook-form-mantine';",
+      "import": "import { Button, Code, Group, Stack } from '@mantine/core';",
       "stories": {
         "recipes-bindfields--order-form-story": {
           "id": "recipes-bindfields--order-form-story",

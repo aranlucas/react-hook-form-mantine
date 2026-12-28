@@ -1,1 +1,0 @@
-import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{$t as t,Zt as e}from"./iframe-BT8i0mWQ.js";function r(){return(r=n((()=>{t()})))()}r();export{e as DocsRenderer};

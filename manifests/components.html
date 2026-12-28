@@ -626,7 +626,7 @@
 <main>
   <div class="wrap">
     <div class="note ok" style="margin-bottom: 16px;">
-              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
+              Using <code>react-component-meta</code>. Generation took <strong>0.1s</strong>.
             </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
@@ -11004,8 +11004,8 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>No component file found for the &quot;OrderForm&quot; component.
-src/bindFields/bindFields.stories.tsx: (71:0)
-&gt; 71 | const meta = preview.meta({
+src/bindFields/bindFields.stories.tsx: (70:0)
+&gt; 70 | const meta = preview.meta({
      | ^
 
 ./src/bindFields/bindFields.stories.tsx:
@@ -11014,7 +11014,6 @@ import { useFieldArray, useForm, useWatch } from &quot;react-hook-form&quot;;
 import { expect } from &quot;storybook/test&quot;;
 import preview from &quot;../../.storybook/preview&quot;;
 import { Checkbox } from &quot;../Checkbox/Checkbox&quot;;
-import { CheckboxGroup } from &quot;../Checkbox/CheckBoxGroup/CheckBoxGroup&quot;;
 import { NumberInput } from &quot;../NumberInput/NumberInput&quot;;
 import { TextInput } from &quot;../TextInput/TextInput&quot;;
 import { bindFields } from &quot;./bindFields&quot;;
@@ -11037,7 +11036,7 @@ function OrderForm() {
 
   const { fields, append, remove } = useFieldArray({ control, name: &quot;items&quot; });
   const values = useWatch({ control });
-  const Field = bindFields(control, { CheckboxGroup, NumberInput, TextInput });
+  const Field = bindFields(control, { Checkbox, NumberInput, TextInput });
 
   return (
     &lt;form
@@ -11064,12 +11063,12 @@ function OrderForm() {
         &lt;Button variant=&quot;default&quot; onClick={() =&gt; append({ product: &quot;&quot;, quantity: 1 })}&gt;
           Add product
         &lt;/Button&gt;
-        &lt;Field.CheckboxGroup name=&quot;extras&quot; label=&quot;Extras&quot;&gt;
+        &lt;Field.Checkbox.Group name=&quot;extras&quot; label=&quot;Extras&quot;&gt;
           &lt;Group mt=&quot;xs&quot;&gt;
-            &lt;Checkbox.Item value=&quot;gift&quot; label=&quot;Gift wrap&quot; /&gt;
-            &lt;Checkbox.Item value=&quot;express&quot; label=&quot;Express delivery&quot; /&gt;
+            &lt;Field.Checkbox.Item value=&quot;gift&quot; label=&quot;Gift wrap&quot; /&gt;
+            &lt;Field.Checkbox.Item value=&quot;express&quot; label=&quot;Express delivery&quot; /&gt;
           &lt;/Group&gt;
-        &lt;/Field.CheckboxGroup&gt;
+        &lt;/Field.Checkbox.Group&gt;
         &lt;Button type=&quot;submit&quot;&gt;Place order&lt;/Button&gt;
         &lt;Code block data-testid=&quot;values&quot;&gt;
           {JSON.stringify(values, null, 2)}
@@ -11110,6 +11109,16 @@ OrderFormStory.test(&quot;follows field array rows&quot;, async ({ canvas, userE
   await expect(canvas.getByTestId(&quot;values&quot;)).toHaveTextContent(&#39;&quot;product&quot;: &quot;Tea&quot;&#39;);
 });
 
+OrderFormStory.test(&quot;keeps focus when a group selection changes&quot;, async ({ canvas, userEvent }) =&gt; {
+  const gift = canvas.getByRole(&quot;checkbox&quot;, { name: &quot;Gift wrap&quot; });
+
+  await userEvent.click(gift);
+  await expect(canvas.getByTestId(&quot;values&quot;)).toHaveTextContent(&#39;&quot;gift&quot;&#39;);
+  await expect(gift).toHaveFocus();
+  await userEvent.keyboard(&quot; &quot;);
+  await expect(canvas.getByTestId(&quot;values&quot;)).not.toHaveTextContent(&#39;&quot;gift&quot;&#39;);
+});
+
 OrderFormStory.test(&quot;focuses the invalid field on submit&quot;, async ({ canvas, userEvent }) =&gt; {
   await userEvent.click(canvas.getByRole(&quot;button&quot;, { name: &quot;Place order&quot; }));
 
@@ -11137,8 +11146,7 @@ OrderFormStory.test(&quot;focuses the invalid field on submit&quot;, async ({ ca
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Button, Code, Group, Stack } from '@mantine/core';
-import { Checkbox } from 'react-hook-form-mantine';</code></pre>
+                <pre><code>import { Button, Code, Group, Stack } from '@mantine/core';</code></pre>
               </div>
           
           
@@ -18028,8 +18036,8 @@ export const CustomInputStory = meta.story({
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>No component file found for the &quot;OrderForm&quot; component.
-src/bindFields/bindFields.stories.tsx: (71:0)
-&gt; 71 | const meta = preview.meta({
+src/bindFields/bindFields.stories.tsx: (70:0)
+&gt; 70 | const meta = preview.meta({
      | ^
 
 ./src/bindFields/bindFields.stories.tsx:
@@ -18038,7 +18046,6 @@ import { useFieldArray, useForm, useWatch } from &quot;react-hook-form&quot;;
 import { expect } from &quot;storybook/test&quot;;
 import preview from &quot;../../.storybook/preview&quot;;
 import { Checkbox } from &quot;../Checkbox/Checkbox&quot;;
-import { CheckboxGroup } from &quot;../Checkbox/CheckBoxGroup/CheckBoxGroup&quot;;
 import { NumberInput } from &quot;../NumberInput/NumberInput&quot;;
 import { TextInput } from &quot;../TextInput/TextInput&quot;;
 import { bindFields } from &quot;./bindFields&quot;;
@@ -18061,7 +18068,7 @@ function OrderForm() {
 
   const { fields, append, remove } = useFieldArray({ control, name: &quot;items&quot; });
   const values = useWatch({ control });
-  const Field = bindFields(control, { CheckboxGroup, NumberInput, TextInput });
+  const Field = bindFields(control, { Checkbox, NumberInput, TextInput });
 
   return (
     &lt;form
@@ -18088,12 +18095,12 @@ function OrderForm() {
         &lt;Button variant=&quot;default&quot; onClick={() =&gt; append({ product: &quot;&quot;, quantity: 1 })}&gt;
           Add product
         &lt;/Button&gt;
-        &lt;Field.CheckboxGroup name=&quot;extras&quot; label=&quot;Extras&quot;&gt;
+        &lt;Field.Checkbox.Group name=&quot;extras&quot; label=&quot;Extras&quot;&gt;
           &lt;Group mt=&quot;xs&quot;&gt;
-            &lt;Checkbox.Item value=&quot;gift&quot; label=&quot;Gift wrap&quot; /&gt;
-            &lt;Checkbox.Item value=&quot;express&quot; label=&quot;Express delivery&quot; /&gt;
+            &lt;Field.Checkbox.Item value=&quot;gift&quot; label=&quot;Gift wrap&quot; /&gt;
+            &lt;Field.Checkbox.Item value=&quot;express&quot; label=&quot;Express delivery&quot; /&gt;
           &lt;/Group&gt;
-        &lt;/Field.CheckboxGroup&gt;
+        &lt;/Field.Checkbox.Group&gt;
         &lt;Button type=&quot;submit&quot;&gt;Place order&lt;/Button&gt;
         &lt;Code block data-testid=&quot;values&quot;&gt;
           {JSON.stringify(values, null, 2)}
@@ -18134,6 +18141,16 @@ OrderFormStory.test(&quot;follows field array rows&quot;, async ({ canvas, userE
   await expect(canvas.getByTestId(&quot;values&quot;)).toHaveTextContent(&#39;&quot;product&quot;: &quot;Tea&quot;&#39;);
 });
 
+OrderFormStory.test(&quot;keeps focus when a group selection changes&quot;, async ({ canvas, userEvent }) =&gt; {
+  const gift = canvas.getByRole(&quot;checkbox&quot;, { name: &quot;Gift wrap&quot; });
+
+  await userEvent.click(gift);
+  await expect(canvas.getByTestId(&quot;values&quot;)).toHaveTextContent(&#39;&quot;gift&quot;&#39;);
+  await expect(gift).toHaveFocus();
+  await userEvent.keyboard(&quot; &quot;);
+  await expect(canvas.getByTestId(&quot;values&quot;)).not.toHaveTextContent(&#39;&quot;gift&quot;&#39;);
+});
+
 OrderFormStory.test(&quot;focuses the invalid field on submit&quot;, async ({ canvas, userEvent }) =&gt; {
   await userEvent.click(canvas.getByRole(&quot;button&quot;, { name: &quot;Place order&quot; }));
 
@@ -18161,8 +18178,7 @@ OrderFormStory.test(&quot;focuses the invalid field on submit&quot;, async ({ ca
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Button, Code, Group, Stack } from '@mantine/core';
-import { Checkbox } from 'react-hook-form-mantine';</code></pre>
+                <pre><code>import { Button, Code, Group, Stack } from '@mantine/core';</code></pre>
               </div>
           
           
