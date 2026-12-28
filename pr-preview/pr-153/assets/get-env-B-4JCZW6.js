@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";function t(){return typeof process<`u`?`production`:`development`}function e(){return(e=n((()=>{})))()}export{e as n,t};

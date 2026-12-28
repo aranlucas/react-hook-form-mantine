@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";function t(n,t,e){return t===void 0&&e===void 0?n:t!==void 0&&e===void 0?Math.max(n,t):Math.min(t===void 0&&e!==void 0?n:Math.max(n,t),e)}function e(){return(e=n((()=>{})))()}export{e as n,t};
