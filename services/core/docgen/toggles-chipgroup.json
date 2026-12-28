@@ -16,9 +16,9 @@
             "required": true,
             "type": {
               "name": "string",
-              "declared": "Path<T>"
+              "declared": "Path<T> & (string | undefined)"
             },
-            "description": "",
+            "description": "Form field name for single-select groups. Generated when omitted.",
             "defaultValue": null,
             "parent": {
               "name": "UseControllerProps",
@@ -28,6 +28,10 @@
               {
                 "name": "TypeLiteral",
                 "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              },
+              {
+                "name": "ChipGroupProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
               }
             ]
           },
@@ -156,12 +160,12 @@
             "defaultValue": null,
             "parent": {
               "name": "ChipGroupProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
             },
             "declarations": [
               {
                 "name": "ChipGroupProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
               }
             ]
           },
@@ -171,16 +175,16 @@
             "type": {
               "name": "(value: string | string[]) => void"
             },
-            "description": "Called when value changes. If `multiple` prop is set, called with an array of selected values. If not, called with a string value of selected chip.",
+            "description": "Called with the selected value or an array of selected values when `multiple` is set.",
             "defaultValue": null,
             "parent": {
               "name": "ChipGroupProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
             },
             "declarations": [
               {
                 "name": "ChipGroupProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
               }
             ]
           },
@@ -194,12 +198,12 @@
             "defaultValue": null,
             "parent": {
               "name": "ChipGroupProps",
-              "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
             },
             "declarations": [
               {
                 "name": "ChipGroupProps",
-                "fileName": "node_modules/.pnpm/@mantine+core@9.9.1_@mantine+hooks@9.9.1_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_80587b03b9b21f8fd7d6e9e6e213cc5d/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
               }
             ]
           }
@@ -209,7 +213,7 @@
       "argTypes": {
         "name": {
           "name": "name",
-          "description": "",
+          "description": "Form field name for single-select groups. Generated when omitted.",
           "type": {
             "required": true,
             "name": "string"
@@ -316,7 +320,7 @@
         },
         "onChange": {
           "name": "onChange",
-          "description": "Called when value changes. If `multiple` prop is set, called with an array of selected values. If not, called with a string value of selected chip.",
+          "description": "Called with the selected value or an array of selected values when `multiple` is set.",
           "type": {
             "required": false,
             "name": "function",

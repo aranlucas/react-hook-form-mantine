@@ -2511,10 +2511,13 @@ exact?: boolean
  */
 multiple?: boolean
 
+/**
+ * Form field name for single-select groups. Generated when omitted.
+ */
 name: string
 
 /**
- * Called when value changes. If `multiple` prop is set, called with an array of selected values. If not, called with a string value of selected chip.
+ * Called with the selected value or an array of selected values when `multiple` is set.
  */
 onChange?: (value: string | string[]) =&gt; void
 
@@ -13700,7 +13703,7 @@ defaultValue?: any
 disabled?: boolean
 
 /**
- * Domain of the slider, defines the selectable value range independently of min/max. Useful when you want to display a wider track range (min/max) but restrict actual selection to a subset (domain).
+ * Domain of the slider, defines the range displayed on the track independently of min/max. Useful when you want to display a wider track range (domain) but restrict actual selection to a subset (min/max).
  */
 domain?: [number, number] = [min, max]
 
