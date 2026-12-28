@@ -17,6 +17,7 @@ import {
 import { DocsContext } from "@storybook/addon-docs/blocks";
 import { type MouseEvent, type ReactNode, useContext } from "react";
 import { NAVIGATE_URL } from "storybook/internal/core-events";
+import { version } from "../../package.json";
 import { catalog, categories, storyId } from "../catalog";
 
 const gradient = { from: "#ec5990", to: "#228be6", deg: 120 };
@@ -118,7 +119,7 @@ function Hero() {
     >
       <Group gap="xs" mb="md">
         <Badge variant="gradient" gradient={gradient} radius="sm">
-          v4 · Mantine 9
+          v{version} · Mantine 9
         </Badge>
         <Badge variant="default" radius="sm">
           {catalog.length} components
@@ -157,6 +158,14 @@ function Hero() {
           {...storyLink("/docs/inputs-textinput--docs")}
         >
           Start with TextInput
+        </Button>
+        <Button
+          variant="subtle"
+          size="md"
+          component="a"
+          {...storyLink("/story/recipes-formprovider--edit-profile")}
+        >
+          Try save and reset
         </Button>
         <Button
           variant="subtle"

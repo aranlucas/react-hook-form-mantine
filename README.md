@@ -6,7 +6,7 @@
 
 Connect Mantine inputs to React Hook Form by passing `name` and `control`. The wrapper binds each field’s value and validation state.
 
-[Try the components](https://aranlucas.github.io/react-hook-form-mantine/) · [Explore the sample form](example/src/App.tsx) · [Use FormProvider](#stop-repeating-control)
+[Try the components](https://aranlucas.github.io/react-hook-form-mantine/) · [Explore the sample form](example/src/App.tsx) · [Use FormProvider](#use-formprovider)
 
 ![A blue thread connects a slider, a checkbox and a toggle.](docs/images/cover.jpg)
 
@@ -93,6 +93,44 @@ function CityPreview({ control }: { control: Control<Profile> }) {
   return <output>{useWatch({ control, name: "address.city" })}</output>;
 }
 ```
+
+## Use FormProvider
+
+Wrap your form in `FormProvider` when inputs live several components deep. The wrappers read
+`control` from the nearest provider. Supply the form type to check field names in each child.
+
+```tsx
+import { FormProvider, useForm } from "react-hook-form";
+import { TextInput } from "react-hook-form-mantine";
+
+type Profile = { contact: { name: string } };
+
+function ContactFields() {
+  return <TextInput<Profile> name="contact.name" label="Display name" />;
+}
+
+export function EditProfile() {
+  const form = useForm<Profile>({ defaultValues: { contact: { name: "Ada" } } });
+
+  return (
+    <FormProvider {...form}>
+      <form onSubmit={form.handleSubmit((values) => form.reset(values))}>
+        <ContactFields />
+        <button type="submit">Save changes</button>
+        <button type="button" onClick={() => form.reset()}>
+          Discard edits
+        </button>
+      </form>
+    </FormProvider>
+  );
+}
+```
+
+Give every controlled field a default value so `reset()` can restore it. This example saves in
+memory. For a server-backed form, call `reset(savedProfile)` after the save succeeds. Those
+values become the new defaults for the next discard.
+
+[Try save and reset in Storybook](https://aranlucas.github.io/react-hook-form-mantine/?path=/story/recipes-formprovider--edit-profile) · [View the tested example](src/recipes/FormProvider.stories.tsx)
 
 ## Bind your own input
 
