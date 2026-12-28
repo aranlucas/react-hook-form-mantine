@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { ChipGroupDisabledContext } from "./ChipGroup/ChipGroupDisabledContext";
+import { ChipGroupContext } from "./ChipGroup/ChipGroupContext";
 import { useFieldController } from "../internal/useFieldController";
 import { type UseControllerProps, type FieldValues } from "react-hook-form";
 import {
@@ -26,9 +26,18 @@ export function Chip<T extends FieldValues>(props: ChipProps<T>) {
 Chip.Group = ChipGroup;
 
 const ChipItem = factory<ChipFactory>((props) => {
-  const groupDisabled = useContext(ChipGroupDisabledContext);
+  const group = useContext(ChipGroupContext);
 
-  return <$Chip {...props} disabled={groupDisabled ? true : props.disabled} />;
+  return (
+    <$Chip
+      {...props}
+      disabled={group?.disabled ? true : props.disabled}
+      onBlur={(event) => {
+        group?.onBlur(event);
+        props.onBlur?.(event);
+      }}
+    />
+  );
 });
 
 ChipItem.classes = $Chip.classes;
