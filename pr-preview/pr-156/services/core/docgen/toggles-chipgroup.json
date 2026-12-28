@@ -1,0 +1,385 @@
+{
+  "components": {
+    "toggles-chipgroup": {
+      "id": "toggles-chipgroup",
+      "path": "./src/Chip/ChipGroup/ChipGroup.stories.tsx",
+      "name": "ChipGroup",
+      "description": "Chip group that manages selection state via react-hook-form. Children should use `Chip.Item`, not the wrapped `Chip` component.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ChipGroup",
+        "exportName": "ChipGroup",
+        "filePath": "src/Chip/ChipGroup/ChipGroup.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string",
+              "declared": "Path<T> & (string | undefined)"
+            },
+            "description": "Form field name for single-select groups. Generated when omitted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              },
+              {
+                "name": "ChipGroupProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              }
+            ]
+          },
+          "rules": {
+            "name": "rules",
+            "required": false,
+            "type": {
+              "name": "Omit<RegisterOptions<T, Path<T>>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "shouldUnregister": {
+            "name": "shouldUnregister",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "any",
+              "declared": "PathValueImpl<T, Path<T>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "control": {
+            "name": "control",
+            "required": false,
+            "type": {
+              "name": "Control<T, any, T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "exact": {
+            "name": "exact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UseControllerProps",
+              "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/types/controller.d.ts"
+              }
+            ]
+          },
+          "multiple": {
+            "name": "multiple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If set, multiple values can be selected",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipGroupProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ChipGroupProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string | string[]) => void"
+            },
+            "description": "Called with the selected value or an array of selected values when `multiple` is set.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipGroupProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ChipGroupProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "`Chip` components and any other elements",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipGroupProps",
+              "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ChipGroupProps",
+                "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": "Called when a Chip.Item input loses focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipGroupProps",
+              "fileName": "src/Chip/ChipGroup/ChipGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Chip/ChipGroup/ChipGroup.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T extends FieldValues"
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "Form field name for single-select groups. Generated when omitted.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rules": {
+          "name": "rules",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<RegisterOptions<T, Path<T>>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<RegisterOptions<T, Path<T>>, \"disabled\" | \"valueAsNumber\" | \"valueAsDate\" | \"setValueAs\">"
+            }
+          }
+        },
+        "shouldUnregister": {
+          "name": "shouldUnregister",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "control": {
+          "name": "control",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Control<T, any, T>"
+          },
+          "table": {
+            "type": {
+              "summary": "Control<T, any, T>"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "exact": {
+          "name": "exact",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "multiple": {
+          "name": "multiple",
+          "description": "If set, multiple values can be selected",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called with the selected value or an array of selected values when `multiple` is set.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string | string[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string | string[]) => void"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "`Chip` components and any other elements",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "Called when a Chip.Item input loses focus.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLInputElement>"
+            }
+          }
+        }
+      }
+    }
+  }
+}
