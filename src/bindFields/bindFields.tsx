@@ -10,6 +10,8 @@ import type { FileInput, FileInputProps } from "../FileInput/FileInput.js";
 // `never` accepts any props without `any`; the precise props come back through `infer`.
 type FieldComponent = (props: never) => ReactNode;
 
+type GroupedField = FieldComponent & { Group: FieldComponent; Item: unknown };
+
 type FieldComponents = Record<string, FieldComponent>;
 
 // Distributes, so a component whose props are a union keeps that union.
@@ -21,8 +23,7 @@ type BoundProps<P, T extends FieldValues, TName extends FieldPath<T>> = InputPro
 type IsSame<A, B> =
   (<X>() => X extends A ? 1 : 2) extends <X>() => X extends B ? 1 : 2 ? true : false;
 
-/** One input after `bindFields`: the same props without `control`, and `name` checked against the form. */
-export type BoundField<C extends FieldComponent, T extends FieldValues> =
+type BoundInput<C extends FieldComponent, T extends FieldValues> =
   // Inferring props erases a component's own type parameters. FileInput is the only wrapper with one.
   IsSame<C, typeof FileInput> extends true
     ? <TName extends FieldPath<T>, Multiple extends boolean = false>(
@@ -31,6 +32,11 @@ export type BoundField<C extends FieldComponent, T extends FieldValues> =
     : C extends (props: infer P) => ReactNode
       ? <TName extends FieldPath<T>>(props: BoundProps<P, T, TName>) => ReactNode
       : never;
+
+/** Inputs and their groups get a checked name and a bound control. Items stay unbound. */
+export type BoundField<C extends FieldComponent, T extends FieldValues> = C extends GroupedField
+  ? BoundInput<C, T> & { Group: BoundInput<C["Group"], T>; Item: C["Item"] }
+  : BoundInput<C, T>;
 
 /** What `bindFields` returns for the components `C` and the form values `T`. */
 export type BoundFields<C extends FieldComponents, T extends FieldValues> = {
@@ -57,6 +63,11 @@ type BoundComponent = ComponentType<Omit<UseControllerProps, "control">>;
 // pair gets one bound component for as long as the form lives.
 const boundByControl = new WeakMap<Control, WeakMap<FieldComponent, BoundComponent>>();
 
+function hasGroup(component: FieldComponent): component is GroupedField {
+  // oxlint-disable-next-line anti-slop/no-runtime-typeof -- Custom inputs can have unrelated statics. Only bind a callable group.
+  return "Group" in component && "Item" in component && typeof component.Group === "function";
+}
+
 function bindField(control: Control, component: FieldComponent): BoundComponent {
   const bound = boundByControl.get(control) ?? new WeakMap<FieldComponent, BoundComponent>();
   const existing = bound.get(component);
@@ -73,6 +84,11 @@ function bindField(control: Control, component: FieldComponent): BoundComponent 
 
   Bound.displayName = `Bound(${Component.displayName ?? Component.name})`;
   boundByControl.set(control, bound.set(component, Bound));
+
+  // Only the group registers with the form. Its items read the selection from Mantine context.
+  if (hasGroup(component)) {
+    Object.assign(Bound, { Group: bindField(control, component.Group), Item: component.Item });
+  }
 
   return Bound;
 }
