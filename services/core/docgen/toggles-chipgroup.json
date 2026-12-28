@@ -206,6 +206,25 @@
                 "fileName": "node_modules/.pnpm/@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19.3.1__react@19.3.1__@_6511f6910f3b4a0860ac294ee42cd8b1/node_modules/@mantine/core/lib/components/Chip/ChipGroup/ChipGroup.d.ts"
               }
             ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": "Called when a Chip.Item input loses focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipGroupProps",
+              "fileName": "src/Chip/ChipGroup/ChipGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Chip/ChipGroup/ChipGroup.tsx"
+              }
+            ]
           }
         },
         "typeParams": "T extends FieldValues"
@@ -343,6 +362,20 @@
           "table": {
             "type": {
               "summary": "ReactNode"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "Called when a Chip.Item input loses focus.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLInputElement>"
             }
           }
         }

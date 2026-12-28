@@ -620,13 +620,13 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">2/46 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">40/46 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/46 without API description</a><span class="filter-pill ok" aria-disabled="true">86 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">2/47 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">40/47 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/47 without API description</a><span class="filter-pill ok" aria-disabled="true">87 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
   <div class="wrap">
     <div class="note ok" style="margin-bottom: 16px;">
-              Using <code>react-component-meta</code>. Generation took <strong>0.1s</strong>.
+              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
             </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
@@ -2460,7 +2460,7 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ChipGroup</h2>
       <div class="badges">
-        <label for="c-7-toggles-chipgroup-props" class="badge ok as-toggle">10 prop types</label>
+        <label for="c-7-toggles-chipgroup-props" class="badge ok as-toggle">11 prop types</label>
         
         <label for="c-7-toggles-chipgroup-stories" class="badge ok as-toggle">2 stories</label>
         
@@ -2489,7 +2489,7 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">10 prop types</span>
+              <span class="badge ok">11 prop types</span>
             </div>
             <pre><code>Component: src/Chip/ChipGroup/ChipGroup.tsx::ChipGroup</code></pre>
             <pre><code>Props:</code></pre>
@@ -2515,6 +2515,11 @@ multiple?: boolean
  * Form field name for single-select groups. Generated when omitted.
  */
 name: string
+
+/**
+ * Called when a Chip.Item input loses focus.
+ */
+onBlur?: FocusEventHandler&lt;HTMLInputElement&gt;
 
 /**
  * Called with the selected value or an array of selected values when `multiple` is set.
@@ -11850,6 +11855,129 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
   </div>
 </article>
 <article
+  id="recipes-formprovider"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="ProfileEditor">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> ProfileEditor</h2>
+      <div class="badges">
+        <label for="c-29-recipes-formprovider-props" class="badge ok as-toggle">20 prop types</label>
+        
+        <label for="c-29-recipes-formprovider-stories" class="badge ok as-toggle">1 story</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/recipes/FormProvider.stories.tsx">recipes-formprovider · ./src/recipes/FormProvider.stories.tsx</div>
+    
+    <div class="hint">Provides all `useForm` methods to the component tree via React Context.
+Pair with `useFormContext` to consume them in any descendant.</div>
+    <div class="kv"><span class="chip">see: [API](https://react-hook-form.com/docs/useformcontext)</span><span class="chip">example: ```tsx
+&lt;FormProvider {...methods}&gt;
+  &lt;form onSubmit={methods.handleSubmit(onSubmit)}&gt;{children}&lt;/form&gt;
+&lt;/FormProvider&gt;
+```</span></div>
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-29-recipes-formprovider-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-29-recipes-formprovider-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">20 prop types</span>
+            </div>
+            <pre><code>Component: node_modules/.pnpm/react-hook-form@7.94.0_@types+react@19.3.4_react@19.3.1/node_modules/react-hook-form/dist/index.esm.mjs::FormProvider</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>children: ReactNode | ReactNode[]
+
+clearErrors: UseFormClearErrors&lt;TFieldValues&gt;
+
+control: Control&lt;TFieldValues, TContext, TTransformedValues&gt;
+
+formState: FormState&lt;TFieldValues&gt;
+
+getErrors: UseFormGetErrors&lt;TFieldValues&gt;
+
+getFieldState: UseFormGetFieldState&lt;TFieldValues&gt;
+
+getValues: UseFormGetValues&lt;TFieldValues&gt;
+
+handleSubmit: UseFormHandleSubmit&lt;TFieldValues, TTransformedValues&gt;
+
+register: UseFormRegister&lt;TFieldValues&gt;
+
+reset: UseFormReset&lt;TFieldValues&gt;
+
+resetDefaultValues: UseFormResetDefaultValues&lt;TFieldValues&gt;
+
+resetField: UseFormResetField&lt;TFieldValues&gt;
+
+setError: UseFormSetError&lt;TFieldValues&gt;
+
+setFocus: UseFormSetFocus&lt;TFieldValues&gt;
+
+setValue: UseFormSetValue&lt;TFieldValues&gt;
+
+setValues: UseFormSetValues&lt;TFieldValues&gt;
+
+subscribe: UseFormSubscribe&lt;TFieldValues&gt;
+
+trigger: UseFormTrigger&lt;TFieldValues&gt;
+
+unregister: UseFormUnregister&lt;TFieldValues&gt;
+
+watch: UseFormWatch&lt;TFieldValues&gt;</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Button, Group, Stack, Text, Title } from '@mantine/core';
+import { Checkbox, FormProvider, TextInput } from 'react-hook-form';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Edit profile</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const EditProfile = () =&gt; &lt;FormProvider /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="toggles-radio"
   class="card 
   no-error
@@ -11864,9 +11992,9 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Radio</h2>
       <div class="badges">
-        <label for="c-29-toggles-radio-props" class="badge ok as-toggle">35 prop types</label>
+        <label for="c-30-toggles-radio-props" class="badge ok as-toggle">35 prop types</label>
         
-        <label for="c-29-toggles-radio-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-30-toggles-radio-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -11880,10 +12008,10 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-29-toggles-radio-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-30-toggles-radio-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-29-toggles-radio-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-30-toggles-radio-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -12083,9 +12211,9 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RadioGroup</h2>
       <div class="badges">
-        <label for="c-30-toggles-radiogroup-props" class="badge ok as-toggle">43 prop types</label>
+        <label for="c-31-toggles-radiogroup-props" class="badge ok as-toggle">43 prop types</label>
         
-        <label for="c-30-toggles-radiogroup-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-31-toggles-radiogroup-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -12099,10 +12227,10 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-30-toggles-radiogroup-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-31-toggles-radiogroup-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-30-toggles-radiogroup-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-31-toggles-radiogroup-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -12381,9 +12509,9 @@ import { Radio, RadioGroup } from 'react-hook-form-mantine';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RangeSlider</h2>
       <div class="badges">
-        <label for="c-31-sliders-rangeslider-props" class="badge ok as-toggle">22 prop types</label>
-        <label for="c-31-sliders-rangeslider-info" class="badge info as-toggle">1 info</label>
-        <label for="c-31-sliders-rangeslider-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-32-sliders-rangeslider-props" class="badge ok as-toggle">22 prop types</label>
+        <label for="c-32-sliders-rangeslider-info" class="badge info as-toggle">1 info</label>
+        <label for="c-32-sliders-rangeslider-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -12396,11 +12524,11 @@ import { Radio, RadioGroup } from 'react-hook-form-mantine';</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-31-sliders-rangeslider-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-31-sliders-rangeslider-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-32-sliders-rangeslider-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-32-sliders-rangeslider-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-31-sliders-rangeslider-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-32-sliders-rangeslider-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -12576,9 +12704,9 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Rating</h2>
       <div class="badges">
-        <label for="c-32-toggles-rating-props" class="badge ok as-toggle">34 prop types</label>
-        <label for="c-32-toggles-rating-info" class="badge info as-toggle">1 info</label>
-        <label for="c-32-toggles-rating-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-33-toggles-rating-props" class="badge ok as-toggle">34 prop types</label>
+        <label for="c-33-toggles-rating-info" class="badge info as-toggle">1 info</label>
+        <label for="c-33-toggles-rating-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -12591,11 +12719,11 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-32-toggles-rating-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-32-toggles-rating-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-33-toggles-rating-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-33-toggles-rating-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-32-toggles-rating-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-33-toggles-rating-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -12794,9 +12922,9 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SegmentedControl</h2>
       <div class="badges">
-        <label for="c-33-toggles-segmentedcontrol-props" class="badge ok as-toggle">34 prop types</label>
-        <label for="c-33-toggles-segmentedcontrol-info" class="badge info as-toggle">1 info</label>
-        <label for="c-33-toggles-segmentedcontrol-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-34-toggles-segmentedcontrol-props" class="badge ok as-toggle">34 prop types</label>
+        <label for="c-34-toggles-segmentedcontrol-info" class="badge info as-toggle">1 info</label>
+        <label for="c-34-toggles-segmentedcontrol-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -12809,11 +12937,11 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-33-toggles-segmentedcontrol-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-33-toggles-segmentedcontrol-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-34-toggles-segmentedcontrol-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-34-toggles-segmentedcontrol-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-33-toggles-segmentedcontrol-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-34-toggles-segmentedcontrol-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -13059,9 +13187,9 @@ import { SegmentedControl } from 'react-hook-form-mantine';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Select</h2>
       <div class="badges">
-        <label for="c-34-combobox-select-props" class="badge ok as-toggle">92 prop types</label>
-        <label for="c-34-combobox-select-info" class="badge info as-toggle">1 info</label>
-        <label for="c-34-combobox-select-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-35-combobox-select-props" class="badge ok as-toggle">92 prop types</label>
+        <label for="c-35-combobox-select-info" class="badge info as-toggle">1 info</label>
+        <label for="c-35-combobox-select-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -13074,11 +13202,11 @@ import { SegmentedControl } from 'react-hook-form-mantine';</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-34-combobox-select-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-34-combobox-select-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-35-combobox-select-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-35-combobox-select-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-34-combobox-select-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-35-combobox-select-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -13632,9 +13760,9 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Slider</h2>
       <div class="badges">
-        <label for="c-35-sliders-slider-props" class="badge ok as-toggle">49 prop types</label>
-        <label for="c-35-sliders-slider-info" class="badge info as-toggle">1 info</label>
-        <label for="c-35-sliders-slider-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-36-sliders-slider-props" class="badge ok as-toggle">49 prop types</label>
+        <label for="c-36-sliders-slider-info" class="badge info as-toggle">1 info</label>
+        <label for="c-36-sliders-slider-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -13647,11 +13775,11 @@ wrapperProps?: WrapperProps</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-35-sliders-slider-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-35-sliders-slider-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-36-sliders-slider-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-36-sliders-slider-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-35-sliders-slider-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-36-sliders-slider-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -13938,9 +14066,9 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Switch</h2>
       <div class="badges">
-        <label for="c-36-toggles-switch-props" class="badge ok as-toggle">36 prop types</label>
-        <label for="c-36-toggles-switch-info" class="badge info as-toggle">1 info</label>
-        <label for="c-36-toggles-switch-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-37-toggles-switch-props" class="badge ok as-toggle">36 prop types</label>
+        <label for="c-37-toggles-switch-info" class="badge info as-toggle">1 info</label>
+        <label for="c-37-toggles-switch-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -13953,11 +14081,11 @@ visibleFrom?: MantineBreakpoint | undefined</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-36-toggles-switch-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-36-toggles-switch-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-37-toggles-switch-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-37-toggles-switch-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-36-toggles-switch-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-37-toggles-switch-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -14186,9 +14314,9 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SwitchGroup</h2>
       <div class="badges">
-        <label for="c-37-toggles-switchgroup-props" class="badge ok as-toggle">46 prop types</label>
-        <label for="c-37-toggles-switchgroup-info" class="badge info as-toggle">1 info</label>
-        <label for="c-37-toggles-switchgroup-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-38-toggles-switchgroup-props" class="badge ok as-toggle">46 prop types</label>
+        <label for="c-38-toggles-switchgroup-info" class="badge info as-toggle">1 info</label>
+        <label for="c-38-toggles-switchgroup-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -14201,11 +14329,11 @@ wrapperProps?: ClassAttributes&lt;HTMLDivElement&gt; &amp; HTMLAttributes&lt;HTM
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-37-toggles-switchgroup-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-37-toggles-switchgroup-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-38-toggles-switchgroup-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-38-toggles-switchgroup-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-37-toggles-switchgroup-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-38-toggles-switchgroup-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -14478,9 +14606,9 @@ import { Switch, SwitchGroup } from 'react-hook-form-mantine';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TagsInput</h2>
       <div class="badges">
-        <label for="c-38-combobox-tagsinput-props" class="badge ok as-toggle">95 prop types</label>
-        <label for="c-38-combobox-tagsinput-info" class="badge info as-toggle">1 info</label>
-        <label for="c-38-combobox-tagsinput-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-39-combobox-tagsinput-props" class="badge ok as-toggle">95 prop types</label>
+        <label for="c-39-combobox-tagsinput-info" class="badge info as-toggle">1 info</label>
+        <label for="c-39-combobox-tagsinput-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -14493,11 +14621,11 @@ import { Switch, SwitchGroup } from 'react-hook-form-mantine';</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-38-combobox-tagsinput-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-38-combobox-tagsinput-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-39-combobox-tagsinput-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-39-combobox-tagsinput-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-38-combobox-tagsinput-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-39-combobox-tagsinput-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -15026,9 +15154,9 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Textarea</h2>
       <div class="badges">
-        <label for="c-39-inputs-textarea-props" class="badge ok as-toggle">65 prop types</label>
-        <label for="c-39-inputs-textarea-info" class="badge info as-toggle">1 info</label>
-        <label for="c-39-inputs-textarea-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-40-inputs-textarea-props" class="badge ok as-toggle">65 prop types</label>
+        <label for="c-40-inputs-textarea-info" class="badge info as-toggle">1 info</label>
+        <label for="c-40-inputs-textarea-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -15041,11 +15169,11 @@ wrapperProps?: WrapperProps</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-39-inputs-textarea-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-39-inputs-textarea-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-40-inputs-textarea-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-40-inputs-textarea-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-39-inputs-textarea-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-40-inputs-textarea-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -15432,9 +15560,9 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TextInput</h2>
       <div class="badges">
-        <label for="c-40-inputs-textinput-props" class="badge ok as-toggle">58 prop types</label>
-        <label for="c-40-inputs-textinput-info" class="badge info as-toggle">1 info</label>
-        <label for="c-40-inputs-textinput-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-41-inputs-textinput-props" class="badge ok as-toggle">58 prop types</label>
+        <label for="c-41-inputs-textinput-info" class="badge info as-toggle">1 info</label>
+        <label for="c-41-inputs-textinput-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -15447,11 +15575,11 @@ wrapperProps?: WrapperProps</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-40-inputs-textinput-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-40-inputs-textinput-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-41-inputs-textinput-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-41-inputs-textinput-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-40-inputs-textinput-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-41-inputs-textinput-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -15813,9 +15941,9 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TimeInput</h2>
       <div class="badges">
-        <label for="c-41-dates-timeinput-props" class="badge ok as-toggle">61 prop types</label>
-        <label for="c-41-dates-timeinput-info" class="badge info as-toggle">1 info</label>
-        <label for="c-41-dates-timeinput-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-42-dates-timeinput-props" class="badge ok as-toggle">61 prop types</label>
+        <label for="c-42-dates-timeinput-info" class="badge info as-toggle">1 info</label>
+        <label for="c-42-dates-timeinput-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -15828,11 +15956,11 @@ wrapperProps?: WrapperProps</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-41-dates-timeinput-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-41-dates-timeinput-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-42-dates-timeinput-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-42-dates-timeinput-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-41-dates-timeinput-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-42-dates-timeinput-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -16185,9 +16313,9 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TimePicker</h2>
       <div class="badges">
-        <label for="c-42-dates-timepicker-props" class="badge ok as-toggle">58 prop types</label>
-        <label for="c-42-dates-timepicker-info" class="badge info as-toggle">1 info</label>
-        <label for="c-42-dates-timepicker-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-43-dates-timepicker-props" class="badge ok as-toggle">58 prop types</label>
+        <label for="c-43-dates-timepicker-info" class="badge info as-toggle">1 info</label>
+        <label for="c-43-dates-timepicker-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -16200,11 +16328,11 @@ wrapperProps?: WrapperProps</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-42-dates-timepicker-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-42-dates-timepicker-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-43-dates-timepicker-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-43-dates-timepicker-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-42-dates-timepicker-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-43-dates-timepicker-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -16538,9 +16666,9 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TreeSelect</h2>
       <div class="badges">
-        <label for="c-43-combobox-treeselect-props" class="badge ok as-toggle">58 prop types</label>
-        <label for="c-43-combobox-treeselect-info" class="badge info as-toggle">1 info</label>
-        <label for="c-43-combobox-treeselect-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-44-combobox-treeselect-props" class="badge ok as-toggle">58 prop types</label>
+        <label for="c-44-combobox-treeselect-info" class="badge info as-toggle">1 info</label>
+        <label for="c-44-combobox-treeselect-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -16553,11 +16681,11 @@ wrapperProps?: WrapperProps</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-43-combobox-treeselect-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-43-combobox-treeselect-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-44-combobox-treeselect-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-44-combobox-treeselect-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-43-combobox-treeselect-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-44-combobox-treeselect-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -16901,9 +17029,9 @@ wrapperProps?: WrapperProps</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> YearPicker</h2>
       <div class="badges">
-        <label for="c-44-dates-yearpicker-props" class="badge ok as-toggle">60 prop types</label>
-        <label for="c-44-dates-yearpicker-info" class="badge info as-toggle">1 info</label>
-        <label for="c-44-dates-yearpicker-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-45-dates-yearpicker-props" class="badge ok as-toggle">60 prop types</label>
+        <label for="c-45-dates-yearpicker-info" class="badge info as-toggle">1 info</label>
+        <label for="c-45-dates-yearpicker-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -16916,11 +17044,11 @@ wrapperProps?: WrapperProps</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-44-dates-yearpicker-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-44-dates-yearpicker-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-45-dates-yearpicker-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-45-dates-yearpicker-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-44-dates-yearpicker-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-45-dates-yearpicker-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -17258,9 +17386,9 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> YearPickerInput</h2>
       <div class="badges">
-        <label for="c-45-dates-yearpickerinput-props" class="badge ok as-toggle">108 prop types</label>
-        <label for="c-45-dates-yearpickerinput-info" class="badge info as-toggle">1 info</label>
-        <label for="c-45-dates-yearpickerinput-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-46-dates-yearpickerinput-props" class="badge ok as-toggle">108 prop types</label>
+        <label for="c-46-dates-yearpickerinput-info" class="badge info as-toggle">1 info</label>
+        <label for="c-46-dates-yearpickerinput-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -17273,11 +17401,11 @@ import { calendarAriaLabels } from '../../.storybook/a11y';</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-45-dates-yearpickerinput-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-45-dates-yearpickerinput-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-46-dates-yearpickerinput-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-46-dates-yearpickerinput-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-45-dates-yearpickerinput-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-46-dates-yearpickerinput-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
