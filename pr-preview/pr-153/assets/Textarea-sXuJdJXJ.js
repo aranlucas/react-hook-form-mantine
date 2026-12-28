@@ -1,1 +1,0 @@
-import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{xn as r}from"./iframe-BOokc6V-.js";import{n as e,t}from"./Textarea-C671fbVr.js";import{n as i,t as a}from"./useFieldController-Ch3BoFcw.js";function o(n){let{field:r,fieldState:e,props:a}=i(n);return s.jsx(t,{...r,error:e.error?.message,...a})}var s;function c(){return(c=n((()=>{a(),e(),s=r()})))()}export{c as n,o as t};

@@ -1,1 +1,0 @@
-import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t}from"./primitive-CrRAfrC-.js";function e(n,e){return t(n)?n:t(e)?e:n.currentTarget.value}function r(){return(r=n((()=>{})))()}export{r as n,e as t};

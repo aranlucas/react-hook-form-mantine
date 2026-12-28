@@ -1,1 +1,0 @@
-import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{Bn as t,zn as e}from"./iframe-BOokc6V-.js";var r,i;function a(){return(a=n((()=>{e(),t(),{expect:r}=__STORYBOOK_MODULE_TEST__,i=n=>async({canvas:t,userEvent:e})=>{await e.click(t.getByRole(`button`,{name:`Submit`})),await r(await t.findByText(n)).toBeVisible()}})))()}export{i as n,a as t};
