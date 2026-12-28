@@ -15,7 +15,24 @@ import type * as PackageEntry from "../../src/index.ts";
 const consumerDir = inject("consumerDir");
 
 const consumerSource = `import { useForm } from "react-hook-form";
-import { bindFields, TextInput, useFieldController } from "react-hook-form-mantine";
+import {
+  bindFields, DatePickerInput, MonthPicker, TextInput, useFieldController, YearPickerInput,
+} from "react-hook-form-mantine";
+
+type Schedule = { day: string | null; months: string[]; years: [string | null, string | null] };
+
+export function Pickers() {
+  const { control } = useForm<Schedule>();
+  return (
+    <>
+      <DatePickerInput control={control} name="day" onChange={(day) => day?.trim()} />
+      <MonthPicker<Schedule> name="months" type="multiple" onChange={(months) => months.map((m) => m.trim())} />
+      <YearPickerInput<Schedule> name="years" type="range" onChange={([start, end]) => start ?? end} />
+      {/* @ts-expect-error A range has exactly two endpoints. */}
+      <DatePickerInput name="years" type="range" onChange={(range) => range[2]} />
+    </>
+  );
+}
 
 export function Example() {
   const { control } = useForm<{ name: string }>({ defaultValues: { name: "Ada" } });
