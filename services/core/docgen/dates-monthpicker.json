@@ -316,94 +316,6 @@
               }
             ]
           },
-          "type": {
-            "name": "type",
-            "required": false,
-            "type": {
-              "name": "enum",
-              "raw": "\"default\" | \"multiple\" | \"range\"",
-              "value": [
-                {
-                  "value": "\"default\""
-                },
-                {
-                  "value": "\"multiple\""
-                },
-                {
-                  "value": "\"range\""
-                }
-              ]
-            },
-            "description": "Picker type: range, multiple or default",
-            "defaultValue": null,
-            "parent": {
-              "name": "PickerBaseProps",
-              "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "PickerBaseProps",
-                "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
-              }
-            ]
-          },
-          "onChange": {
-            "name": "onChange",
-            "required": false,
-            "type": {
-              "name": "(value: string | string[] | DatesRangeValue<string> | null) => void"
-            },
-            "description": "Called when value changes",
-            "defaultValue": null,
-            "parent": {
-              "name": "PickerBaseProps",
-              "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "PickerBaseProps",
-                "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
-              }
-            ]
-          },
-          "allowDeselect": {
-            "name": "allowDeselect",
-            "required": false,
-            "type": {
-              "name": "boolean"
-            },
-            "description": "Determines whether user can deselect the date by clicking on selected item, applicable only when type=\"default\"",
-            "defaultValue": null,
-            "parent": {
-              "name": "PickerBaseProps",
-              "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "PickerBaseProps",
-                "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
-              }
-            ]
-          },
-          "allowSingleDateInRange": {
-            "name": "allowSingleDateInRange",
-            "required": false,
-            "type": {
-              "name": "boolean"
-            },
-            "description": "Determines whether a single day can be selected as range, applicable only when type=\"range\"",
-            "defaultValue": null,
-            "parent": {
-              "name": "PickerBaseProps",
-              "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "PickerBaseProps",
-                "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
-              }
-            ]
-          },
           "__staticSelector": {
             "name": "__staticSelector",
             "required": false,
@@ -1176,6 +1088,63 @@
               }
             ]
           },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string | null) => void"
+            },
+            "description": "Called when value changes",
+            "defaultValue": null,
+            "parent": {
+              "name": "PickerBaseProps",
+              "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PickerBaseProps",
+                "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
+              }
+            ]
+          },
+          "allowDeselect": {
+            "name": "allowDeselect",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether user can deselect the date by clicking on selected item, applicable only when type=\"default\"",
+            "defaultValue": null,
+            "parent": {
+              "name": "PickerBaseProps",
+              "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PickerBaseProps",
+                "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
+              }
+            ]
+          },
+          "allowSingleDateInRange": {
+            "name": "allowSingleDateInRange",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines whether a single day can be selected as range, applicable only when type=\"range\"",
+            "defaultValue": null,
+            "parent": {
+              "name": "PickerBaseProps",
+              "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "PickerBaseProps",
+                "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/types/PickerBaseProps.d.ts"
+              }
+            ]
+          },
           "decadeLabelFormat": {
             "name": "decadeLabelFormat",
             "required": false,
@@ -1407,6 +1376,31 @@
               {
                 "name": "MonthPickerProps",
                 "fileName": "node_modules/.pnpm/@mantine+dates@9.9.2_@mantine+core@9.9.2_@mantine+hooks@9.9.2_react-dom@19.3.1_react@19_77016e5b2fc483eb17039dfaff1084a0/node_modules/@mantine/dates/lib/components/MonthPicker/MonthPicker.d.ts"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PickerProps",
+              "fileName": "src/DatePicker/PickerProps.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/DatePicker/PickerProps.ts"
               }
             ]
           }
@@ -1647,65 +1641,6 @@
           "table": {
             "type": {
               "summary": "BoxMod | undefined"
-            }
-          }
-        },
-        "type": {
-          "name": "type",
-          "description": "Picker type: range, multiple or default",
-          "type": {
-            "required": false,
-            "raw": "\"default\" | \"multiple\" | \"range\"",
-            "name": "enum",
-            "value": [
-              "default",
-              "multiple",
-              "range"
-            ]
-          },
-          "table": {
-            "type": {
-              "summary": "\"default\" | \"multiple\" | \"range\""
-            }
-          }
-        },
-        "onChange": {
-          "name": "onChange",
-          "description": "Called when value changes",
-          "type": {
-            "required": false,
-            "name": "function",
-            "value": "(value: string | string[] | DatesRangeValue<string> | null) => void"
-          },
-          "table": {
-            "type": {
-              "summary": "(value: string | string[] | DatesRangeValue<string> | null) => void"
-            }
-          }
-        },
-        "allowDeselect": {
-          "name": "allowDeselect",
-          "description": "Determines whether user can deselect the date by clicking on selected item, applicable only when type=\"default\"",
-          "type": {
-            "required": false,
-            "name": "boolean"
-          },
-          "table": {
-            "type": {
-              "summary": "boolean"
-            }
-          }
-        },
-        "allowSingleDateInRange": {
-          "name": "allowSingleDateInRange",
-          "description": "Determines whether a single day can be selected as range, applicable only when type=\"range\"",
-          "type": {
-            "required": false,
-            "name": "boolean"
-          },
-          "table": {
-            "type": {
-              "summary": "boolean"
             }
           }
         },
@@ -2257,6 +2192,46 @@
             }
           }
         },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called when value changes",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string | null) => void"
+            }
+          }
+        },
+        "allowDeselect": {
+          "name": "allowDeselect",
+          "description": "Determines whether user can deselect the date by clicking on selected item, applicable only when type=\"default\"",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "allowSingleDateInRange": {
+          "name": "allowSingleDateInRange",
+          "description": "Determines whether a single day can be selected as range, applicable only when type=\"range\"",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
         "decadeLabelFormat": {
           "name": "decadeLabelFormat",
           "description": "`dayjs` format for decade label or a function that returns decade label based on the date value",
@@ -2430,6 +2405,23 @@
           "table": {
             "type": {
               "summary": "(date: string) => void"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"default\"",
+            "name": "enum",
+            "value": [
+              "default"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\""
             }
           }
         }
