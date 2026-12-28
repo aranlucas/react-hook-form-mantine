@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";function t(n,t){let e=t.trim().toLowerCase();if(e===``)return;let r=Object.values(n).filter(n=>!n.disabled&&n.label.trim().toLowerCase()===e);return r.length===1?r[0]:void 0}function e(){return(e=n((()=>{})))()}export{e as n,t};
