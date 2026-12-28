@@ -1,3 +1,4 @@
+import type { AnyPickerProps, PickerProps } from "../DatePicker/PickerProps.js";
 import { useFieldController } from "../internal/useFieldController";
 import { type FieldValues, type UseControllerProps } from "react-hook-form";
 import {
@@ -6,10 +7,24 @@ import {
   type MonthPickerProps as $MonthPickerProps,
 } from "@mantine/dates";
 
-export type MonthPickerProps<T extends FieldValues> = UseControllerProps<T> &
-  Omit<$MonthPickerProps<DatePickerType>, "value" | "defaultValue">;
+export type MonthPickerProps<
+  T extends FieldValues,
+  Mode extends DatePickerType = DatePickerType,
+> = UseControllerProps<T> & PickerProps<$MonthPickerProps<DatePickerType>, Mode>;
 
-export function MonthPicker<T extends FieldValues>(props: MonthPickerProps<T>) {
+export function MonthPicker<T extends FieldValues>(
+  props: MonthPickerProps<T, "default">,
+): React.JSX.Element;
+export function MonthPicker<T extends FieldValues>(
+  props: MonthPickerProps<T, "multiple">,
+): React.JSX.Element;
+export function MonthPicker<T extends FieldValues>(
+  props: MonthPickerProps<T, "range">,
+): React.JSX.Element;
+export function MonthPicker<T extends FieldValues, Mode extends DatePickerType = DatePickerType>(
+  props: MonthPickerProps<T, Mode>,
+): React.JSX.Element;
+export function MonthPicker<T extends FieldValues>(props: AnyPickerProps<MonthPickerProps<T>>) {
   const { field, props: inputProps } = useFieldController(props);
 
   return <$MonthPicker {...field} {...inputProps} />;
