@@ -38,7 +38,7 @@ jobs:
           manifest-file: .release-please-manifest.json
 
   # Tests and builds the release tag without write tokens. The publish job publishes this job's
-  # dist, so the only third-party code it runs is npm.
+  # dist without running package lifecycle scripts.
   build:
     name: Verify and build
     needs: release-please
@@ -103,10 +103,8 @@ jobs:
           name: dist
           path: dist
       - name: Publish
-        env:
-          # npm publishes the downloaded dist as is: no prepublishOnly rebuild, no other npm scripts.
-          npm_config_ignore_scripts: "true"
-        run: npm publish --provenance --access public
+        # The release tag is checked out in detached HEAD state.
+        run: pnpm publish --no-git-checks --provenance --access public --ignore-scripts
 
   # Main's Storybook is documented as the live site, so it deploys on every push to main, not only
   # on a release. It does not wait for the release jobs.
