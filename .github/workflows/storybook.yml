@@ -1,13 +1,13 @@
 name: Storybook
 
 # GitHub Pages serves the gh-pages branch: main's Storybook at the root (deployed by the Release
-# workflow), and each pull request's at /pr-preview/pr-<number>/. Previews are removed when their
-# pull request closes.
+# workflow), and each pull request's at /pr-preview/pr-<number>/. The cleanup workflow removes
+# previews when pull requests close, including drafts.
 
 on:
   pull_request:
     branches: ["main"]
-    types: [opened, synchronize, reopened, ready_for_review, closed]
+    types: [opened, synchronize, reopened, ready_for_review]
 
 permissions:
   contents: read
@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.event.action != 'closed' && github.event.pull_request.draft != true
+    if: github.event.pull_request.draft != true
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -50,9 +50,8 @@ jobs:
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
       github.event.pull_request.user.login != 'dependabot[bot]' &&
-      !cancelled() &&
-      (github.event.action == 'closed' ||
-       (github.event.pull_request.draft != true && needs.build.result == 'success'))
+      github.event.pull_request.draft != true &&
+      !cancelled() && needs.build.result == 'success'
     needs: build
     runs-on: ubuntu-latest
     permissions:
@@ -61,20 +60,19 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          # Only the artifact is deployed. Cleanup must also work after the head branch is deleted.
+          # Deploy only the build artifact, with the checkout pinned to the base.
           ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
       - name: Download Storybook
-        if: github.event.action != 'closed'
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: storybook
           path: storybook-static
-      - name: Deploy or remove the preview
+      - name: Deploy the preview
         uses: rossjrw/pr-preview-action@873417d2df72380da1f3978378fb58560bcde976 # v1.8.2
         with:
           # Auto mode ignores ready_for_review.
-          action: ${{ github.event.action == 'closed' && 'remove' || 'deploy' }}
+          action: deploy
           source-dir: storybook-static
           preview-branch: gh-pages
           umbrella-dir: pr-preview
