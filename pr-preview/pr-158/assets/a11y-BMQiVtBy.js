@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";var t;function e(){return(e=n((()=>{t={nextMonth:`Next month`,previousMonth:`Previous month`,nextYear:`Next year`,previousYear:`Previous year`,nextDecade:`Next decade`,previousDecade:`Previous decade`}})))()}export{e as n,t};
