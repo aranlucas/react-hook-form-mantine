@@ -1,0 +1,107 @@
+{
+  "components": {
+    "toggles-checkboxgroup": {
+      "id": "toggles-checkboxgroup",
+      "name": "CheckboxGroup",
+      "path": "./src/Checkbox/CheckBoxGroup/CheckBoxGroup.stories.tsx",
+      "import": "import { Checkbox, CheckboxGroup } from 'react-hook-form-mantine';\nimport { Group } from '@mantine/core';",
+      "stories": {
+        "toggles-checkboxgroup--primary": {
+          "id": "toggles-checkboxgroup--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <CheckboxGroup\n    name=\"test\"\n    label=\"Select your favorite frameworks/libraries\"\n    description=\"Choose all that apply\"\n  >\n    <Group mt=\"xs\">\n      <Checkbox.Item value=\"react\" label=\"React\" />\n      <Checkbox.Item value=\"svelte\" label=\"Svelte\" />\n      <Checkbox.Item value=\"ng\" label=\"Angular\" />\n      <Checkbox.Item value=\"vue\" label=\"Vue\" />\n    </Group>\n  </CheckboxGroup>\n);",
+          "template": [
+            "const Primary = () => (\n  <CheckboxGroup",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Select your favorite frameworks/libraries\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Choose all that apply\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "description",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Group mt=\"xs\">\n      <Checkbox.Item value=\"react\" label=\"React\" />\n      <Checkbox.Item value=\"svelte\" label=\"Svelte\" />\n      <Checkbox.Item value=\"ng\" label=\"Angular\" />\n      <Checkbox.Item value=\"vue\" label=\"Vue\" />\n    </Group>",
+              "space": "\n    "
+            },
+            "\n  </CheckboxGroup>\n);"
+          ]
+        },
+        "toggles-checkboxgroup--with-validation": {
+          "id": "toggles-checkboxgroup--with-validation",
+          "name": "With Validation",
+          "snippet": "const WithValidation = () => (\n  <CheckboxGroup\n    name=\"test\"\n    label=\"Required selection\"\n    rules={{\n      required: {\n        value: true,\n        message: \"Please select at least one option\",\n      },\n    }}\n  >\n    <Group mt=\"xs\">\n      <Checkbox.Item value=\"react\" label=\"React\" />\n      <Checkbox.Item value=\"svelte\" label=\"Svelte\" />\n      <Checkbox.Item value=\"ng\" label=\"Angular\" />\n      <Checkbox.Item value=\"vue\" label=\"Vue\" />\n    </Group>\n  </CheckboxGroup>\n);",
+          "template": [
+            "const WithValidation = () => (\n  <CheckboxGroup",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Required selection\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rules",
+              "text": "\n    rules={{\n      required: {\n        value: true,\n        message: \"Please select at least one option\",\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "rules",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Group mt=\"xs\">\n      <Checkbox.Item value=\"react\" label=\"React\" />\n      <Checkbox.Item value=\"svelte\" label=\"Svelte\" />\n      <Checkbox.Item value=\"ng\" label=\"Angular\" />\n      <Checkbox.Item value=\"vue\" label=\"Vue\" />\n    </Group>",
+              "space": "\n    "
+            },
+            "\n  </CheckboxGroup>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

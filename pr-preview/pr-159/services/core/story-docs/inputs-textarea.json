@@ -1,0 +1,126 @@
+{
+  "components": {
+    "inputs-textarea": {
+      "id": "inputs-textarea",
+      "name": "Textarea",
+      "path": "./src/Textarea/Textarea.stories.tsx",
+      "import": "import { Textarea } from 'react-hook-form-mantine';",
+      "stories": {
+        "inputs-textarea--primary": {
+          "id": "inputs-textarea--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Textarea\n    name=\"test\"\n    placeholder=\"Your comment\"\n    label=\"Your comment\"\n    description=\"Share your thoughts\"\n    autosize\n    minRows={3}\n    maxRows={6}\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Your comment\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Your comment\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Share your thoughts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "autosize",
+              "text": "\n    autosize",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minRows",
+              "text": "\n    minRows={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxRows",
+              "text": "\n    maxRows={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "placeholder",
+                "label",
+                "description",
+                "autosize",
+                "minRows",
+                "maxRows"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "inputs-textarea--with-validation": {
+          "id": "inputs-textarea--with-validation",
+          "name": "With Validation",
+          "snippet": "const WithValidation = () => (\n  <Textarea\n    name=\"test\"\n    placeholder=\"Your comment\"\n    label=\"Required comment\"\n    rules={{\n      required: {\n        value: true,\n        message: \"Comment is required\",\n      },\n      minLength: {\n        value: 10,\n        message: \"Comment must be at least 10 characters\",\n      },\n    }}\n  />\n);",
+          "template": [
+            "const WithValidation = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Your comment\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Required comment\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rules",
+              "text": "\n    rules={{\n      required: {\n        value: true,\n        message: \"Comment is required\",\n      },\n      minLength: {\n        value: 10,\n        message: \"Comment must be at least 10 characters\",\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "placeholder",
+                "label",
+                "rules"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
