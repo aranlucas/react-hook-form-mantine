@@ -10,7 +10,7 @@ export default mergeConfig(
     test: {
       coverage: {
         include: ["src/**/*.{ts,tsx}"],
-        exclude: ["src/**/*.stories.tsx", "test/**", "src/index.ts"],
+        exclude: ["src/**/*.stories.tsx", "src/index.ts"],
       },
       projects: [
         {

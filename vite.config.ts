@@ -24,7 +24,7 @@ export default defineConfig({
       dts({
         entryRoot: "src",
         include: ["src"],
-        exclude: ["src/**/*.stories.tsx", "test/**", "src/stories/**"],
+        exclude: ["src/**/*.stories.tsx"],
       }),
   ],
   build: {
