@@ -1,5 +1,20 @@
 # Changelog
 
+## [5.1.0](https://github.com/aranlucas/react-hook-form-mantine/compare/v5.0.0...v5.1.0) (2027-01-01)
+
+
+### Features
+
+* preserve group and item syntax in bindFields ([#154](https://github.com/aranlucas/react-hook-form-mantine/issues/154)) ([7a28b68](https://github.com/aranlucas/react-hook-form-mantine/commit/7a28b685283ad2b53b95a0e1d7f2a196208ed80e))
+
+
+### Bug Fixes
+
+* infer picker change values from the selection mode ([#156](https://github.com/aranlucas/react-hook-form-mantine/issues/156)) ([bb0abf4](https://github.com/aranlucas/react-hook-form-mantine/commit/bb0abf4cefc7ee71832d5a8b0010929788f815bc))
+* lock disabled pickers and mark inputs invalid without a message ([#160](https://github.com/aranlucas/react-hook-form-mantine/issues/160)) ([9723a7a](https://github.com/aranlucas/react-hook-form-mantine/commit/9723a7a973e50f22fdebda7cf9821581267eef84))
+* surface radio errors and keep form values authoritative ([#150](https://github.com/aranlucas/react-hook-form-mantine/issues/150)) ([bb11b1b](https://github.com/aranlucas/react-hook-form-mantine/commit/bb11b1bd868179f8cfe5f04e4b45bb7bff9c6684))
+* validate ChipGroup when a chip loses focus ([#153](https://github.com/aranlucas/react-hook-form-mantine/issues/153)) ([36f2363](https://github.com/aranlucas/react-hook-form-mantine/commit/36f236311b046d7e6dfbcd4c5cb200e3aec6017d))
+
 ## [5.0.0](https://github.com/aranlucas/react-hook-form-mantine/compare/v4.2.0...v5.0.0) (2026-12-26)
 
 
