@@ -2,14 +2,19 @@ import { type ComponentType, type Ref, type FocusEvent, type ReactElement, creat
 import { vi } from "vitest";
 import * as fields from "@/index";
 import {
+  AlphaSlider,
   Checkbox,
   CheckboxGroup,
   ColorInput,
   DateInput,
+  DatePicker,
   DatePickerInput,
   DateTimePicker,
+  HueSlider,
+  InlineDateTimePicker,
   JsonInput,
   MaskInput,
+  MonthPicker,
   MonthPickerInput,
   PasswordInput,
   Select,
@@ -22,6 +27,7 @@ import {
   TimeInput,
   TimePicker,
   TreeSelect,
+  YearPicker,
   YearPickerInput,
 } from "@/index";
 import { act, fireEvent, renderWithForm, screen, userEvent, waitFor } from "@test/test-utils";
@@ -41,6 +47,8 @@ type ControlCase = {
   role: string;
   renderInput: (props: ControlProps) => ReactElement;
 };
+
+type DisabledFieldProps = { name: string; disabled?: boolean };
 
 type RefFieldProps = { name: string; ref: Ref<HTMLElement> };
 
@@ -399,6 +407,66 @@ describe("form errors", () => {
       await waitFor(() => {
         expect(screen.getByText(message)).toBeInTheDocument();
       });
+    },
+  );
+});
+
+describe("errors without a message", () => {
+  it.each([
+    { name: "TextInput", element: <TextInput name="test" rules={{ required: true }} /> },
+    { name: "DateInput", element: <DateInput name="test" rules={{ required: true }} /> },
+    { name: "Select", element: <Select name="test" data={["A"]} rules={{ required: true }} /> },
+  ])("$name is marked invalid until the error clears", async ({ element }) => {
+    const { form, container } = renderWithForm(element, { defaultValues: { test: null } });
+    const input = container.querySelector("input:not([type=hidden])");
+
+    expect(input).not.toHaveAttribute("aria-invalid", "true");
+    await act(async () => {
+      await form.trigger("test");
+    });
+    expect(input).toHaveAttribute("aria-invalid", "true");
+    act(() => form.clearErrors("test"));
+    expect(input).not.toHaveAttribute("aria-invalid", "true");
+  });
+});
+
+function hasInertControl(container: HTMLElement) {
+  return container.querySelector("[inert] button, [role=slider][inert]") !== null;
+}
+
+// Mantine gives these no disabled state, and a disabled field's value is left out of the submission.
+describe("inline controls without a Mantine disabled state", () => {
+  const inlineControls = [
+    { name: "AlphaSlider", Field: AlphaSlider, initial: 0.5, extra: { color: "#fff" } },
+    { name: "DatePicker", Field: DatePicker, initial: "2026-01-15" },
+    { name: "HueSlider", Field: HueSlider, initial: 200 },
+    { name: "InlineDateTimePicker", Field: InlineDateTimePicker, initial: "2026-01-15 10:00:00" },
+    { name: "MonthPicker", Field: MonthPicker, initial: "2026-01-01" },
+    { name: "YearPicker", Field: YearPicker, initial: "2026-01-01" },
+  ];
+
+  it.each(inlineControls)(
+    "$name takes no input while disabled by the field or the form",
+    ({ Field, initial, extra }) => {
+      // SAFETY: every case is a field wrapper that accepts a name and disabled.
+      const Component = Field as ComponentType<DisabledFieldProps>;
+
+      const defaultValues = { test: initial };
+
+      const field = renderWithForm(<Component name="test" disabled {...extra} />, {
+        defaultValues,
+      });
+
+      expect(hasInertControl(field.container)).toBe(true);
+      field.rerender(<Component name="test" {...extra} />);
+      expect(hasInertControl(field.container)).toBe(false);
+
+      const form = renderWithForm(<Component name="test" {...extra} />, {
+        defaultValues,
+        disabled: true,
+      });
+
+      expect(hasInertControl(form.container)).toBe(true);
     },
   );
 });

@@ -1,3 +1,4 @@
+import { getFieldError } from "../internal/getFieldError";
 import { useFieldController } from "../internal/useFieldController";
 import { type UseControllerProps, type FieldValues } from "react-hook-form";
 import {
@@ -11,5 +12,5 @@ export type PasswordInputProps<T extends FieldValues> = UseControllerProps<T> &
 export function PasswordInput<T extends FieldValues>(props: PasswordInputProps<T>) {
   const { field, fieldState, props: inputProps } = useFieldController(props);
 
-  return <$PasswordInput {...field} error={fieldState.error?.message} {...inputProps} />;
+  return <$PasswordInput {...field} error={getFieldError(fieldState)} {...inputProps} />;
 }

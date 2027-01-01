@@ -26,6 +26,8 @@ export function YearPicker<T extends FieldValues, Mode extends DatePickerType = 
 ): React.JSX.Element;
 export function YearPicker<T extends FieldValues>(props: AnyPickerProps<YearPickerProps<T>>) {
   const { field, props: inputProps } = useFieldController(props);
+  const isDisabled = field.disabled ?? inputProps.disabled;
 
-  return <$YearPicker {...field} {...inputProps} />;
+  // Mantine has no disabled state for this control, so block all interaction.
+  return <$YearPicker {...field} {...inputProps} inert={isDisabled ? true : inputProps.inert} />;
 }

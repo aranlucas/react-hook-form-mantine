@@ -1,3 +1,4 @@
+import { getFieldError } from "../../internal/getFieldError";
 import { useFieldController } from "../../internal/useFieldController";
 import { type UseControllerProps, type FieldValues } from "react-hook-form";
 import {
@@ -11,5 +12,5 @@ export type SwitchGroupProps<T extends FieldValues> = UseControllerProps<T> &
 export function SwitchGroup<T extends FieldValues>(props: SwitchGroupProps<T>) {
   const { field, fieldState, props: inputProps } = useFieldController(props);
 
-  return <$SwitchGroup {...field} error={fieldState.error?.message} {...inputProps} />;
+  return <$SwitchGroup {...field} error={getFieldError(fieldState)} {...inputProps} />;
 }

@@ -26,6 +26,8 @@ export function MonthPicker<T extends FieldValues, Mode extends DatePickerType =
 ): React.JSX.Element;
 export function MonthPicker<T extends FieldValues>(props: AnyPickerProps<MonthPickerProps<T>>) {
   const { field, props: inputProps } = useFieldController(props);
+  const isDisabled = field.disabled ?? inputProps.disabled;
 
-  return <$MonthPicker {...field} {...inputProps} />;
+  // Mantine has no disabled state for this control, so block all interaction.
+  return <$MonthPicker {...field} {...inputProps} inert={isDisabled ? true : inputProps.inert} />;
 }

@@ -198,8 +198,13 @@ describe("packed react-hook-form-mantine", () => {
 export const bind = (control) => bindFields(control, { TextInput });`,
     );
 
-    expect(plain.modules.toSorted()).toEqual(["TextInput", "useFieldController"]);
-    expect(bound.modules.toSorted()).toEqual(["TextInput", "bindFields", "useFieldController"]);
+    expect(plain.modules.toSorted()).toEqual(["TextInput", "getFieldError", "useFieldController"]);
+    expect(bound.modules.toSorted()).toEqual([
+      "TextInput",
+      "bindFields",
+      "getFieldError",
+      "useFieldController",
+    ]);
     expect(plain.imports).not.toContain("@mantine/dates");
     expect(bound.imports).not.toContain("@mantine/dates");
   });

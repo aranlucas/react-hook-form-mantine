@@ -1,3 +1,4 @@
+import { getFieldError } from "../../internal/getFieldError";
 import { useFieldController } from "../../internal/useFieldController";
 import { type UseControllerProps, type FieldValues } from "react-hook-form";
 import { RadioGroup as $RadioGroup, type RadioGroupProps as $RadioGroupProps } from "@mantine/core";
@@ -9,5 +10,5 @@ export type RadioGroupProps<T extends FieldValues> = UseControllerProps<T> &
 export function RadioGroup<T extends FieldValues>(props: RadioGroupProps<T>) {
   const { field, fieldState, props: inputProps } = useFieldController(props);
 
-  return <$RadioGroup {...field} error={fieldState.error?.message} {...inputProps} />;
+  return <$RadioGroup {...field} error={getFieldError(fieldState)} {...inputProps} />;
 }
