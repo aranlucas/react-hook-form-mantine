@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";function t({error:n}){return n&&(n.message===``?!0:n.message??!0)}function e(){return(e=n((()=>{})))()}export{e as n,t};
