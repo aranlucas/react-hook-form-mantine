@@ -1,3 +1,4 @@
+import { getFieldError } from "../internal/getFieldError";
 import { useFieldController } from "../internal/useFieldController";
 import { type UseControllerProps, type FieldValues } from "react-hook-form";
 import {
@@ -11,5 +12,5 @@ export type NumberInputProps<T extends FieldValues> = UseControllerProps<T> &
 export function NumberInput<T extends FieldValues>(props: NumberInputProps<T>) {
   const { field, fieldState, props: inputProps } = useFieldController(props);
 
-  return <$NumberInput {...field} error={fieldState.error?.message} {...inputProps} />;
+  return <$NumberInput {...field} error={getFieldError(fieldState)} {...inputProps} />;
 }

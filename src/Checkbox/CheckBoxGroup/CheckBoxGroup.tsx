@@ -1,3 +1,4 @@
+import { getFieldError } from "../../internal/getFieldError";
 import { useFieldController } from "../../internal/useFieldController";
 import {
   type CheckboxGroupProps as $CheckboxGroupProps,
@@ -12,5 +13,5 @@ export type CheckboxGroupProps<T extends FieldValues> = UseControllerProps<T> &
 export const CheckboxGroup = <T extends FieldValues>(props: CheckboxGroupProps<T>) => {
   const { field, fieldState, props: inputProps } = useFieldController(props);
 
-  return <$CheckboxGroup {...field} error={fieldState.error?.message} {...inputProps} />;
+  return <$CheckboxGroup {...field} error={getFieldError(fieldState)} {...inputProps} />;
 };

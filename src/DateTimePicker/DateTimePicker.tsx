@@ -1,3 +1,4 @@
+import { getFieldError } from "../internal/getFieldError";
 import { useFieldController } from "../internal/useFieldController";
 import { type FieldValues, type UseControllerProps } from "react-hook-form";
 import {
@@ -11,5 +12,5 @@ export type DateTimePickerProps<T extends FieldValues> = UseControllerProps<T> &
 export function DateTimePicker<T extends FieldValues>(props: DateTimePickerProps<T>) {
   const { field, fieldState, props: inputProps } = useFieldController(props);
 
-  return <$DateTimePicker {...field} error={fieldState.error?.message} {...inputProps} />;
+  return <$DateTimePicker {...field} error={getFieldError(fieldState)} {...inputProps} />;
 }

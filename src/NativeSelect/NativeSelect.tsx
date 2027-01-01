@@ -1,3 +1,4 @@
+import { getFieldError } from "../internal/getFieldError";
 import { useFieldController } from "../internal/useFieldController";
 import { type UseControllerProps, type FieldValues } from "react-hook-form";
 import {
@@ -11,5 +12,5 @@ export type NativeSelectProps<T extends FieldValues> = UseControllerProps<T> &
 export function NativeSelect<T extends FieldValues>(props: NativeSelectProps<T>) {
   const { field, fieldState, props: inputProps } = useFieldController(props);
 
-  return <$NativeSelect {...field} error={fieldState.error?.message} {...inputProps} />;
+  return <$NativeSelect {...field} error={getFieldError(fieldState)} {...inputProps} />;
 }

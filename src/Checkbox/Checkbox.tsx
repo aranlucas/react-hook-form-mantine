@@ -1,3 +1,4 @@
+import { getFieldError } from "../internal/getFieldError";
 import { useFieldController } from "../internal/useFieldController";
 import { type FieldValues, type UseControllerProps } from "react-hook-form";
 import { Checkbox as $Checkbox, type CheckboxProps as $CheckboxProps } from "@mantine/core";
@@ -14,7 +15,7 @@ export function Checkbox<T extends FieldValues>(props: CheckboxProps<T>) {
     props: inputProps,
   } = useFieldController(props);
 
-  return <$Checkbox checked={value} {...field} error={fieldState.error?.message} {...inputProps} />;
+  return <$Checkbox checked={value} {...field} error={getFieldError(fieldState)} {...inputProps} />;
 }
 
 Checkbox.Group = CheckboxGroup;

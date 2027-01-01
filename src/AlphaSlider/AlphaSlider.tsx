@@ -10,6 +10,8 @@ export type AlphaSliderProps<T extends FieldValues> = UseControllerProps<T> &
 
 export function AlphaSlider<T extends FieldValues>(props: AlphaSliderProps<T>) {
   const { field, props: inputProps } = useFieldController(props);
+  const isDisabled = field.disabled ?? inputProps.disabled;
 
-  return <$AlphaSlider {...field} {...inputProps} />;
+  // Mantine has no disabled state for this control, so block all interaction.
+  return <$AlphaSlider {...field} {...inputProps} inert={isDisabled ? true : inputProps.inert} />;
 }

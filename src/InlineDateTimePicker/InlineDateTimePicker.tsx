@@ -10,6 +10,14 @@ export type InlineDateTimePickerProps<T extends FieldValues> = UseControllerProp
 
 export function InlineDateTimePicker<T extends FieldValues>(props: InlineDateTimePickerProps<T>) {
   const { field, props: inputProps } = useFieldController(props);
+  const isDisabled = field.disabled ?? inputProps.disabled;
 
-  return <$InlineDateTimePicker {...field} {...inputProps} />;
+  // Mantine has no disabled state for this control, so block all interaction.
+  return (
+    <$InlineDateTimePicker
+      {...field}
+      {...inputProps}
+      inert={isDisabled ? true : inputProps.inert}
+    />
+  );
 }

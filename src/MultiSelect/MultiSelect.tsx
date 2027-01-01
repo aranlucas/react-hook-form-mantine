@@ -1,3 +1,4 @@
+import { getFieldError } from "../internal/getFieldError";
 import { useFieldController } from "../internal/useFieldController";
 import { type UseControllerProps, type FieldValues } from "react-hook-form";
 import {
@@ -11,5 +12,5 @@ export type MultiSelectProps<T extends FieldValues> = UseControllerProps<T> &
 export function MultiSelect<T extends FieldValues>(props: MultiSelectProps<T>) {
   const { field, fieldState, props: inputProps } = useFieldController(props);
 
-  return <$MultiSelect {...field} error={fieldState.error?.message} {...inputProps} />;
+  return <$MultiSelect {...field} error={getFieldError(fieldState)} {...inputProps} />;
 }
