@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{s as t}from"./Combobox-DrysBdxF.js";function e(n){let e=n.currentTarget;return t(e).activeElement!==e}function r(){return(r=n((()=>{})))()}export{e as n,r as t};

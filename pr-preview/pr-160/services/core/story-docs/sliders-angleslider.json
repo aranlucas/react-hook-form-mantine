@@ -1,0 +1,98 @@
+{
+  "components": {
+    "sliders-angleslider": {
+      "id": "sliders-angleslider",
+      "name": "AngleSlider",
+      "path": "./src/AngleSlider/AngleSlider.stories.tsx",
+      "import": "import { AngleSlider } from 'react-hook-form-mantine';",
+      "stories": {
+        "sliders-angleslider--primary": {
+          "id": "sliders-angleslider--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <AngleSlider\n    aria-label=\"Angle\"\n    name=\"test\"\n    marks={[\n      { value: 0, label: \"0\" },\n      { value: 90, label: \"90\" },\n      { value: 180, label: \"180\" },\n      { value: 270, label: \"270\" },\n    ]}\n    size={96}\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <AngleSlider",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Angle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"test\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "marks",
+              "text": "\n    marks={[\n      { value: 0, label: \"0\" },\n      { value: 90, label: \"90\" },\n      { value: 180, label: \"180\" },\n      { value: 270, label: \"270\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size={96}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "name",
+                "marks",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "sliders-angleslider--without-marks": {
+          "id": "sliders-angleslider--without-marks",
+          "name": "Without Marks",
+          "snippet": "const WithoutMarks = () => (\n  <AngleSlider aria-label=\"Angle\" name=\"test\" size={120} />\n);",
+          "template": [
+            "const WithoutMarks = () => (\n  <AngleSlider",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Angle\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={120}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

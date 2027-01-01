@@ -1,0 +1,79 @@
+{
+  "components": {
+    "toggles-chipgroup": {
+      "id": "toggles-chipgroup",
+      "name": "ChipGroup",
+      "path": "./src/Chip/ChipGroup/ChipGroup.stories.tsx",
+      "import": "import { Chip, ChipGroup } from 'react-hook-form-mantine';",
+      "stories": {
+        "toggles-chipgroup--single": {
+          "id": "toggles-chipgroup--single",
+          "name": "Single",
+          "snippet": "const Single = () => <ChipGroup name=\"test\" multiple={false}>\n  <Chip.Item value=\"react\">React</Chip.Item>\n  <Chip.Item value=\"ng\">Angular</Chip.Item>\n  <Chip.Item value=\"svelte\">Svelte</Chip.Item>\n  <Chip.Item value=\"vue\">Vue</Chip.Item>\n</ChipGroup>;",
+          "template": [
+            "const Single = () => <ChipGroup",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": " multiple={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "multiple",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <Chip.Item value=\"react\">React</Chip.Item>\n  <Chip.Item value=\"ng\">Angular</Chip.Item>\n  <Chip.Item value=\"svelte\">Svelte</Chip.Item>\n  <Chip.Item value=\"vue\">Vue</Chip.Item>\n</ChipGroup>;"
+          ]
+        },
+        "toggles-chipgroup--multiple": {
+          "id": "toggles-chipgroup--multiple",
+          "name": "Multiple",
+          "snippet": "const Multiple = () => <ChipGroup name=\"test\" multiple>\n  <Chip.Item value=\"react\">React</Chip.Item>\n  <Chip.Item value=\"ng\">Angular</Chip.Item>\n  <Chip.Item value=\"svelte\">Svelte</Chip.Item>\n  <Chip.Item value=\"vue\">Vue</Chip.Item>\n</ChipGroup>;",
+          "template": [
+            "const Multiple = () => <ChipGroup",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"test\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": " multiple",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "multiple",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <Chip.Item value=\"react\">React</Chip.Item>\n  <Chip.Item value=\"ng\">Angular</Chip.Item>\n  <Chip.Item value=\"svelte\">Svelte</Chip.Item>\n  <Chip.Item value=\"vue\">Vue</Chip.Item>\n</ChipGroup>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
